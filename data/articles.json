@@ -1,12 +1,114 @@
 [
  {
+  "doi": "10.1038/s41380-026-03980-y",
+  "journal": "molpsy",
+  "title": "G Protein βγ subunits interaction with the serotonin transporter and regulation of serotonin efflux",
+  "authors": "Nora Awadallah, Luis Dinamarca, Agustin Robles ve ark.",
+  "online": "2026-11-28",
+  "ozet": "Serotonin taşıyıcısı (SERT) ile G proteini βγ alt birimlerinin etkileşimini ve bunun serotonin efluksu üzerindeki düzenleyici etkisini ele alan deneysel bir çalışma. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-11-29"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107121",
+  "journal": "nbr",
+  "title": "What Have We Learned from fMRI Meta-Analyses of Episodic Memory Encoding? Five Broad Principles",
+  "authors": "Hongkeun Kim",
+  "online": "2026-11-28",
+  "pmid": "43103609",
+  "ozet": "Derleme: Epizodik bellek kodlamasına ilişkin fMRI meta-analizlerinden beş genel ilke çıkarılıyor. Başarılı kodlama sabit tek bir ağ yerine göreve bağlı sistemleri kullanıyor; görevle ilgili ve ilgisiz işlemler arasındaki anlık geçişler kodlama sonucunu (güçlü/zayıf bellek, kodlama başarısızlığı) belirleyebiliyor. Hedef-yönelimli kodlama daha çok kortikal, uyaran-güdümlü kodlama ise hipokampüs dahil limbik bölgeleri tutuyor. Yenilik, sonraki bellek etkileri ile tekrar baskılanması arasındaki geniş örtüşmeyle kodlamayı etkiliyor; hipokampal katılım ön-arka eksende değişiyor (semantik işlem öne, algısal/görsel-uzaysal işlem arkaya eğilimli). Yazarlar kodlamayı esnek, dağınık ve dinamik olarak düzenlenen bir süreç olarak tanımlıyor.",
+  "added": "2026-11-29"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107122",
+  "journal": "nbr",
+  "title": "Benchmarks for Associative Learning Models",
+  "authors": "Dominik R. Bach, Ralph R. Miller, Jose E. Callejas-Aguilera ve ark.",
+  "online": "2026-11-28",
+  "ozet": "İlişkisel öğrenme modelleri için kıyaslama (benchmark) ölçütlerini ele alan bir çalışma/yazı. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-11-29"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122792",
+  "journal": "jad",
+  "title": "Ecological momentary assessment of anxiety and depression in individuals with early-treated phenylketonuria",
+  "authors": "Braden E. Hayse, Sean P. Lane, Shifali Singh ve ark.",
+  "online": "2026-11-28",
+  "ozet": "Erken tedavi edilmiş fenilketonürili (PKU) bireylerde anksiyete ve depresyonun ekolojik anlık değerlendirme (EMA) yöntemiyle incelendiği bir çalışma. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-11-29"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122794",
+  "journal": "jad",
+  "title": "Implicit self-esteem in individuals with elevated depressive symptoms versus non-depressed controls: A meta-analysis",
+  "authors": "Yixue Lou, Ying Mei, Chenxiao Wu ve ark.",
+  "online": "2026-11-28",
+  "ozet": "Depresif belirtileri yüksek bireylerle depresif olmayan kontrollerde örtük benlik saygısını karşılaştıran bir meta-analiz. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-11-29"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122798",
+  "journal": "jad",
+  "title": "Multimodal pathological features of post-traumatic stress disorder revealed by Olink proteomics and resting-state fMRI",
+  "authors": "Yahong Li, Minhua Yu, Bo Rao ve ark.",
+  "online": "2026-11-28",
+  "pmid": "43103540",
+  "ozet": "Amaç: TSSB'de periferik inflamatuvar proteinlerin ve istirahat durumu fMRI'daki bölgesel spontan beyin aktivitesinin aynı kohortta birlikte incelenmesi. Yöntem: 23 TSSB hastası ve 19 sağlıklı kontrol; Olink Target 92 Inflammation paneli ile 92 inflamasyon proteini ölçüldü, 5-T rs-fMRI'dan ALFF hesaplandı. Bulgular: Düzeltme sonrası 13 protein nominal düzeyde (P<0,05) farklıydı ancak hiçbiri Benjamini-Hochberg düzeltmesini geçemedi; keşifsel aday sinyal olarak bildirildi. TSSB'de sağ temporoparietal kavşakta (rTPJ) zALFF ve mALFF azalmıştı; protein-ALFF ilişkisi saptanmadı. Sonuç: Küçük keşifsel örneklemde eşzamanlı periferik ve bölgesel beyin değişiklikleri görüldü, doğrudan periferik-santral bağlantı gösterilemedi; daha büyük boylamsal çalışmalar gerekiyor.",
+  "added": "2026-11-29"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122801",
+  "journal": "jad",
+  "title": "Gyral and sulcal morphological brain network alterations in adolescents with bipolar disorder, major depressive disorder, and schizophrenia",
+  "authors": "Jing Wang, Shize Li, Jianshan Chen ve ark.",
+  "online": "2026-11-28",
+  "ozet": "Ergenlerde bipolar bozukluk, majör depresif bozukluk ve şizofreni'de gyral ve sulkal morfolojik beyin ağı değişikliklerini inceleyen bir çalışma. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-11-29"
+ },
+ {
+  "doi": "10.1111/bdi.70212",
+  "journal": "bd",
+  "title": "Negative Association Between Glucose Metabolism in the Left Medial Prefrontal Cortex and Seasonality in Healthy Participants",
+  "authors": "Hirofumi Hirakawa, Takeshi Terao, Masaaki Muronaga ve ark.",
+  "online": "2026-11-28",
+  "ozet": "Amaç: Mevsimsellik (SPAQ) ile beyin glukoz metabolizması arasındaki ilişkiyi sağlıklı bireylerde incelemek. Yöntem: 62 sağlıklı katılımcıda 18F-FDG PET; yüksek Global Mevsimsellik Skoru (GSS) grubu ile diğerleri iki örneklem t-testiyle, Mevsimsel Bozulma Skoru (SIS) ise yaş ve cinsiyet kontrollü çoklu regresyonla (SPM12) analiz edildi. Bulgular: Sol medial süperior frontal girusta FDG tutulumu yüksek GSS grubunda anlamlı düşüktü ve SIS ile anlamlı ters ilişkiliydi. Sonuç: Sol medial prefrontal korteks metabolik işlevi, sağlıklı bireylerde mevsimsel dalgalanmalarla negatif ilişkili bulundu.",
+  "added": "2026-11-29"
+ },
+ {
+  "doi": "10.1111/bdi.70211",
+  "journal": "bd",
+  "title": "Trends in Pharmaceutical Dispensing for Bipolar Disorder in Aotearoa New Zealand",
+  "authors": "Matthew Tennant, Chris Frampton, Ben Beaglehole ve ark.",
+  "online": "2026-11-28",
+  "ozet": "Amaç: Yeni Zelanda'da bipolar bozukluk için psikotrop ilaç dağıtım eğilimlerini 15 yıl (2009–2024) boyunca tanımlamak. Yöntem: Ulusal veri tabanları ile uzman ruh sağlığı hizmetlerinde bipolar bozukluk tanısı alan, ilaç verilen 13.807 kişinin tanı, demografik ve ilaç verileri bağlandı. Bulgular: Lityum yaklaşık %25 oranında ve 15 yıl boyunca stabil kaldı; ketiapin, olanzapin, aripiprazol ve lamotrijin kullanımı arttı, valproat ve karbamazepin azaldı. Maori'lerde olanzapin/valproat daha olası, lityum daha az olasıydı; 2024'te Maori için lityum alma odds'u %32 daha düşüktü (OR=0,68; GA 0,60–0,77). Sonuç: Lityum kullanımı uluslararası eğilimin aksine stabil kalmış; etnik eşitsizlikler yerli halkın altın standart tedaviye erişiminde engeller olduğunu düşündürüyor.",
+  "added": "2026-11-29"
+ },
+ {
+  "doi": "10.1016/s1064-7481(26)00583-x",
+  "journal": "ajgp",
+  "title": "Information for Subscribers",
+  "authors": "",
+  "online": "2026-11-28",
+  "ozet": "Derginin abonelere yönelik bilgilendirme (Information for Subscribers) sayfası; klinik/bilimsel içerik taşımıyor. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-11-29"
+ },
+ {
+  "doi": "10.1002/alz.71912",
+  "journal": "alz",
+  "title": "Neutrophil‐to‐lymphocyte ratio, not C‐reactive protein, is associated with midlife cognition",
+  "authors": "Connor Langworth‐Green, Graciela Muniz‐Terrera, Makis Tzioras ve ark.",
+  "online": "2026-11-28",
+  "ozet": "Amaç: Sistemik inflamasyonun (CRP ve nötrofil/lenfosit oranı, NLR) APOE ε4 ile birlikte orta yaş bilişi üzerindeki rolünü incelemek. Yöntem: PREVENT Dementia kohortunda bilişsel olarak sağlıklı 441 orta yaşlı yetişkinde 3 yıl arayla serum CRP ve NLR; biliş Addenbrooke Bilişsel Muayenesi III ile değerlendirildi (merkez, yaş, cinsiyet, eğitim ve APOE ε4 düzeltmeli). Bulgular: NLR'deki boylamsal artış, CRP'nin değil, bilişsel gerileme ile ilişkiliydi (β=−0,763; p=0,031) ve APOE ε4'ten bağımsızdı. Keşifsel analizde APOE ε4 taşıyıcılarında başlangıç CRP'si daha düşüktü, bu fark izlemde azaldı. Sonuç: Yükselen NLR, erken orta yaş bilişsel değişiminin CRP'ye göre daha duyarlı bir göstergesi olabilir.",
+  "added": "2026-11-29"
+ },
+ {
   "doi": "10.1016/j.neubiorev.2026.107123",
   "journal": "nbr",
   "title": "The Neurobiology of Hopelessness: A Systematic Review",
   "authors": "Elizabeth D. Ballard, Rachel Rans, Adam Fijtman ve ark.",
   "online": "2026-11-28",
-  "ozet": "Umutsuzluğun nörobiyolojisini ele alan bir sistematik derlemedir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-28"
+  "ozet": "Sistematik derleme: Umutsuzluğun nörobiyolojik korelatları psikiyatrik ve psikiyatrik olmayan örneklemlerde değerlendirildi; 129 makale dahil edildi. Umutsuzluk; kan basıncı, inflamasyon, stres yanıtı ile duygu ve ödül işlemenin nöral korelatlarındaki değişikliklerle ilişkiliydi. Ancak örneklem, tasarım ve ölçüm farklılıkları nedeniyle spesifik mekanizmalar belirsiz kalıyor. Yazarlar, umutsuzluğa özgü ölçümler ve nöral problar kullanan sistematik boylamsal çalışmaların, depresyon ve intihar riski taşıyanlarda erken tanı ve önleme hedeflerini belirlemek için gerekli olduğunu belirtiyor.",
+  "added": "2026-11-28",
+  "pmid": "43103608"
  },
  {
   "doi": "10.1016/j.neubiorev.2026.107120",
@@ -23,8 +125,9 @@
   "title": "Differentiating between bipolar disorder and major depressive disorder through integrated proteome and diffusion tensor imaging analysis along the perivascular space",
   "authors": "Ziyi Wang, Yanqing Tang, Xiu Wang ve ark.",
   "online": "2026-11-28",
-  "ozet": "Başlığa göre bipolar bozukluk ile majör depresif bozukluğun ayrımında bütünleşik proteom ve perivasküler aralık boyunca difüzyon tensör görüntüleme (DTI-ALPS) analizinin kullanıldığı bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-28"
+  "ozet": "Amaç: Sık yanlış tanıya yol açan MDB ile bipolar bozukluğu (BD) periferik proteomik ve DTI-ALPS (glenfatik işlev göstergesi) ile makine öğrenmesi kullanarak ayırt etmek. Yöntem: 138 katılımcı (75 MDB, 63 BD); plazmada Olink Target 96 Inflammation paneli, DTI ile ALPS indeksi, HAMD-17 ve YMRS; lojistik regresyon modelleri 5 kat çapraz doğrulamayla değerlendirildi. Bulgular: 15 inflamasyon proteini gruplar arasında farklıydı, TNF-α immün düzenleyici ve apoptotik yolakların merkezindeydi; ALPS indeksi BD'de düşüktü. Birleşik model en iyi performansı verdi (AUC=0,8101; ALPS 0,7460; proteomik 0,7223). Keşifsel olarak ALPS-YMRS ilişkisi BD'de, GDNF/ARTN ilişkileri iki grupta bulundu. Sonuç: MDB'de daha fazla inflamasyon, BD'de daha düşük ALPS saptandı; multimodal veri entegrasyonu için ön düzey kanıt sunuyor.",
+  "added": "2026-11-28",
+  "pmid": "43103543"
  },
  {
   "doi": "10.1016/j.jad.2026.122793",
@@ -32,8 +135,9 @@
   "title": "Prevalence and factors associated with mental illness self-stigma in Australia: Findings from a nationally representative survey",
   "authors": "Timothy R. Wong, Nicola J. Reavley, Anna M. Ross ve ark.",
   "online": "2026-11-28",
-  "ozet": "Avustralya'da ruhsal hastalık kendini damgalamasının yaygınlığı ve ilişkili faktörlerini ulusal temsili bir ankete dayanarak inceleyen bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-28"
+  "ozet": "Amaç: Avustralya'da ruhsal hastalık iç damgalanmasının yaygınlığını, ilişkili etmenleri ve ISMI-9 ölçeğinin geçerliğini belirlemek. Yöntem: 2024'te ulusal temsili örneklemden ruhsal sorun bildiren veya yüksek psikolojik sıkıntısı olan 2613 katılımcı çevrimiçi ISMI-9, Kessler 6 ve Warwick-Edinburgh İyilik Hali ölçeğini doldurdu. Bulgular: Katılımcıların %64,60'ı depresif, %83,38'i anksiyete bozukluğu bildirdi. Genel iç damgalanma hafifti (ort. 2,18); orta-şiddetli iç damgalanma %27,11'de, şizofreni, bipolar bozukluk ve kişilik bozukluğu gibi ağır ruhsal hastalıklarda %57,32'de görüldü. Ruhsal sorun varlığı, yüksek psikolojik sıkıntı, düşük iyilik hali, evli olmama ve işsizlik daha yüksek iç damgalanmayla ilişkiliydi. ISMI-9 iyi iç tutarlılık (α=0,86), yeterli yapı geçerliği ve cinsiyet/yaş/grup arasında ölçüm değişmezliği gösterdi. Yazarlar, özellikle ağır ruhsal hastalıkta iç damgalanma müdahalelerinin güçlendirilmesini öneriyor.",
+  "added": "2026-11-28",
+  "pmid": "43103541"
  },
  {
   "doi": "10.1016/j.jad.2026.122802",
@@ -41,8 +145,9 @@
   "title": "Shared genetic architecture of major depressive disorder and type 2 diabetes highlights a candidate axis linking stress and metabolism",
   "authors": "Yuexiang Li, Bei Niu, Sirun Liu ve ark.",
   "online": "2026-11-28",
-  "ozet": "Başlığa göre majör depresif bozukluk ve tip 2 diyabet arasındaki ortak genetik mimariyi ve stres-metabolizmayı bağlayan aday bir ekseni ortaya koyan bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-28"
+  "ozet": "Amaç: MDB ve tip 2 diyabet (T2D) arasındaki ortak genetik mimariyi varyantlardan dokulara ve embriyonik anatomik bölmelere kadar haritalamak. Yöntem: Avrupa kökenli MDB (N=994.363) ve T2D (N=512.415) GWAS özet istatistikleri meta-analiz edildi; LDSC, MiXeR, condFDR/conjFDR, LAVA, QTLEnrich, MAGMA, gsMap ve 49 GTEx dokusunda MetaXcan TWAS uygulandı. Bulgular: Pozitif genetik korelasyon (rg=0,148; P=7,9×10⁻¹⁶); T2D'yi etkileyen ~1087 varyantın ~727'si (%67) MDB ile paylaşılıyordu, bu MDB bileşeninin yalnızca ~%6'sıydı (asimetrik paylaşım). 112 ortak lokus saptandı; 10q23 (FRAT1/FRAT2/ARHGAP19) Bonferroni sonrası anlamlı yerel korelasyon gösterdi (ρ=0,69). TWAS'ta 49 dokunun tümünde pozitif korelasyon (en güçlü amigdala, r=0,107) ve 536 ortak gen (FADS1, SLIT1) bulundu; T2D'ye ait bölgesel sinyaller Bonferroni'yi geçemedi, keşifsel kabul edildi. Sonuç: Ortak poligenik mimari stres-metabolizma ekseni önermekte, fonksiyonel izlem için aday gen ve yolaklar sunuyor.",
+  "added": "2026-11-28",
+  "pmid": "43103542"
  },
  {
   "doi": "10.1016/j.neurom.2026.11.012",
@@ -186,8 +291,9 @@
   "title": "Extracellular vesicles facilitate proteolytic fragmentation and maturation of tau fibrils in alzheimer’s disease",
   "authors": "Preeti Sharma, Ayana EK, Dev Madhubala ve ark.",
   "online": "2026-11-27",
-  "ozet": "Başlığa göre Alzheimer hastalığında hücre dışı veziküllerin tau fibrillerinin proteolitik parçalanması ve olgunlaşmasını kolaylaştırdığını bildiren bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-28"
+  "ozet": "Amaç: Alzheimer hastalığında (AH) tau yayılımında hücre dışı veziküllerin (EV) rolünü ve tau'nun işlenme/birleşme mekanizmasını anlamak. Yöntem: İnsan beyin dokusu ve hücresel modellerle Braak evre VI AH hastaları incelendi. Bulgular: Prefrontal korteksteki (temporal/paryetal değil) bölgesel tau patolojisi bilişsel kırılganlıkla güçlü korelasyon gösterdi; bilişsel olarak kırılgan bireylerin EV'leri dirençlilere göre daha yüksek tau tohumlama aktivitesi taşıdı. EV'ler katepsin D aracılı proteolizle oluşan parçalanmış çekirdek tau fibrilleri içeriyordu ve tau birleşmesi EV içinde zamanla olgunlaşıyordu; heparan sülfat proteoglikanı glipikan-4 EV içi tau agregasyonunu destekledi, susturulması baskıladı. Sonuç: EV'ler tau yıkımı ve birleşmesini eşleştiren aktif kompartmanlardır; bölgesel tau yayılımı ile demans şiddeti arasında mekanistik bağ sunuyor.",
+  "added": "2026-11-28",
+  "pmid": "43104008"
  },
  {
   "doi": "10.1038/s41380-026-03965-x",
@@ -195,8 +301,9 @@
   "title": "Blunted modulation of hierarchical brain organization in opioid use disorder",
   "authors": "Dardo Tomasi, Peter Manza, Şükrü Barış Demiral ve ark.",
   "online": "2026-11-27",
-  "ozet": "Başlığa göre opioid kullanım bozukluğunda hiyerarşik beyin organizasyonunun modülasyonunun körelmiş olduğunu bildiren bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-28"
+  "ozet": "Amaç: Opioid kullanım bozukluğunda (OUD) katekolaminerjik modülasyonun kortikal hiyerarşi üzerindeki etkisini sınamak. Yöntem: 53 OUD'li birey ve 40 sağlıklı kontrolde plasebo ve metilfenidat sonrası farmakolojik istirahat fMRI ve fonksiyonel gradyan haritalama. Bulgular: Plasebo altında gruplar arasında fark yoktu. Kontrollerde metilfenidat, topolojiyi koruyarak temel gradyanların dinamik aralığını daralttı; bu yanıt OUD'de zayıflamıştı, metadon veya buprenorfin alanlarda daha da azdı. Metilfenidat kontrollerde görsel dikkati iyileştirdi, OUD'de iyileştirmedi; gradyan modülasyonu dikkat yararını yalnızca kontrollerde öngördü ve gradyan özellikleri OUD'de opioid kullanım yılını öngördü. Sonuç: Kortikal hiyerarşinin katekolaminerjik modülasyonunda körelme, OUD ilaçlarıyla düzelmeyen klinik olarak anlamlı bir sistem düzeyi özellik olarak tanımlanıyor.",
+  "added": "2026-11-28",
+  "pmid": "43104009"
  },
  {
   "doi": "10.1016/j.neubiorev.2026.107125",
@@ -204,8 +311,9 @@
   "title": "Investigating Co-Speech Gesture Production in People with Parkinson’s Disease: A Scoping Review",
   "authors": "Benjamin Evans, Paul Conroy, Leone Buckle ve ark.",
   "online": "2026-11-27",
-  "ozet": "Parkinson hastalığı olan kişilerde birlikte konuşma jestlerinin (co-speech gesture) üretimini inceleyen bir kapsam derlemesidir (scoping review). (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-28"
+  "ozet": "Kapsam derlemesi: Parkinson hastalarında (PwP) konuşma eşlikli jest (CSG) üretimini inceliyor; yöntemler, sağlıklı kontrollerle farklılık ve bilişsel kuram/rehabilitasyon açısından sonuçlar ele alınıyor. Beş veri tabanında taranan 605 kayıttan 10 çalışma dahil edildi. Çoğu çalışmada hafif-orta belirtili hastalarla kontroller arasında jest sıklığı veya türünde anlamlı fark yoktu; bazı tutarsızlıklar yöntem farklarına bağlanabilir. Bazı bulgular, hastaların eylemleri jestle anlatırken motor simülasyon yerine görsel üçüncü şahıs temsillerine daha çok dayandığını düşündürüyor. Çalışma sayısı az olsa da jestler iletişim rehabilitasyonunda potansiyel hedef; nörogörüntüleme, boylamsal ve ileri evre motor belirtili çalışmalara ihtiyaç var.",
+  "added": "2026-11-28",
+  "pmid": "43103610"
  },
  {
   "doi": "10.1016/j.jad.2026.122764",
@@ -213,8 +321,9 @@
   "title": "Relationships between brooding rumination, reflection, alerting, and executive control in adults with recurrent Major Depressive Disorder: Findings from the revised attention network test",
   "authors": "Eivind Haga Ronold, Daniel A. Jensen, Victor Lange ve ark.",
   "online": "2026-11-27",
-  "ozet": "Tekrarlayan MDB'li erişkinlerde ruminasyonun düşünme (brooding) ve yansıtma (reflection) alt boyutları ile dikkat ağı işlevleri (uyarılma, yürütücü kontrol; revize dikkat ağı testi ile) arasındaki ilişkileri inceleyen bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-28"
+  "ozet": "Amaç: Tekrarlayan MDB'de dikkat ağlarının ruminasyonun alt boyutları (brooding ve reflection) ile ilişkisini incelemek; hipotez, zayıf yürütücü kontrolün (EC) brooding ile ilişkili olacağıydı. Yöntem: Tekrarlayan MDB'li 64 yetişkin (47 kadın, ort. yaş 40,1) revize Dikkat Ağı Testi (ANT-R) ve Ruminatif Yanıtlar Ölçeği'ni tamamladı; yaş ve cinsiyet kontrollü çoklu regresyon yapıldı. Bulgular: Brooding, reflection değil, ANT-R ve depresif belirtilerle ilişkiliydi; brooding modeli anlamlıydı (F(5,58)=2,89; p=0,021; R²=0,20, düzeltilmiş R²=0,13). Dışsal ipuçlarına bağımlılık (alerting) daha yüksek brooding ile ilişkiliydi (β=0,29; p=0,01) ve klinik değişkenler kontrol edilince sürdü; reflection modeli anlamlı değildi. Sonuç: Hipotezin aksine EC değil alerting ilişkiliydi; temel bir dikkat ağı brooding'deki bireysel farklılıklara katkıda bulunuyor olabilir.",
+  "added": "2026-11-28",
+  "pmid": "43103544"
  },
  {
   "doi": "10.1016/j.jad.2026.122800",
@@ -222,8 +331,9 @@
   "title": "Timing is everything: Modeling the temporal dynamics of suicidal ideation",
   "authors": "Peña Loray, Juan Segundo, Julian Rubel ve ark.",
   "online": "2026-11-27",
-  "ozet": "İntihar düşüncesinin zamansal dinamiklerinin modellenmesini ele alan bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-28"
+  "ozet": "Amaç: İntihar düşüncesinin (SI) seans-seans dinamiklerini kullanarak bir sonraki seans SI tahminini iyileştirmek. Yöntem: 2045 ayaktan hastanın ilk 10 seans verisi; önceki seans madde düzeyi skorlarıyla transformer tabanlı zaman serisi modeli eğitildi ve statik elastic-net modeliyle karşılaştırıldı; katkılar SHAP ile hesaplandı. Bulgular: Dinamik model statik modelden üstündü (ortalama R² 0,95'e karşı 0,12); otoregresif girdiler olmadan da R² 0,24 idi. Önceki seans SI en güçlü yordayıcıydı; depresif duygulanım, umutsuzluk, yaşamın anlamı ve anksiyete belirtileri de katkı verdi, SHAP zamansal dalgalanma ve hastaya özgü örüntüler gösterdi. Sonuç: Dinamik, yorumlanabilir modeller kısa vadeli SI tahminini belirgin iyileştiriyor ve kişiselleştirilmiş risk izlemini destekleyebilir.",
+  "added": "2026-11-28",
+  "pmid": "43103545"
  },
  {
   "doi": "10.1186/s40345-026-00451-9",
@@ -231,7 +341,7 @@
   "title": "What’s in a word: can discourse analysis of the linguistic choices made by patients living with bipolar I disorder provide clinicians with deeper insights into patient perspectives?",
   "authors": "Craig Chepke, John Adeniji, Anyinke Atabong ve ark.",
   "online": "2026-11-27",
-  "ozet": "Bipolar I bozukluğu olan hastaların dil seçimlerinin söylem analizinin, klinisyenlere hastaların bakış açılarına dair daha derin içgörü sağlayıp sağlayamayacağını tartışan bir yazıdır. (Ayrıntılı özet mevcut değil.)",
+  "ozet": "Amaç: Bipolar I bozukluklu (BP-I) bireylerle sağlık profesyonelleri (HCP) arasındaki bakış açısı farklarını ve söylem analizinin klinisyen-hasta diyaloğuna katkısını incelemek. Yöntem: Üç aşamalı nitel pilot çalışma: beş BP-I'li birey ve bir bakım vericinin çevrimiçi tartışması (tedavi tercihleri, uzun etkili enjektabl [LAI] farkındalığı, iletişim beklentileri); sekiz HCP'nin tartışmayı izleyip yorumlaması; eş zamanlı sosyolinguistik uzman analizi. Bulgular: HCP'ler kilo alımı ve uyku bozukluğu gibi yan etkileri kabul etti; hastalar tedaviler hakkında sınırlı bilgiye sahipti, LAI bilgisi azdı ve daha fazla bilgi ile açık iletişim istiyordu. Uzman, hastaların mizah ve çekinceyle olumsuz ifadeleri yumuşattığını, hikâye anlatımında kurgulanmış diyalog kullandığını ve kapsayıcı zamirlerle empati aradığını gözlemledi. Sonuç: Küçük pilot çalışma, bu dilsel tekniklerin ifade edilmeyen duygu ve ihtiyaçları ortaya koyabileceğini düşündürüyor.",
   "added": "2026-11-28"
  },
  {
@@ -258,8 +368,9 @@
   "title": "Clinical and cognitive profiling of multimorbidity trajectory-based clusters in major depressive disorder reveals typical, atypical and anhedonia-associated profiles",
   "authors": "Sandor Krause, Xenia Gonda, Dora Torok ve ark.",
   "online": "2026-11-27",
-  "ozet": "Majör depresif bozuklukta çoklu hastalık yükü yörüngelerine dayalı kümelerin klinik ve bilişsel profillemesini yapan, tipik, atipik ve anhedoni ilişkili profiller bildiren bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-28"
+  "ozet": "Amaç: Yaşam boyu birlikte görülen durumların zamansal yörüngelerinden daha önce elde edilen yedi MDB kümesinin klinik ve bilişsel özelliklerini tanımlayıp aday depresyon alt tiplerini belirlemek. Yöntem: UK Biobank verisinde küme üyeliği log-olasılıkları ile sosyodemografik, klinik, yaşam tarzı ve bilişsel fenotipler yaş ve cinsiyet kontrollü doğrusal regresyonla incelendi (336 model, Bonferroni düzeltmesi). Bulgular: Üç profil çıktı: tipik özellikli (Küme 1–4), atipik özellikli (Küme 5 ve 7) ve global bilişsel bozulmayla birlikte anhedoni ilişkili profil (Küme 6). Yorgunluk tipik profili diğerlerinden ayıran temel özellikti; Küme 5 risk alma ve çocukluk çağı travmasıyla, Küme 7 daha yüksek bilişsel performansla ilişkiliydi; MDB alt örnekleminde sonuçlar genel olarak tutarlıydı. Sonuç: Çoklu hastalık temelli kümeler DSM belirleyicilerinin ötesinde klinik ve bilişsel heterojenliği ortaya koyuyor; biyolojik temelli alt tiplendirme için aday çerçeve sunuyor.",
+  "added": "2026-11-28",
+  "pmid": "43103163"
  },
  {
   "doi": "10.1007/s40263-026-01353-1",
@@ -277,8 +388,9 @@
   "title": "Predicting 10-year incident dementia in older adults from a brief cognitive screener: Development and internal evaluation in the Sydney memory and ageing study",
   "authors": "Kean Sian Tan, Katya Numbers, Karen A. Mather ve ark.",
   "online": "2026-11-27",
-  "ozet": "Kısa bir bilişsel tarama aracından yaşlı erişkinlerde 10 yıllık insidan demansı öngören bir modelin Sydney Bellek ve Yaşlanma Çalışması'nda geliştirilmesi ve iç değerlendirmesini konu alan bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-28"
+  "ozet": "Amaç: 10 yıllık demans insidansını öngören modelde, bir saatlik nöropsikolojik bileşiğin kısa bir bilişsel tarama testiyle değiştirilip değiştirilemeyeceğini belirlemek. Yöntem: Sydney Memory and Ageing Study'de bazalde demansız, 70–90 yaş, topluma yerleşik 432 Avustralyalı (medyan izlem 10,3 yıl); sonlanım DSM-5 majör nörobilişsel bozukluk; L1 cezalı (LASSO) lojistik regresyon ve tekrarlı çapraz doğrulama. Bulgular: 119 katılımcıda (%27,5) demans gelişti. Yayımlanmış yordayıcı kümesi AUC 0,751 verdi; TICS-M, yaş, APOE ε4 ve diyabetten oluşan son model 0,755 (%95 GA 0,701–0,806; seçim düzeltmesiyle 0,751) elde etti. Bileşiğin TICS-M ile değişimi ayırt ediciliği anlamsız şekilde 0,018 düşürürken, MMSE ile değişim 0,048 düşürdü (anlamlı); kalibrasyon iyiydi (eğim 0,925), ayırt edicilik erkeklerde daha düşüktü. Sonuç: Beş dakikalık telefon taraması bir saatlik bataryanın yerini az kayıpla tutabilir; klinik kullanım öncesi dış doğrulama gerekli.",
+  "added": "2026-11-28",
+  "pmid": "43103927"
  },
  {
   "doi": "10.1002/gps.70272",
@@ -341,8 +453,9 @@
   "title": "Tolerability of acute cessation of DBS therapy for OCD is associated with connectivity to hypothalamic and amygdalar circuitry",
   "authors": "Sarah S. Soubra, Jonathan H. Bentley, Ashley Deng ve ark.",
   "online": "2026-11-27",
-  "ozet": "OKB için derin beyin stimülasyonu (DBS) tedavisinin akut kesilmesinin tolere edilebilirliğinin hipotalamik ve amigdalar devrelere bağlantısallıkla ilişkili olduğunu bildiren bir çalışma. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-27"
+  "ozet": "Giriş niteliğinde metin: OKB'de ventral kapsül (VC) hedefli derin beyin stimülasyonu (DBS), tedaviye dirençli hastaların yaklaşık üçte ikisinde (~%66) klinik yarar sağlıyor ve aktivasyon sonrası genellikle sürekli uygulanıyor. Başlıktan, DBS'nin akut kesilmesinin tolere edilebilirliğinin hipotalamik ve amigdalar devrelerle bağlantıyla ilişkili olduğu anlaşılıyor. (Yalnızca giriş bölümüne erişilebildi.)",
+  "added": "2026-11-27",
+  "pmid": "43098197"
  },
  {
   "doi": "10.1017/s1092852926101308",
@@ -351,7 +464,7 @@
   "authors": "Ankur Banik, Sandip Pal, Asutosh Pal ve ark.",
   "online": "2026-11-26",
   "pmid": "43095864",
-  "ozet": "Demans ve hafif bilişsel bozuklukta saat çizme testi performansının klinik ve işlevsel korelatlarını (genel biliş, demans şiddeti ve enstrümantal işlevsellik ile ilişkiler) inceleyen bir çalışma. (Ayrıntılı özet mevcut değil.)",
+  "ozet": "Amaç: Saat çizme testi (CDT) performansının global biliş, demans şiddeti ve enstrümantal işlevle ilişkisini incelemek. Yöntem: Kolkata'da hastane temelli kohorttan 102 yetişkin (Alzheimer 36, vasküler demans 16, davranışsal varyant FTD 9, hafif bilişsel bozukluk 19, diğer 22); serbest çizilen 'ten past ten' CDT'si MMSE, CDR ve Lawton-Brody ölçeğiyle Spearman, yaşa göre düzeltilmiş kısmi korelasyon ve eğitim düzeltmeli duyarlılık analiziyle ilişkilendirildi. Bulgular: Toplam CDT puanı MMSE (ρ=0,733), CDR (ρ=−0,757) ve enstrümantal işlev (ρ=0,604) ile ilişkiliydi; modifiye Cahn/global puanlarda 0,668, −0,740 ve 0,505 bulundu; yaş düzeltmesiyle tahminler büyük ölçüde değişmedi, yaş ve eğitim birlikte düzeltilmiş katsayılar 0,695, −0,727 ve 0,581 idi. (Özet kısmen kesik olduğundan sonuç bölümü aktarılamadı.)",
   "added": "2026-11-27"
  },
  {
@@ -546,8 +659,9 @@
   "title": "Course and Outcome in Major Affective Disorders and the Interplay of Stressful Life Events",
   "authors": "Lars Vedel Kessing",
   "online": "2026-11-26",
-  "ozet": "Majör affektif bozukluklarda hastalık seyri ve sonlanımın, stresli yaşam olaylarıyla etkileşimi üzerine bir çalışma/derlemedir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-26"
+  "ozet": "Majör duygudurum bozukluklarının seyri ve sonlanımı ile stresli yaşam olaylarının etkileşimini ele alan bir inceleme/giriş metni. Temel soru, bir duygudurum epizodunu yaşamanın bireyi biyolojik olarak değiştirip değiştirmediği; bu değişim yeni epizod riskinde, iyileşme şansında ve uzun süreli bilişsel işlevlerdeki kalıcı bozulmada yansıyabilir. (Yalnızca giriş bölümüne erişilebildi.)",
+  "added": "2026-11-26",
+  "pmid": "43085417"
  },
  {
   "doi": "10.1016/j.jad.2026.122796",
