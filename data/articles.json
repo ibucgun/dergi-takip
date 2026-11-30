@@ -1,12 +1,40 @@
 [
  {
+  "doi": "10.1002/alz.71990",
+  "journal": "alz",
+  "title": "Associations of outdoor and household air pollution levels with cognitive performance in older adults in India",
+  "authors": "Sara D Adar, Jennifer D'Souza, Boya Zhang ve ark.",
+  "online": "2026-11-30",
+  "ozet": "Amaç, Hindistan'da dış ortam ve ev içi PM2.5 hava kirliliğinin yaşlı erişkinlerde bilişle ilişkisini incelemekti. Hindistan Boylamsal Yaşlanma Çalışması (LASI) ve LASI-DAD alt çalışmasında genel biliş skorları (≥45 yaş; n = 61.678) ve demans durumu (≥60 yaş; n = 29.299) belirlendi; 5 yıllık dış ortam, ev içi ve toplam PM2.5 maruziyeti Hindistan'a özgü modellerle tahmin edildi, karma etkili modellerle analiz yapıldı. Dış ortam PM2.5 ortalaması 54 ± 25 µg/m³ idi; biyokütle yakıtı kullanan %48'de ev içi PM2.5 130 ± 83 µg/m³ idi. Her standart sapma (61 µg/m³) toplam PM2.5 artışı 0,04 daha düşük bilişle ilişkiliydi (yaklaşık 2 yıllık yaşa eşdeğer); demans olasılığıyla ilişki zayıftı (%4; %95 GA −%4, %13). Dış ortam ve ev içi PM2.5'in bağımsız ilişkileri vardı. Yazarlar, hava kirliliğinin düşük ve orta gelirli ülkelerde bilişsel sağlık için potansiyel risk faktörü olduğunu vurguluyor.",
+  "added": "2026-11-30"
+ },
+ {
+  "doi": "10.1038/s41380-026-03958-w",
+  "journal": "molpsy",
+  "title": "Novel markers of cognitive impairment and resilience using digital and plasma biomarkers across neurodegeneraxtive diseases",
+  "authors": "S. Toniolo, S. Zhao, M. Broulidakis ve ark.",
+  "online": "2026-11-29",
+  "ozet": "Amaç, nörodejeneratif hastalıklarda plazma proteomik belirteçleri ile uzaktan uygulanan dijital bilişsel testin birlikte performansını değerlendirmekti. Bir hafıza kliniği popülasyonunda (n = 391) plazma belirteçleri NULISA merkezi sinir sistemi paneliyle, biliş ise OCTAL (Oxford Cognitive Testing Portal) dijital platformuyla ölçüldü. Farklı nörodejeneratif hastalıklarda ayrışan proteomik örüntüler saptandı ve bunlar belirli bilişsel işlevlerle ilişkiliydi. Alzheimer hastalığı belirteçleri (ör. pTau217) ile yeni belirteçler (ACHE, IL6R) daha kötü bilişle yüksek düzeyde ilişkiliydi. PRDX6 dahil bir belirteç kümesi sağlıklı kontrollerde daha yüksekti ve daha iyi bilişle ilişkiliydi; bu küme bilişsel dirençi yansıtıyor olabilir. Yazarlar, iki yaklaşımın birleşiminin tarama için önemli fırsatlar sunduğunu belirtiyor.",
+  "added": "2026-11-30"
+ },
+ {
+  "doi": "10.1002/alz.72014",
+  "journal": "alz",
+  "title": "Brain‐derived and total plasma p‐tau217 diverge with comorbidity in Down syndrome",
+  "authors": "Yajing Zhou, Rory Sheehan, Fedal Saini ve ark.",
+  "online": "2026-11-29",
+  "ozet": "Amaç, Down sendromunda (DS) beyin kaynaklı (BD) ve total plazma p-tau217 ölçümlerinin metabolik ve endokrin komorbiditeye duyarlılık açısından karşılaştırılmasıydı. Yöntem olarak 176 DS'li bireyin (38'i demans spektrumunda) plazması Alamar NULISAseq CNS Disease Paneli ile analiz edildi; 68 kişiden izlem örneği alındı. Demans spektrumunu ayırt etmede BD ve total p-tau217 benzerdi ve test–tekrar test değişkenliği düşüktü. 36 yaş altında komorbiditeyle ilişkili kat farkı total p-tau217'de BD'ye göre yaklaşık %12 daha büyüktü (%95 GA %3–21; p = 0,006); daha yaşlılarda anlamlı fark yoktu, boylamsal analizde genç grupta benzer örüntü görüldü (oran 1,14; p < 0,001). Çoklu test düzeltmesinden sonra p-tau217 ile ilişkili tek tau dışı analit calretinin (CALB2) idi. Yazarlar, tıbbi olarak karmaşık popülasyonlarda test seçimi, boylamsal değişimin yorumu ve eşik belirlenmesinde bu farkın önemli olabileceğini belirtiyor.",
+  "added": "2026-11-30"
+ },
+ {
   "doi": "10.1038/s41380-026-03980-y",
   "journal": "molpsy",
   "title": "G Protein βγ subunits interaction with the serotonin transporter and regulation of serotonin efflux",
   "authors": "Nora Awadallah, Luis Dinamarca, Agustin Robles ve ark.",
   "online": "2026-11-28",
-  "ozet": "Serotonin taşıyıcısı (SERT) ile G proteini βγ alt birimlerinin etkileşimini ve bunun serotonin efluksu üzerindeki düzenleyici etkisini ele alan deneysel bir çalışma. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-29"
+  "ozet": "Amaç, serotonin taşıyıcısının (SERT) aracılık ettiği serotonin (5-HT) efluksunun mekanizmasında G protein βγ alt birimlerinin (Gβγ) rolünü araştırmaktı. Hesaplamalı (moleküler dinamik simülasyonlar), biyokimyasal ve işlevsel yöntemler kullanıldı. Simülasyonlar Gβγ ile SERT karboksil ucu arasında kararlı bir etkileşim ve 5-HT bağlanma bölgesinde konformasyonel değişiklik öngördü; birincil bağlanma motifi SERT'in 604–607 (FKER) kalıntıları olarak belirlendi. SERT ve Gβγ hem transfekte hücrelerden hem de kemirgen beyin dokusundan birlikte immünopresipite oldu. Gβγ aktivatörü mSIRK SERT aracılı 5-HT efluksunu ve SERT–Gβγ etkileşimini artırdı, Gβγ ile etkileşen SERT bölgesini içeren TAT-bağlı peptit bu efluksu engelledi. Hipokampal dokuda amfetamin kaynaklı efluks mSIRK ile güçlendi, Gβγ inhibitörü gallein ile azaldı. Yazarlar, Gβγ'yı SERT aracılı efluksun yeni düzenleyicisi olarak tanımlıyor ve bu yolun serotonin sinyalinin bozulduğu hastalıklarda terapötik fırsat sunabileceğini belirtiyor.",
+  "added": "2026-11-29",
+  "pmid": "43106635"
  },
  {
   "doi": "10.1016/j.neubiorev.2026.107121",
@@ -24,7 +52,7 @@
   "title": "Benchmarks for Associative Learning Models",
   "authors": "Dominik R. Bach, Ralph R. Miller, Jose E. Callejas-Aguilera ve ark.",
   "online": "2026-11-28",
-  "ozet": "İlişkisel öğrenme modelleri için kıyaslama (benchmark) ölçütlerini ele alan bir çalışma/yazı. (Ayrıntılı özet mevcut değil.)",
+  "ozet": "Bu bir derleme/kıyaslama makalesidir; amaç, çağrışımsal öğrenme kuramlarının açıklaması gereken, ölçütler olarak kullanılabilecek sağlam fenomenleri belirlemektir. Yazarlar uzman topluluğundan fenomen önerileri istedi, literatürü gözden geçirdi, fenomenleri dayanıklılık ve genellenebilirliğe göre dört kategoride derecelendirdi ve derecelendirmeyi ikinci bir uzman anketiyle karşılaştırdı. 94 ölçüt fenomen belirlendi; 16'sı alan ve türlerden bağımsız genel, 30'u türe/alana özgü ama prosedürler arasında sağlamdı. Kalan 48 fenomen belirli deney prosedürlerine bağlıydı ya da genellenebilirliği kesin değildi. Dikkat çekici biçimde, etkili genel kuramları şekillendirmiş bazı ders kitabı fenomenleri bu listede yer almadı. Yazarlar, çalışmanın kuramsal çalışmaları öncelikli fenomenlere yönlendireceğini ve kanıtın yetersiz olduğu alanlara dikkat çekeceğini belirtiyor.",
   "added": "2026-11-29"
  },
  {
