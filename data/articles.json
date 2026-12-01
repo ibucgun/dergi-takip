@@ -1,5 +1,276 @@
 [
  {
+  "doi": "10.1016/s2215-0366(26)00348-2",
+  "journal": "lanpsy",
+  "title": "Open Dialogue: additional challenges in interpreting the ODDESSI trial results",
+  "authors": "Peter C Gøtzsche",
+  "online": "2026-12-01",
+  "ozet": "ODDESSI çalışması sonuçlarının yorumlanmasındaki ek güçlükleri ele alan bir Açık Diyalog (Open Dialogue) yazısıdır; muhtemelen yoruma/yanıta yönelik kısa bir görüş yazısıdır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1016/s2215-0366(26)00349-4",
+  "journal": "lanpsy",
+  "title": "Open Dialogue: additional challenges in interpreting the ODDESSI trial results",
+  "authors": "Walter Keim",
+  "online": "2026-12-01",
+  "ozet": "ODDESSI çalışması sonuçlarının yorumlanmasındaki ek güçlükleri ele alan bir Açık Diyalog (Open Dialogue) yazısıdır; muhtemelen yoruma/yanıta yönelik kısa bir görüş yazısıdır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1002/alz.72038",
+  "journal": "alz",
+  "title": "Blood DNA methylation traces an epigenetic trajectory across stages of dementia",
+  "authors": "Zhiguang Li, Nigus Asefa, Jorge Martinez Romero ve ark.",
+  "online": "2026-12-01",
+  "ozet": "Amaç: kan DNA metilasyon değişikliklerinin klinik ilerlemeden önce mi sonra mı ortaya çıktığını belirlemek. Yöntem: AGES-Reykjavik çalışmasında 2491 katılımcının (ort. yaş 76) bazal kan metilasyonu, 13,4 yıla kadar izlem ve altı klinik evre (stabil normal biliş, iki MCI seyri, iki demansa geçiş, prevalan demans); varyasyonel otokodlayıcı ve UMAP kullanıldı. Bulgular: bazalde bilişsel olarak normal olanlarda metilasyon zıt yönlerde ayrışmıştı: sonradan demans gelişenlerde prevalan demansla uyumlu (r=0,87), yalnızca MCI'ya ilerleyenlerde ters (r=−0,48); 403 CpG genom çapında anlamlıydı. Zenginleşme evreye özgüydü (erken geçişte sinaptik, hücre dışı matriks ve immün süreçler). Sonuç: metilasyon tanıdan yıllar önce farklılaşıyor; MCI tek bir ara durum değil, zıt yönlü seyirler içeriyor.",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1002/alz.72040",
+  "journal": "alz",
+  "title": "Exploratory diagnostic and cognitive stratification value of cutaneous phosphorylated α‐synuclein and tau217 in Parkinson's disease and multiple system atrophy",
+  "authors": "Yihang Han, Yanjuan Wang, Xiaohua Zhu ve ark.",
+  "online": "2026-12-01",
+  "ozet": "Amaç: Parkinson hastalığı (PH) ve multipl sistem atrofisinde (MSA) deri fosforile α-sinüklein ve p-tau217'nin keşifsel tanısal ve bilişsel sınıflama değerini araştırmak. Yöntem: 187 katılımcı (PH-normal biliş 44, PH-MCI 27, PH demans 32, MSA 28+19, sağlıklı kontrol 37); hipotenar deri immünofloresansı, çok basamaklı düzeltmeler, BH-FDR ve bootstrap iç doğrulama. Bulgular: PH ve MSA'da sinir lifi yoğunluğu ve uzunluğu azalmıştı; damar sinirlerinde p-tau217 pozitif alan oranı PH-NC'yi PH-MCI ve PDD'den ayırdı (görünür AUC 0,863 ve 0,829; iyimserlik düzeltmeli 0,754 ve 0,796). Sonuç: yaygın küçük lif nöropatisi var; p-tau217 keşifsel olarak bilişsel durumla ilişkili, dış doğrulama gerekli.",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1002/alz.72048",
+  "journal": "alz",
+  "title": "World Dementia Council Update",
+  "authors": "",
+  "online": "2026-12-01",
+  "ozet": "Dünya Demans Konseyi'nin güncel çalışmalarını bildiren bir güncelleme (update) yazısıdır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1002/alz.72037",
+  "journal": "alz",
+  "title": "FAD mutants suppress VEGFR2 dimerization reducing angiogenesis and neuroprotection",
+  "authors": "Rukmani Pandey, Amira Zarrouk, Poulomi Dey ve ark.",
+  "online": "2026-12-01",
+  "ozet": "Amaç: PS1 ailesel Alzheimer hastalığı (FAD) mutantlarının VEGFR2 işlevi, anjiyogenez, nöroproteksiyon ve biliş üzerindeki etkisini incelemek. Yöntem: yabanıl tip ve PS1 FAD knock-in fareler, endotel hücreleri, PS1 FAD hastası beyin dokusu; γ-sekretaz inhibitörleri (GSI) etkisi. Bulgular: ADAM17 ile kesilen ve γ-sekretazla işlenen VEGFR2 C-terminal fragmanı VCTF1 belirlendi; VCTF1 VEGFR2 monomerlerine bağlanıp dimerizasyonu, anjiyogenezi ve nöroproteksiyonu baskıladı. PS1 FAD mutantları VCTF1 birikimine yol açtı, iskemiye duyarlılığı artırdı ve amiloid/tau anormalliği olmadan bile VEGF-A'nın nöroprotektif ve bilişsel etkisini ortadan kaldırdı; insan PS1 FAD beyninde de benzer bulgular vardı. Sonuç: VCTF1'i azaltan yöntemler FAD hastalarına yarar sağlayabilir.",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1002/alz.72026",
+  "journal": "alz",
+  "title": "Gender bias, communication, and leadership: perspectives from participants in an AWARE PIA initiative in Latin America",
+  "authors": "Greta Keller, Florentina Morello‐Garcia, Amy Kind ve ark.",
+  "online": "2026-12-01",
+  "ozet": "Amaç: Latin Amerika'da nörobilimde cinsiyet yanlılığı, iletişim engelleri ve liderlik algılarını tanımlamak (perspektif makalesi). Yöntem: Buenos Aires'teki AAIC Neuroscience Next 2025 etkinliğinde 35 katılımcının anonim anketi; betimsel istatistik, keşifsel yaşa göre analiz. Bulgular: katılımcıların %88,6'sı fikir belirtirken mesleki güvensizlik, %77,1'i yetkinliğinin farklı sorgulanması ve %77,1'i sahtekârlık sendromu bildirdi; görünüşe dair istenmeyen yorumlar yaygındı ve yaklaşık %80'i olumsuz mesleki sonuç yaşadı. Katılımcılar liderlikte kadın temsilini (%80) ve görünürlüğü (%77,1) önceliklendirdi. Sonuç: yapısal reformlar ve bölgesel liderlik girişimleri gerekli.",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1002/alz.72036",
+  "journal": "alz",
+  "title": "Adaptation of the Harmonized Cognitive Assessment Protocol in Chitwan, Nepal",
+  "authors": "Emily M. Briceño, Nabin Adhikari, Hardik Sapkota ve ark.",
+  "online": "2026-12-01",
+  "ozet": "Amaç: Nepal'in Chitwan bölgesinde nüfus temelli Alzheimer ve ilişkili demans araştırması için Uyumlaştırılmış Bilişsel Değerlendirme Protokolü'nü (HCAP) uyarlamak. Yöntem: toplulukla birlikte, yinelemeli uyarlama; çok disiplinli ekip çeviri ve uyarlama, odak grup, 25 yaşlıyla bilişsel görüşme ve 150 kişilik pilot uygulama. Bulgular: kültürel, dilsel ve okuryazarlık engelleri düzeltildi; pilotta fizibilite güçlüydü, eksik madde yalnızca %4'tü. Sonuç: N-HCAP, Nepalli yaşlılar için erişilebilir bir değerlendirme sağlıyor ve Nepal'de AD/ADRD'nin belirleyicileri, prevalansı ve etkisi için veri üretecek.",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1192/bja.2026.10268",
+  "journal": "bja",
+  "title": "From ‘hysteria’ to postpartum psychosis: rereading ‘The Yellow Wallpaper’",
+  "authors": "Prutha Desai, Femi Oyebode",
+  "online": "2026-11-30",
+  "ozet": "Tarihsel/edebi bir inceleme yazısıdır. Charlotte Perkins Gilman'ın otobiyografik öyküsü 'The Yellow Wallpaper' (1892), doğum sonrası depresyonun psikoza evrilişini ve Dr. Silas Weir Mitchell'in uyguladığı 'dinlenme tedavisi'ni (fiziksel hareketsizlik ve sosyal izolasyon) anlatır. Yazıda hastanın tecridi modern klinik ve kesişimsel (interseksiyonel) bir bakışla ele alınmakta, sağlık sistemindeki yapısal başarısızlıklar ve hastaları insan olarak görme gereği vurgulanmaktadır.",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1192/bja.2026.10238",
+  "journal": "bja",
+  "title": "Gambling disorder: clinical and neurobiological insights and access to care",
+  "authors": "Gisela Simões, Emmert Roberts, Pedro Morgado ve ark.",
+  "online": "2026-11-30",
+  "ozet": "Derleme. Kumar oynama bozukluğu, sosyokültürel, nörobiyolojik ve psikolojik kökenleri olan bir davranışsal bağımlılıktır; dijital ve finansallaşmış kumar ortamları normalleşmeye ve klinik olarak az tanınmasına yol açmıştır. DSM-5 ve ICD-11'de madde kullanım bozukluklarının yanına yerleştirilmesine rağmen tanı ve tedavide boşluklar sürmektedir. Yazı dört bölümde kumarın ahlaki çerçeveden klinik/halk sağlığı çerçevesine geçişini, altta yatan mekanizmaları, tanıma ve tarama engellerini ile psikolojik ve farmakolojik müdahalelerin kanıtını, son olarak erken tanı, kademeli bakım ve daha güçlü düzenleyici çerçeveleri tartışır.",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1017/s1092852926101345",
+  "journal": "cns",
+  "title": "Family history of misophonia and co-occurring neuropsychiatric conditions",
+  "authors": "Salome Alfaro, Diana Bok, Doris Chen ve ark.",
+  "online": "2026-11-30",
+  "pmid": "43109213",
+  "ozet": "Misofoninin aile öyküsü ile birlikte görülen nörop­sikiyatrik durumlar arasındaki ilişkiyi inceleyen bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1017/s1092852926101357",
+  "journal": "cns",
+  "title": "Semaglutide Improves Health-Related Quality of Life in Major Depressive Disorder: a Secondary Analysis of a Randomised Clinical Trial",
+  "authors": "Cristian-Daniel Llach, Sebastian Badulescu, Aniqa Tabassum ve ark.",
+  "online": "2026-11-30",
+  "pmid": "43109210",
+  "ozet": "Majör depresif bozuklukta semaglutidin sağlıkla ilişkili yaşam kalitesi üzerindeki etkisini değerlendiren, bir randomize klinik çalışmanın ikincil analizidir; başlığa göre semaglutid yaşam kalitesini iyileştirmiştir. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1038/s41380-026-03991-9",
+  "journal": "molpsy",
+  "title": "Neuronal O-GlcNAcylation couples exercise-induced metabolic remodeling to dopaminergic neuroprotection",
+  "authors": "Dong Yeol Kim, Junho Jang, Sang-Min Kim ve ark.",
+  "online": "2026-11-30",
+  "ozet": "Egzersizle ortaya çıkan metabolik yeniden düzenlenmenin nöronal O-GlcNAcilasyon aracılığıyla dopaminerjik nöroproteksiyonla ilişkilendirildiğini bildiren temel bilim çalışmasıdır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1038/s41380-026-03959-9",
+  "journal": "molpsy",
+  "title": "Cell-type-specific transcriptomics of clozapine: implications for treatment-resistant schizophrenia",
+  "authors": "Lucía Prohens, David Olivares-Berjaga, Albert Martínez-Pinteño ve ark.",
+  "online": "2026-11-30",
+  "ozet": "Klozapinin hücre tipine özgü transkriptomik etkilerini ve tedaviye dirençli şizofreni açısından çıkarımlarını ele alan bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107127",
+  "journal": "nbr",
+  "title": "Fatty acid taste: time for formal recognition From basic taste controversy to alimentary taste",
+  "authors": "Philippe Besnard, Andrew Costanzo, Russell Keast",
+  "online": "2026-11-30",
+  "pmid": "43110286",
+  "ozet": "Derleme. Tat alma yeteneği besinlerin değerlendirilmesini yönlendirir; uzun zincirli yağ asidine duyarlı reseptörlerin tat tomurcuğu hücrelerinde saptanması yağ asitlerinin ayrı bir tat modalitesi olabileceği hipotezini doğurmuştur, ancak sınıflandırması tartışmalıdır. Yağın orosensoryel algısı tat, somatosensoriyel ve retronazal koku girdilerini birleştirir; serbest yağ asitlerinin besin düzeylerindeki algısal belirginliği düşüktür. Yazarlar moleküler, fizyolojik, nöral ve algısal kriterleri gözden geçirir, diyet ve obezitenin etkisini tartışır ve yağ asidi algısının klasik temel tat yerine 'alimenter tat modalitesi' olarak kavramsallaştırılmasını önerir.",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107128",
+  "journal": "nbr",
+  "title": "Commentary on the Effects of Oxytocin on Specific Behavioral, Affective, and Cognitive Domains",
+  "authors": "Weihua Zhao, Benjamin Becker",
+  "online": "2026-11-30",
+  "pmid": "43110285",
+  "ozet": "Oksitosinin belirli davranışsal, duygulanımsal ve bilişsel alanlar üzerindeki etkilerine ilişkin bir yorum (commentary) yazısıdır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1080/19585969.2026.2760077",
+  "journal": "dcn",
+  "title": "The role of pain - pathways connecting preoperative psychological factors and postoperative depression in women undergoing gynecological surgery",
+  "authors": "Nora Mate-Horvath, Tamas Szekeres, Endre Zima ve ark.",
+  "online": "2026-11-30",
+  "pmid": "43108645",
+  "ozet": "Amaç: ameliyat öncesi psikolojik faktörler, erken postoperatif ağrı ve ameliyat sonrası depresif belirti değişimi arasındaki ilişkiyi incelemek. Yöntem: jinekolojik, onkolojik olmayan abdominal cerrahi geçiren 300 kadında prospektif gözlemsel çalışma; ameliyat öncesi, 2. ve 7. günlerde depresyon, anksiyete, ağrı katastrofizasyonu, affektif mizaç ve ağrı şiddeti ölçüldü (hiyerarşik regresyon, keşifsel aracılık modelleri). Bulgular: yüksek durumluk anksiyete, depresif belirti ve ağrı katastrofizasyonu daha fazla ağrı ve depresyonla ilişkiliydi; 2. gün ağrısı 7. gün depresif belirti değişimiyle ilişkiliydi ve ameliyat öncesi faktörlerle depresyon artışı arasındaki ilişkiye kısmen aracılık etti. Sonuç: psikolojik taramanın ve değiştirilebilir risk faktörlerine dikkatin kişiselleştirilmiş perioperatif bakımı destekleyebileceği belirtildi.",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122804",
+  "journal": "jad",
+  "title": "Capturing self-selection bias due to social media recruitment in the assessment of public mental health",
+  "authors": "Anikó Lovik, Juan González-Hijón, Unnur Anna Valdimarsdóttir ve ark.",
+  "online": "2026-11-30",
+  "pmid": "43110359",
+  "ozet": "Amaç: sosyal medya ile katılımcı alımının kamu ruh sağlığı değerlendirmesinde yarattığı kendi kendini seçme yanlılığını göstermek. Yöntem: 27.950 İsveçli katılımcı; alım yöntemine göre depresyon prevalansı karşılaştırıldı. Bulgular: sosyal medyadan kendiliğinden katılanlarda depresif belirti prevalansı, davet edilenlere göre yaklaşık iki kat yüksekti. Sonuç: yüksek depresyon prevalansı tahminleri kısmen sosyal medyayla güçlenen seçilim yanlılığından kaynaklanıyor olabilir (özet COVID-19 dönemi çalışmalarının kalitesindeki değişkenliğe de değiniyor).",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122790",
+  "journal": "jad",
+  "title": "A systematic review of the efficacy of light therapy in young adults with subthreshold depression",
+  "authors": "Ting Jin, Yu He Xue, Yong Duo Ma ve ark.",
+  "online": "2026-11-30",
+  "pmid": "43110363",
+  "ozet": "Amaç: subklinik depresyonu olan genç erişkinlerde ışık tedavisinin etkisini ve uygulama parametrelerini incelemek. Yöntem: sekiz veri tabanında Ekim 2026'ya kadar taranan sistematik derleme (PROSPERO kayıtlı); 3 bağımsız RKÇ'den 9 çalışma, toplam 416 katılımcı. Bulgular: tüm çalışmalar depresif belirtilerde düzelme bildirdi; bazıları anksiyete, uyku ve nörogörüntüleme göstergelerinde değişim saptadı. Ağırlıklı olarak 8 hafta boyunca günde 30 dk 5000 lx uygulandı; biri 14 gün 10.000 lx kullandı. Sonuç: ışık tedavisi belirtileri iyileştirebilir, ancak bağımsız çalışma sayısı az olduğundan en uygun yoğunluk ve süre belirlenemedi; uzun dönem etkiler incelenmeli.",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122803",
+  "journal": "jad",
+  "title": "Instrument dependence of anhedonia classification in first-episode, drug-naïve major depressive disorder: Implications for anhedonia-targeted trials",
+  "authors": "Hongbin Zhang, Yan Jiang, Shanshan Liu ve ark.",
+  "online": "2026-11-30",
+  "pmid": "43110361",
+  "ozet": "Amaç: ilk atak, ilaç kullanmamış MDB'de anhedoni sınıflamasının ölçeğe bağımlılığını göstermek. Yöntem: kesitsel çalışma; 339 hasta ve 212 sağlıklı kontrol TEPS, DARS ve SHAPS'ı doldurdu; anhedoni, kontrol ortalamasının 1,5 SD ötesi olarak tanımlandı. Bulgular: tüm ölçeklerde hedonik kapasite azalmıştı (1,25–2,23 SD); TEPS'te beklenti bozukluğu tüketim bozukluğunu aştı. Prevalans TEPS'te %36,9, DARS'ta %74,6, SHAPS'ta %74,3 idi; ölçekler arası uyum zayıf-orta (κ=0,25–0,26; DARS-SHAPS κ=0,48). Sonuç: ölçek seçimi kaç ve hangi hastaların anhedonik sayılacağını belirler; anhedoniyi hedefleyen çalışmalarda bu seçim gerekçelendirilmelidir. Sınırlılıklar: tek merkez, kesitsel öz bildirim, dış referans standardı yok.",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1111/bdi.70206",
+  "journal": "bd",
+  "title": "The Domain‐Specific Effects of Lithium on Cognition in Bipolar Disorder: A Meta‐Analysis by the ISBD Targeting Cognition Task Force",
+  "authors": "Matthew Tennant, Katie Douglas, Emily Barrett ve ark.",
+  "online": "2026-11-30",
+  "ozet": "Amaç: lityum kullanan ve kullanmayan bipolar bozukluklu kişilerin bilişsel işlevlerini karşılaştırmak. Yöntem: ISBD Biliş Görev Gücü'nün PRISMA'ya uygun meta-analizi; 30 çalışma, N=4656. Bulgular: lityum grubunda çalışma belleği (d=0,37), görsel öğrenme-bellek (d=0,44) ve sözel öğrenme-bellek (d=0,16) daha iyi; işlem hızı daha yavaştı (d=−0,21). Dikkat, muhakeme/problem çözme, sosyal biliş ve bileşik ölçümlerde anlamlı fark yoktu. Sonuç: lityumun bilişsel alanlara farklı etkileri var; kesitsel verilerde endikasyon karıştırıcılığı dışlanamaz.",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1111/bdi.70203",
+  "journal": "bd",
+  "title": "Sleep Architecture Mapping Across Different Polarities in Bipolar Disorder Using Wearable Technology",
+  "authors": "Ramzi Halabi, Mirkamal Tolend, Christina Gonzalez‐Torres ve ark.",
+  "online": "2026-11-30",
+  "ozet": "Amaç: bipolar bozuklukta kutuplara göre uyku mimarisini giyilebilir teknolojiyle tanımlamak. Yöntem: iki Kanada kliniğinden BB I/II tanılı 178 erişkin; ortalama 16,1 ay boyunca hipnogramlar ve günlük uyku değişkenleri, haftalık PHQ-9 ve ASRM ile ötimi, depresyon ve hipomani olarak sınıflandı. Bulgular: ötimide uyku evre geçişleri düzgündü; depresif dönemlerde derin uyku (medyan 1,60 sa) ve toplam uyku en uzun, hipomanide derin uyku (1,37 sa), REM latansı ve toplam uyku (7,28 sa) en kısaydı, evre geçişleri en rastgele ve uyku en parçalıydı. Sonuç: BB kutuplarında farklı uyku mimarileri vardır; giyilebilir teknoloji hastalık seyrinde uyku izlemini destekler.",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1016/j.brs.2026.103272",
+  "journal": "brs",
+  "title": "Ultrasonic potentiation of ketamine neuromodulation",
+  "authors": "Kanchan Sinha Roy, Payton Martinez, Sedona N. Ewbank ve ark.",
+  "online": "2026-11-30",
+  "pmid": "43110117",
+  "ozet": "Amaç: ketamin yüklü ultrason ile aktive olan lipozomların (SonoKet) ve odaklanmış ultrasonun (FUS) nörotransmitter yanıtına etkisini incelemek. Yöntem: uyanık sıçanlarda mPFC, NAc ve retrosplenial kortekste SPME-LC-MS/MS ile ketamin ve metabolitleri, glutamat, GABA, 5-HT ve dopamin ölçüldü; SonoKet, serbest ketamin veya salin sonrası FUS uygulandı. Bulgular: tek başına FUS etkisizdi; FUS serbest ketamin (0,75 mg/kg) yanıtını artırdı. SonoKet bölgeye özgü glutamat, GABA, 5-HT ve dopamin artışları yaptı (glutamat, GABA ve NAc dopamininde sinerji); bu artışlar 10 mg/kg serbest ketaminle benzer veya daha yüksekti. Sonuç: FUS ketaminin nörotransmitter salımını güçlendirir; bu, disosiyatif ve kötüye kullanım ilişkili etkileri sınırlayarak ketamin tedavisini artırabilir.",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1016/j.brs.2026.103265",
+  "journal": "brs",
+  "title": "Magnetic activation of electrically active cells",
+  "authors": "Guillaume Duret, Samantha Coffler, Ben Avant ve ark.",
+  "online": "2026-11-30",
+  "pmid": "43110118",
+  "ozet": "Amaç: yavaş değişen manyetik alanların, dış kofaktör olmadan uyarılabilir hücrelerde yanıt oluşturup oluşturmadığını ve mekanizmasını belirlemek. Yöntem: 200 ms'de 500 mT'ye ulaşan kalıcı mıknatısla uyarılan spiking HEK hücreleri; >7.500 mikropatternli hücre kümesinde kalsiyum görüntüleme, farmakolojik bloker ve MIN6 beta hücreleriyle ko-kültür. Bulgular: yanıt nadir (yaklaşık 50 kümede 1) ama hızlı ve tekrarlanabilirdi (200 ms içinde kalsiyum geçişleri); gadolinyum ve TRP kanal inhibisyonu yanıtı azalttı, Piezo inhibisyonu etkilemedi; ko-kültürde insülin üretimi arttı. Sonuç: indüklenen elektrik alanı, ısınma veya ROS yanıtı açıklamıyor; mekanoalgılayıcı TRP yolakları (hipotez) rol oynuyor olabilir ve kofaktörsüz hızlı manyetik kontrole yol açabilir.",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1016/j.clinph.2026.2112482",
+  "journal": "clinph",
+  "title": "Deep brain stimulation artifacts in magnetoencephalography: characterization and suppression techniques: systematic review",
+  "authors": "Saar Kariv, Gillian Witten, Zainab Afzali Kusha ve ark.",
+  "online": "2026-11-30",
+  "ozet": "Derin beyin stimülasyonunun manyetoensefalografide (MEG) oluşturduğu artefaktların özellikleri ve bastırma tekniklerini inceleyen bir sistematik derlemedir. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1016/j.clinph.2026.2112483",
+  "journal": "clinph",
+  "title": "Electric field modeling reveals inter-target and inter-individual variability in induced TMS dose in obsessive-compulsive disorder",
+  "authors": "Hidde J. Woerdman, Sophie M.D.D. Fitzsimmons, Willem de Haan ve ark.",
+  "online": "2026-11-30",
+  "ozet": "Obsesif-kompulsif bozuklukta TMS ile indüklenen dozun, hedefler arası ve bireyler arası değişkenliğini elektrik alan modellemesiyle inceleyen bir çalışmadır; başlığa göre doz anlamlı değişkenlik göstermektedir. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1016/j.clinph.2026.2112484",
+  "journal": "clinph",
+  "title": "Functional correlates of aperiodic EEG activity in mild cognitive impairment",
+  "authors": "Genevieve Z. Steiner-Lim, Aland Astudillo, Jack S. Fogarty ve ark.",
+  "online": "2026-11-30",
+  "ozet": "Hafif bilişsel bozuklukta aperiyodik EEG aktivitesinin işlevsel korelatlarını inceleyen bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1016/j.euroneuro.2026.113908",
+  "journal": "enp",
+  "title": "Between the gums and the mind: A preclinical in vivo model of schizophrenia and periodontitis",
+  "authors": "Javier Robledo-Montaña, María Martínez, David Martín-Hernández ve ark.",
+  "online": "2026-11-30",
+  "ozet": "Şizofreni ve periodontitin birlikteliğini inceleyen klinik öncesi in vivo (hayvan) modeli sunan bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-01"
+ },
+ {
+  "doi": "10.1016/j.jagp.2026.11.011",
+  "journal": "ajgp",
+  "title": "Interpreting Psychiatric Diagnoses, Psychotropic Exposure, and Mortality in Dementia",
+  "authors": "Kevin O’Hara-Veintimilla",
+  "online": "2026-11-30",
+  "ozet": "Demansta psikiyatrik tanıların, psikotrop ilaç maruziyetinin ve mortalitenin yorumlanmasını ele alan bir yazıdır (muhtemelen yorum/yanıt yazısı). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-01"
+ },
+ {
   "doi": "10.1002/alz.71990",
   "journal": "alz",
   "title": "Associations of outdoor and household air pollution levels with cognitive performance in older adults in India",
@@ -61,8 +332,9 @@
   "title": "Ecological momentary assessment of anxiety and depression in individuals with early-treated phenylketonuria",
   "authors": "Braden E. Hayse, Sean P. Lane, Shifali Singh ve ark.",
   "online": "2026-11-28",
-  "ozet": "Erken tedavi edilmiş fenilketonürili (PKU) bireylerde anksiyete ve depresyonun ekolojik anlık değerlendirme (EMA) yöntemiyle incelendiği bir çalışma. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-29"
+  "ozet": "Amaç: erken tedavi edilmiş fenilketonürili (PKÜ) erişkinlerde anksiyete ve depresyonu gerçek yaşamda ekolojik anlık değerlendirmeyle (EMA) incelemek. Yöntem: 30 PKÜ'lü ve 30 demografik olarak benzer kontrol; 7 gün boyunca günde 4 kez akıllı telefonla EMA (toplam 1384 değerlendirme), anksiyete, depresyon ve işlem hızı görevi; ayrıca geriye dönük ölçekler. Bulgular: uyum %82,4; anlık analizlerde PKÜ grubunda anksiyete ve depresyon daha yüksek, işlem hızı daha kötüydü; geriye dönük ölçeklerde anlamlı fark yoktu. Phe düzeyleri duygudurum şiddeti veya işlem hızıyla ilişkili değildi. Sonuç: EMA, geleneksel ölçeklerin yakalayamadığı farkları saptadı ve nadir popülasyonlarda yararlı olabilir.",
+  "added": "2026-11-29",
+  "pmid": "43110362"
  },
  {
   "doi": "10.1016/j.jad.2026.122794",
@@ -70,8 +342,9 @@
   "title": "Implicit self-esteem in individuals with elevated depressive symptoms versus non-depressed controls: A meta-analysis",
   "authors": "Yixue Lou, Ying Mei, Chenxiao Wu ve ark.",
   "online": "2026-11-28",
-  "ozet": "Depresif belirtileri yüksek bireylerle depresif olmayan kontrollerde örtük benlik saygısını karşılaştıran bir meta-analiz. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-29"
+  "ozet": "Amaç: depresif belirtileri yüksek kişilerde örtük benlik saygısının kontrollerden farkını belirlemek. Yöntem: meta-analiz; 22 çalışma, 1660 katılımcı (772 depresif belirtili, 888 kontrol), klinik ve klinik olmayan örneklemler; rastgele etkili model. Bulgular: depresif belirtisi yüksek bireylerde örtük benlik saygısı küçük ama anlamlı derecede düşüktü (Hedges g=−0,21; %95 GA −0,38 ile −0,03); heterojenite orta-yüksek (I²=%52,28) ve yordama aralığı sıfırı içeriyordu (−0,75 ile 0,34). Klinik durum anlamlı bir moderatör değildi; yayın yanlılığı kanıtı yoktu. Sonuç: etki ortalamada küçüktür ve çalışmalar arası değişkenlik genellenebilirliği sınırlar.",
+  "added": "2026-11-29",
+  "pmid": "43110358"
  },
  {
   "doi": "10.1016/j.jad.2026.122798",
@@ -89,8 +362,9 @@
   "title": "Gyral and sulcal morphological brain network alterations in adolescents with bipolar disorder, major depressive disorder, and schizophrenia",
   "authors": "Jing Wang, Shize Li, Jianshan Chen ve ark.",
   "online": "2026-11-28",
-  "ozet": "Ergenlerde bipolar bozukluk, majör depresif bozukluk ve şizofreni'de gyral ve sulkal morfolojik beyin ağı değişikliklerini inceleyen bir çalışma. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-29"
+  "ozet": "Amaç: BB, MDB ve şizofrenili ergenlerde girus ve sulkus morfolojik beyin ağı değişikliklerini karşılaştırmak. Yöntem: T1 MRG; 61 BB, 73 MDB, 55 şizofreni ve 181 sağlıklı kontrol; kortikal kalınlık, fraktal boyut, girifikasyon indeksi ve sulkal derinlikle tek-birey morfolojik ağlar (GS-GS, G-G, S-S). Bulgular: üç bozuklukta da kontrollere göre bozukluk ve ağa özgü morfolojik benzerlik değişiklikleri vardı; BB ve şizofrenide GS-GS ve S-S ağlarında benzerlik azalmıştı; MDB'de hem artış hem azalma görüldü. Global topolojik değişiklikler MDB ve şizofrenide (daha fazla ayrışma, daha az bütünleşme) vardı, BB'de yoktu; şizofrenide S-S ağ ölçümleri dikkat/uyanıklık performansıyla ilişkiliydi. Sonuç: sulkal ağ organizasyonu şizofrenideki bilişsel işlev bozukluğuyla özellikle ilişkili olabilir.",
+  "added": "2026-11-29",
+  "pmid": "43110360"
  },
  {
   "doi": "10.1111/bdi.70212",
@@ -144,8 +418,9 @@
   "title": "A dual-engine model of maladaptive daydreaming in ADHD: A convergent dopaminergic and attentional co-regulation loop",
   "authors": "Allan Bendjaballah",
   "online": "2026-11-28",
-  "ozet": "Başlığa göre DEHB'de maladaptif hayal kurmayı açıklamak için dopaminerjik ve dikkat eş-düzenleme döngüsünü birleştiren 'çift motorlu' bir model öneren bir yazıdır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-28"
+  "ozet": "Kuramsal model (hipotez) makalesi. DEHB ile uyumsuz hayal kurma (MD) birlikteliğini açıklamak için 'Çift Motor Modeli' önerilir: düşük uyarılma dönemlerinde tonik dopaminerjik eksiklik (görev kaynaklı disfori) ve prefrontal inhibisyon yetersizliği ile Varsayılan Mod Ağı aktivasyonundan doğan dikkat taşması birleşir; MD, frontostriatal ağda telafi edici bir eşdüzenleme döngüsü olarak varsayılır ve ödül tahmin hatası mekanizmasıyla dopamin salımını geçici artırabilir. Yazarlar her halkayı kanıt düzeyine göre derecelendirir; dinamik nedensel modelleme, [11C]raklopirid PET ve metilfenidat sınaması önerir. Model desteklenirse klinik odak davranışsal baskılamadan temel eksikliğin dengelenmesine kayabilir.",
+  "added": "2026-11-28",
+  "pmid": "43111087"
  },
  {
   "doi": "10.1016/j.jad.2026.122755",
