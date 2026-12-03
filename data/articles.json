@@ -1,5 +1,217 @@
 [
  {
+  "doi": "10.1016/j.neubiorev.2026.107130",
+  "journal": "nbr",
+  "title": "Shaping Vigilance and Sustained Attention Through Non-Invasive Brain Stimulation: A Systematic Scoping Review of Behavioral Outcomes",
+  "authors": "Giovanna C. Del Sordo, Megan H. Papesh",
+  "online": "2026-12-03",
+  "pmid": "43126392",
+  "ozet": "Sağlıklı erişkinlerde sürekli dikkat ve uyanıklığı (vigilans) invazif olmayan beyin uyarımı (tDCS, tACS, TMS, tRNS) ile modüle eden 52 çalışmayı (N=2.458) inceleyen sistematik bir kapsam (scoping) derlemesidir. Tüm uyarım yöntemlerinde ve bölgelerinde, özellikle yanıt süresinde, etkisiz sonuçlar baskındı; iyileşme bildirildiğinde bu çoğunlukla hız değil doğruluk ve algısal duyarlılıktaydı. Sonuçlar uyarım yönteminden çok görev gereksinimlerine göre değişti; sol prefrontal uyarım bazı protokollerde zihin dalmasını artırdı. Yazarlar NIBS'in sürekli dikkate tek bir yetenek olarak etki etmediğini, uyarım hedefi, zamanlaması ve dozunun görev ve kişinin başlangıç durumuyla uyumunun gelecek araştırmanın önceliği olduğunu belirtiyor.",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122795",
+  "journal": "jad",
+  "title": "Differential associations of analytical and self-focused rumination with sadness, helplessness, and depression severity: A study of stressor-exposed depressed and non-depressed adults",
+  "authors": "Aziz Mukadam, Ajay Kumar, Paulomi M. Sudhir ve ark.",
+  "online": "2026-12-03",
+  "pmid": "43126220",
+  "ozet": "Amaç, Analitik Ruminasyon Hipotezi (ARH) ile yapıcı/yapıcı olmayan tekrarlayıcı düşünce modellerini, depresif ve stresöre maruz kalmış depresif olmayan erişkinlerde nedensel analiz (CA), problem çözme analizi (PSA) ve kendine odaklı ruminasyon (SR) açısından karşılaştırmaktır. Kesitsel çalışmada 68 tedavi-naif veya minimal tedavi almış MDB/kalıcı depresif bozukluk hastası ve 67 kontrol (N=135; 18–55 yaş) ölçekleri doldurdu. Depresif grup daha fazla stresör alanı, daha yüksek SR, çaresizlik ve üzüntü ile daha düşük PSA bildirdi (rb = −0,57); CA grupta düşük değildi, yalnızca bu örnekte türetilen 13 maddelik çözümde hafif yüksekti (rb=0,28). Regresyonda PSA katsayıları belirlenen alfa düzeyini karşılamadı; stresör sayısı ve SR distresin en tutarlı korelatlarıydı. Yazarlar bulguların ARH'nin öngördüğü genel analiz artışından çok korunmuş problem temsili ile azalmış problem çözmeyle uyumlu olduğunu, ancak kesitsel tasarım ve öz bildirim nedeniyle sonuçların ön nitelikte olduğunu belirtiyor.",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122799",
+  "journal": "jad",
+  "title": "Predicting suicidality from crisis symptoms: A two-part multilevel analysis of ecological momentary assessment data",
+  "authors": "Catherine A. Sappenfield, Thania Galvan, Gregory P. Strauss ve ark.",
+  "online": "2026-12-03",
+  "pmid": "43126219",
+  "ozet": "Amaç, İntihar Krizi Sendromu (SCS) belirtilerinin intihar düşüncesi (SI) ile zamansal ilişkisini incelemektir. Toplumdan 127 erişkinin ekolojik anlık değerlendirme (EMA) verileri üç iki-parçalı hurdle modeliyle analiz edildi. Başlangıçta bildirilen SCS belirtileri sonraki ay boyunca daha yüksek SI olasılığı ve şiddetini öngördü; kişi içi EMA'daki SCS belirtileri aynı zaman noktasındaki SI olasılığını ve şiddetini öngördü ancak bir sonraki EMA değerlendirmesindeki SI'yı öngörmedi. Yazarlar SCS belirtilerinin hem kişiler arası kalıcı farklarla hem de anlık kişi içi dalgalanmalarla ilişkili olduğunu, ancak sonraki saatlerdeki SI için daha az sağlam yordayıcılar olabileceğini belirtiyor.",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1192/bja.2026.10272",
+  "journal": "bja",
+  "title": "Adult attention-deficit hyperactivity disorder: issues of diagnosis, demand and proportionate care",
+  "authors": "Bhathika Perera",
+  "online": "2026-12-02",
+  "ozet": "Yetişkin DEHB'nin halk sağlığı boyutunu ele alan bir editoryal/yorum yazısıdır. Güncel tanı ölçütlerinin yorumlanmasındaki değişkenlik, tahmini toplum prevalansı ile değerlendirme talebi arasındaki fark, DEHB'li olan ve olmayan kişilerde ortak görülen belirtilerin kendini tanımlamayı ve değerlendirme başvurularını artırması tartışılır. Uzayan bekleme listeleri ve tanı almanın olası yararları da ele alınır.",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1001/jamapsychiatry.2026.4020",
+  "journal": "jamap",
+  "title": "Impact of Fasting on Cortical Excitability and Affective Symptoms",
+  "authors": "Susanne Meinert, Nikos Chalas, Kathleen Thume ve ark.",
+  "online": "2026-12-02",
+  "ozet": "Amaç, mental bozukluklarla ilişkili LPC-ATX-LPA ekseninin metabolik modülasyonunun (açlık) farelerdeki etkilerinin insanlarda da görülüp görülmediğini incelemektir. Almanya'da (Münster) sağlıklı erkeklerde (18–49 yaş) 48 veya 72 saat su ile açlık ile tokluk koşullarının karşılaştırıldığı, denge sağlanmış (counterbalanced) iki çalışmadan oluşan randomize klinik çalışma yapıldı (toplam 60 katılımcı). Açlık, ruhsal belirtileri (BDI: 1,81'den 7,00'a) ve LPA18:1 düzeylerini artırdı; MEG'de 1/f üssü azaldı (kortikal eksitasyon artışı ile uyumlu), GFAP arttı, beyaz cevher bütünlüğü ve gri cevher hacmi azaldı; gri cevher değişimleri NMDA ile pozitif, GABA-A yoğunluğu ile negatif ilişkiliydi. Yazarlar, LPC-ATX-LPA sinyalinin insanda artmış kortikal eksitabilite ve astrosit ilişkili belirteçlerle bağlantılı olduğunu bildiriyor.",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1001/jamapsychiatry.2026.4138",
+  "journal": "jamap",
+  "title": "Trends in Adolescent Major Depressive Episodes and Receipt of Treatment",
+  "authors": "Joshua Breslau, Ryan K. McBain, Alyssa Burnett ve ark.",
+  "online": "2026-12-02",
+  "pmid": "43123582",
+  "ozet": "Ergenlerde majör depresif epizod ve tedaviye ulaşma eğilimlerini inceleyen kısa bir çalışmadır. Yalnızca tek cümlelik özet mevcut olduğundan sonuçlar belirtilmemiştir. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1001/jamapsychiatry.2026.4038",
+  "journal": "jamap",
+  "title": "Mitochondrial Complex I in Schizophrenia",
+  "authors": "Ekaterina Shatalina, Thomas Whitehurst, Ellis Chika Onwordi ve ark.",
+  "online": "2026-12-02",
+  "ozet": "Amaç, şizofrenide beyin mitokondriyal kompleks I düzeylerinin düşük olup olmadığını, antipsikotiklerin etkisini ve kompleks I'in metilen mavisiyle atlatılmasının görev ilişkili nöral aktiviteyi değiştirip değiştirmediğini araştırmaktır. Çalışma 1'de [18F]BCPP-EF PET ile 41 şizofreni hastası ve 25 kontrol karşılaştırıldı; ayrıca sıçanlarda olanzapin deneyi ve 42 katılımlı plasebo kontrollü, çift kör, çapraz tasarımlı metilen mavisi (0,5 mg/kg) fMRG çalışması yapıldı. Şizofrenide VT anlamlı derecede düşüktü (21,929 vs 24,880 mL/cm³; Hedges g = −0,825; P = .006); bu durum ilaçlı ve ilaçsız alt gruplarda da görüldü ve antipsikotik dozuyla ilişkili değildi. Olanzapin sıçanlarda kompleks I'i anlamlı değiştirmedi. Metilen mavisi kontrollerde etkisizken şizofrenide kodlama fazı aktivitesini azalttı, geri çağırma fazı aktivitesini artırdı. Yazarlar kompleks I'in terapötik hedef olarak incelenmesini destekliyor.",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1001/jamapsychiatry.2026.4064",
+  "journal": "jamap",
+  "title": "Protecting Individual Agency in an Ecosystem of Artificial Intelligence Agents",
+  "authors": "Aaron J. Gorelik, Ryan Bogdan, Jacqueline R. Bullis",
+  "online": "2026-12-02",
+  "pmid": "43123561",
+  "ozet": "Yapay zekâ ajanlarından oluşan bir ekosistemde bireysel özerkliğin (agency) korunmasını tartışan bir görüş yazısıdır. Yalnızca tek cümlelik özet mevcut olduğundan ayrıntılar belirtilmemiştir. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1016/s2215-0366(26)00369-x",
+  "journal": "lanpsy",
+  "title": "Reaching out to people experiencing acute suicidal crises",
+  "authors": "Annette Erlangsen",
+  "online": "2026-12-02",
+  "pmid": "43126173",
+  "ozet": "Akut intihar krizi yaşayan kişilere ulaşılması konusunu ele alan bir yorum/editoryal yazıdır. Özet mevcut olmadığından içerik başlıktan çıkarılmıştır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1016/s2215-0366(26)00335-4",
+  "journal": "lanpsy",
+  "title": "Brief and remotely delivered psychosocial interventions for people with serious mental health problems and a recent suicidal crisis in the UK (RAPID trial): an adaptive, multi-arm, multi-stage, randomised controlled trial",
+  "authors": "Anthony P Morrison, Melissa Pyle, Cheyann Heap ve ark.",
+  "online": "2026-12-02",
+  "pmid": "43126172",
+  "ozet": "Amaç, ciddi ruhsal sorunu olup yakın zamanda intihar krizi geçiren kişilerde uzaktan sunulan üç psikososyal müdahalenin (SAFETEL, PREVAIL, BrighterSide) psikiyatrik yatışı azaltmadaki etkinliğini değerlendirmektir. RAPID, Birleşik Krallık NHS kriz hizmetlerinde yürütülen tek kör, adaptif, çok kollu, çok aşamalı bir RKÇ'dir; 954 katılımcı rastgele atandı (olağan tedavi n=422, PREVAIL n=168, SAFETEL n=310, BrighterSide n=54), birincil sonuç 6 ayda herhangi bir psikiyatrik yatıştı. SAFETEL (düzeltilmiş risk farkı −%3,8; %95 GA −9,4 – 1,8; p=0,190), PREVAIL (−%0,8; p=0,386) ve BrighterSide (+%1,5; p=0,584) olağan tedaviye göre yatışları anlamlı azaltmadı. BrighterSide etkisizlik ve düşük katılım nedeniyle, PREVAIL ara analizden sonra sonlandırıldı; 761 ciddi advers olay kaydedildi, yalnızca biri kesin ilişkili bulundu.",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1017/s0033291726106667",
+  "journal": "psymed",
+  "title": "Can passive smartphone sensors predict alcohol or cannabis use in body dysmorphic disorder? A machine learning study with multiple validation frameworks",
+  "authors": "Hilary Weingarden, Geneva K. Jonathan, Kiran Kaur ve ark.",
+  "online": "2026-12-02",
+  "ozet": "Beden dismorfik bozukluğunda (BDB) pasif akıllı telefon sensörlerinin günlük alkol ve kannabis kullanımını öngörüp öngöremediği araştırıldı. 83 erişkin BDB hastasında 28 güne kadar ekolojik anlık değerlendirme ve pasif sensör verisi (GPS, akselerometre) toplandı; 15 özellikle (7 sensör, 8 demografik) rastgele orman modelleri üç farklı doğrulama çerçevesinde test edildi. Kişi içi zaman-bölümlü doğrulamada AUC alkol için 0,83, kannabis için 0,89 iken kullanıcı-bölümlü doğrulamada şansa yakın düştü (0,54–0,57); yalnızca demografik modeller tam model kadar başarılıydı ve kişiye özgü temel oran modeli daha yüksek AUC verdi (0,86 ve 0,93). Yazarlar, görünen doğruluğun kullanımın ne zaman olduğunu değil kimin kullandığını yansıttığını, mobilite temelli algılamanın henüz anlık müdahaleleri yönlendirmeye hazır olmadığını belirtiyor.",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1017/s0033291726106436",
+  "journal": "psymed",
+  "title": "Adapting the Psychotic Symptom Rating Scales (PSYRATS)-Voices subscale to assess hallucinations in other modalities",
+  "authors": "Emmanuelle Peters, Wai-Fung Tsang, Luca Besso ve ark.",
+  "online": "2026-12-02",
+  "ozet": "Amaç, PSYRATS-Voices alt ölçeğini işitsel olmayan (görsel, dokunsal vb.) varsanılara genişleten PSYRATS-HOMS alt ölçeğinin psikometrik özelliklerini doğrulamaktır. Psikoz ve TSSB birlikteliği olan, STAR çalışmasına alınmış örneklemde (305 hastanın 255'i ses dışı varsanı bildirdi, 242'si ölçeği tamamladı) ölçek ve termometre görseli kullanılan öz bildirimli sürekli sürümü (HOMS-Continuous) değerlendirildi. Temel bileşen analizi PSYRATS-Voices ile aynı üç bileşenli yapıyı (duygusal, fiziksel, bilişsel) gösterdi; McDonald omega 0,89 (HOMS) ve 0,86 (sürekli sürüm) ile iç tutarlılık iyiydi, iki sürüm arasındaki korelasyonlar iyi eşzamanlı geçerlik gösterdi (0,69–0,94) ve değerlendirici geri bildirimi olumluydu. Yazarlar PSYRATS-HOMS'un geçerli ve klinik/araştırma kullanımı için yararlı bir ek ölçek olduğunu belirtiyor.",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1017/s0033291726104723",
+  "journal": "psymed",
+  "title": "Interpreting ethnic differences in psychiatric detention: the denominator problem",
+  "authors": "Swaran P. Singh",
+  "online": "2026-12-02",
+  "pmid": "43122692",
+  "ozet": "Psikiyatrik zorunlu yatışlarda etnik farklılıkların yorumlanmasında payda (denominator) sorununu ele alan bir yazıdır. Yalnızca başlık ve makale görseli erişilebilir olduğundan içerik başlıktan çıkarılmıştır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1017/s0033291726106709",
+  "journal": "psymed",
+  "title": "Cross-generational familial association of adverse childhood experiences in families with parental schizophrenia or bipolar disorder and population-based controls: The Danish High Risk and Resilience Study – VIA 11",
+  "authors": "Nicoline Hemager, Sinnika Birkehøj Rohd, Maja Gregersen ve ark.",
+  "online": "2026-12-02",
+  "ozet": "Amaç, şizofreni veya bipolar bozukluk tanılı ebeveyni olan ailelerde birincil bakım verenler ile 11 yaşındaki çocuklar arasında olumsuz çocukluk çağı deneyimlerinin (ACE) kuşaklar arası ilişkisini incelemektir. Danimarka High Risk and Resilience Study (VIA 11) kapsamında 441 bakım veren ve 434 çocuğu içeren kohortta ACE anketi ve Childhood Trauma Screener kullanıldı. Kontrollere göre risk altındaki ailelerin bakım verenleri duygusal istismar, cinsel istismar veya duygusal ihmali daha sık bildirdi (Cohen d 0,27–0,44); şizofreni için yüksek riskli çocuklarda duygusal istismar riski arttı (OR=2,40; %95 GA 1,43–4,02). Duygusal istismar bildiren bakım verenlerin çocuğunun da klinik eşiğin üzerinde puanlama olasılığı daha yüksekti (OR=3,22; %95 GA 1,43–7,26). Yazarlar bu ilişkinin ailesel yüksek risk durumundan bağımsız göründüğünü ve yalnızca hasta ebeveynlerin değil bakım verenlerin de müdahale hedefi olabileceğini belirtiyor.",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1038/s41380-026-03960-2",
+  "journal": "molpsy",
+  "title": "Early life adversity and pregenual ACC glucose metabolism in depression: a longitudinal J-resolved MRS and psychotherapy study",
+  "authors": "Eleonora Fadel, Niklaus Zoelch, Simone Grimm ve ark.",
+  "online": "2026-12-02",
+  "ozet": "Amaç, erken yaşam olumsuzluklarının (ELA) ve majör depresif bozukluğun (MDB) pregenual ön singulat korteks (pgACC) glukoz ve laktat düzeyleriyle ilişkisini ve psikoterapiyle değişimini incelemektir. 2 boyutlu J-çözümlü proton MRS ile 27 sağlıklı kontrol ve 38 MDB hastasında pgACC ve aMCC ölçüldü; 20 hasta yaklaşık 6 aylık doğal seyirli psikodinamik psikoterapi sonrası yeniden tarandı. ELA, pgACC glukozuyla tanıya özgü ilişki gösterdi: MDB'de yüksek ELA düşük glukozla, kontrollerde yüksek glukozla ilişkiliydi; laktatta ve aMCC'de böyle bir etki yoktu. Depresif belirtiler psikoterapiyle azaldı ancak belirti değişimi glukoz veya laktat değişimiyle ilişkili değildi. Yazarlar ELA'nın pgACC glukoz metabolizması üzerinden MDB heterojenitesine katkıda bulunabileceğini, bulguların daha büyük kontrollü çalışmalara temel oluşturduğunu belirtiyor.",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107131",
+  "journal": "nbr",
+  "title": "Goals, routes, and strategies: neural mechanisms of value coding in goal-directed navigation across species",
+  "authors": "Thackery I Brown, Aaron A Wilber, Shantanu P Jadhav",
+  "online": "2026-12-02",
+  "pmid": "43119317",
+  "ozet": "Hedefe yönelik navigasyonda değer kodlamasının nörobiyolojisini hayvan elektrofizyolojisi, devre manipülasyonları ve insan nörogörüntülemesi bulgularıyla türler arası sentezleyen bir derlemedir. Üç ana tema öne çıkar: hipokampus ve entorinal korteksin bağlama duyarlı haritalar ve aday rota dizileri üretmesi, ventral striatum, orbitofrontal korteks ve dopaminerjik orta beynin hedef ve rotaların ödül değerini atamada rol alması; alosentrik-egosentrik koordinasyonun hipokampal-retrosplenial-anterior talamik-paryetal ağa dayanması; strateji düzeyinde değerlemenin dorsomedial ve lateral prefrontal kortekslerle riski/belirsizliği tartarken ilişkili olması. Nedensel mekanizmaların ayırt edilmesi, türler arası prefrontal benzerlikler ve aversif değerlik ile merakın etkisi gibi bilgi boşlukları vurgulanır.",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107132",
+  "journal": "nbr",
+  "title": "Hive Immunity: How the Social Brain Aligns Immune Systems for Collective Protection",
+  "authors": "Simone G. Shamay-Tsoory",
+  "online": "2026-12-02",
+  "pmid": "43126391",
+  "ozet": "Derleme/kuramsal bir makaledir. Yazar, hastalık ipuçlarının algılanmasının gözlemcilerde öngörüsel bağışıklık yanıtı doğurabildiği bulgularından yola çıkarak, enfekte bireyler ile sosyal partnerleri arasında bağışıklık yanıtlarının eşgüdümlendiği 'bağışıklık hizalanması' (immune alignment) kuramını önerir. Bu hizalanmanın bakım vermeyi kolaylaştırırken kendini korumayı artırabileceği, nöral olarak beyin-bağışıklık ve olasılıkla beyin-beyin etkileşimleri ile empati, ödül ve belirginlik sistemlerince desteklendiği öne sürülür. Kuram geçici niteliktedir; psikopatoloji ve toplumsal sağlık açısından çıkarımları vardır ve doğrudan ampirik testler gelecekteki çalışmalara bırakılmıştır.",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1002/14651858.cd016423",
+  "journal": "cdsr",
+  "title": "Experiences and perceived impacts of care pathways for bereaved family members following sudden and unexpected child death in high-income countries: a qualitative evidence synthesis",
+  "authors": "Seilin Uhm, Katherine Hunt, Somang Nam ve ark.",
+  "online": "2026-12-02",
+  "pmid": "43122506",
+  "ozet": "Bu, Cochrane nitel sentez derlemesinin protokolüdür. Yüksek gelirli ülkelerde 7 günlük ile 18 yaş altı çocukların ani ve beklenmedik ölümü sonrasında yas tutan aile üyelerinin bakım yollarına (iletişim, destek, soruşturma, takip, çok kurumlu bakım) ilişkin deneyimlerini ve algıladıkları psikolojik, sosyal, pratik, ilişkisel ve ekonomik etkileri sentezlemeyi amaçlar. Ayrıca aile, hizmet ve geniş bağlamın bu deneyimleri nasıl şekillendirdiği, bakımın ailelerin ihtiyaçlarına, aile merkezlilik ve eşitlik açısından nasıl yanıt verdiği araştırılacaktır. Henüz sonuç yoktur.",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1016/j.brs.2026.103275",
+  "journal": "brs",
+  "title": "Subcallosal cingulate functional connectivity associated with remission following electroconvulsive therapy: a pilot study in treatment-resistant depression",
+  "authors": "Adèle Henensal, David Attali, François Ramon ve ark.",
+  "online": "2026-12-02",
+  "pmid": "43126274",
+  "ozet": "Amaç, tedaviye dirençli depresyonda (TDD) bazal subkallozal singulat (SCC) fonksiyonel bağlantısının EKT yanıtını öngörüp öngörmediğini ve DMN bağlantı değişimlerinin klinik iyileşmeyle ilişkisini araştırmaktır. Boylamsal pilot çalışmada EKT alan 30 TDD hastası ve 22 sağlıklı kontrol (MADRS ve istirahat fMRG: başlangıç, 5. seans, tedavi sonu) incelendi. EKT SCC–medial prefrontal korteks bağlantısını azalttı (pFDR=0,001); bazal sol prefrontal bir küme remitörleri ayırt etti ve SCC bağlantısı klinik iyileşmeyle ilişkiliydi (ρ=−0,70; p<0,001); bu bağlantı remitörlerde pozitif, remitör olmayanlarda negatif, kontrollerde sıfıra yakındı. Posterior singulat merkezli DMN alt ağında da bazal farklar bulundu. Yazarlar, tekrarlanırsa bulguların EKT için biyobelirteç temelli nöromodülasyon yaklaşımlarına katkı sağlayabileceğini belirtiyor.",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1007/s40263-026-01355-z",
+  "journal": "cnsdrugs",
+  "title": "Pharmacological Management of Anorexia Nervosa: Current and Emerging Strategies",
+  "authors": "Claire Pinson, Guido K. W. Frank",
+  "online": "2026-12-02",
+  "pmid": "43123447",
+  "ozet": "Anoreksiya nervoza (AN) tedavisinde güncel ve gelişmekte olan farmakolojik yaklaşımları değerlendiren bir anlatı derlemesidir. AN için onaylı bir ilaç yoktur; antidepresanlar, antipsikotikler, anksiyolitikler, duygudurum dengeleyiciler, iştah açıcılar ve hormon tedavileri çekirdek belirtilere karşı sınırlı etkinlik göstermiştir. Ketamin/esketamin, psilosibin, metreleptin, zuranolon, kannabidiol, donepezil ve ketojenik tedavi gibi nörobiyolojik mekanizmaları hedefleyen yeni seçenekler, güvenlik konularıyla birlikte tartışılır. Yazarlara göre mevcut kanıt, korku koşullanması, dopamin devreleri ve metabolik yolları hedefleyen, nörobilim rehberli ve çok bileşenli, kişiselleştirilmiş bir yaklaşımı desteklemektedir.",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1016/j.inpsyc.2026.100322",
+  "journal": "ipg",
+  "title": "Efficacy of multicomponent cognitive intervention in older adults with type-2 diabetes and mild cognitive impairment",
+  "authors": "Aarti Nagarkar, Varad Akhade, Sakshi Karwande ve ark.",
+  "online": "2026-12-02",
+  "pmid": "43126800",
+  "ozet": "Amaç, tip 2 diyabetli ve hafif bilişsel bozukluğu (HBB) olan yaşlılarda 12 haftalık müdahalenin bilişsel ve işlevsel sonuçlarını değerlendirmektir. Hindistan'da toplum temelli, ön-son test tasarımlı çalışmaya 60–75 yaş 100 kişi alındı; haftada iki gün denetimli fiziksel aktivite ve bilişsel eğitim (24 seans) uygulandı. MoCA ortancası 21'den 24'e yükseldi (p<0,001, r=0,80); bellek indeksi, çalışma belleği, işlemleme hızı ve işlevsel durum da anlamlı iyileşti (p<0,001); Trail Making Test-B tamamlama oranı değişmedi (p=0,108). ≥9 hafta (≥18 seans) katılım MoCA, çalışma belleği ve işlemleme hızında daha fazla kazançla ilişkiliydi. Yazarlar sonuçların sürdürülebilirliği için daha uzun takip gerektiğini belirtiyor; kontrol grubu yoktur.",
+  "added": "2026-12-03"
+ },
+ {
+  "doi": "10.1016/j.jagp.2026.11.012",
+  "journal": "ajgp",
+  "title": "Field Report on a Regional POLST Implementation Program and Associated Healthcare Utilization Outcomes",
+  "authors": "Stuart Pickell, Kim Callanan, Ivan Marrufo ve ark.",
+  "online": "2026-12-02",
+  "ozet": "Bölgesel bir POLST (yaşam sonu tedavi tercihleri için hekim emri) uygulama programı ve ilişkili sağlık hizmeti kullanım sonuçlarına ilişkin bir saha raporudur. Özet mevcut olmadığından içerik yalnızca başlıktan çıkarılmıştır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-03"
+ },
+ {
   "doi": "10.1017/s1092852926101333",
   "journal": "cns",
   "title": "Technology experience and mobile device proficiency in relation to mental health among older adults: The role of cognitive functioning",
