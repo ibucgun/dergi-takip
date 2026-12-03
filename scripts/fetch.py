@@ -30,6 +30,29 @@ FIRST_RUN_DAYS = 7
 OVERLAP_DAYS = 3
 FULL_ABSTRACT = 300      # bundan kısa özetler "eksik" sayılır
 RECHECK_DAYS = 14        # eksik özetler bu kadar gün her çalışmada yeniden aranır
+RECHECK_MAX = 60         # bir çalışmada en fazla bu kadar eski makale yeniden aranır (en eskiler önce)
+ENRICH_BUDGET = 10 * 60  # özet tamamlama kaynaklarına ayrılan toplam süre (saniye)
+SOURCE_MAX_FAILS = 3     # bir kaynak art arda bu kadar hata verirse o çalışmada bırakılır
+
+# Özet kaynakları (PubMed, OpenAlex, Europe PMC, Cambridge) isteğe bağlıdır: biri çökerse ya da
+# süre biterse tarama yine tamamlanır, eksik kalan özetler ertesi gün yeniden aranır.
+enrich_deadline = None
+source_fails = {}
+
+
+def source_ok(name):
+    if enrich_deadline is not None and time.monotonic() > enrich_deadline:
+        return False
+    return source_fails.get(name, 0) < SOURCE_MAX_FAILS
+
+
+def source_result(name, error=None):
+    if error is None:
+        source_fails[name] = 0
+        return
+    source_fails[name] = source_fails.get(name, 0) + 1
+    note = " Bu çalışmada bırakılıyor." if source_fails[name] >= SOURCE_MAX_FAILS else ""
+    print(f"  {name} hatası: {error}.{note}", file=sys.stderr)
 
 SKIP_TITLE = re.compile(
     r"^\s*(corrigendum|erratum|correction|errors? in\b|incorrect|missing\b|"
@@ -37,24 +60,31 @@ SKIP_TITLE = re.compile(
     r"editorial board|issue information|table of contents|cover\b|"
     r"guide for authors|welcome letter|masthead|contents\b|in this issue|subscribers? page|"
     r"front matter|back matter|author index|reviewer acknowledg|subscribers['’]? page|"
-    r"title page for abstracts|information for (readers|authors)|[A-Z]{1,3}\d+\.\s)",
+    r"title page for abstracts|information for (readers|authors)|board of directors|"
+    r"(\d{4} )?calendar of events|[A-Z]{1,3}\d+\.\s)",
     re.I,
 )
 
 
 def is_congress_abstract(title):
-    """Kongre bildirileri: 'ID# 2181425 ...' ya da tamamı büyük harfle yazılmış başlıklar."""
+    """Kongre bildirileri: 'ID# 2181425 ...', 'OP001 ...' ya da tamamı büyük harfle yazılmış başlıklar."""
     letters = [c for c in title if c.isalpha()]
     if re.match(r"^\s*ID#\s*\d+", title):
+        return True
+    # Dergi duyuruları (başlığın herhangi bir yerinde)
+    if re.search(r"\b(board of directors|calendar of events|editorial board)\b", title, re.I):
+        return True
+    # Bildiri kodu ile başlayanlar: "OP001 …", "P123 …", "PS-045: …"
+    if re.match(r"^\s*[A-Z]{1,4}-?\d{3,4}[.:]?\s", title):
         return True
     return len(letters) > 15 and sum(c.isupper() for c in letters) / len(letters) > 0.85
 
 
-def get(url, retries=3):
+def get(url, retries=3, timeout=60):
     for attempt in range(retries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=60) as r:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
                 return r.read()
         except Exception as e:
             if attempt == retries - 1:
@@ -100,61 +130,83 @@ def authors(item):
     return ", ".join(names)
 
 
+def quick(url):
+    """Özet kaynakları için kısa zaman aşımı ve tek tekrar."""
+    return get(url, retries=2, timeout=20)
+
+
 def pubmed_abstracts(dois):
     """DOI -> (özet, pmid)"""
     found = {}
     for i in range(0, len(dois), 40):
+        if not source_ok("PubMed"):
+            break
         chunk = dois[i:i + 40]
-        term = " OR ".join(f'"{d}"[doi]' for d in chunk)
-        q = urllib.parse.urlencode({"db": "pubmed", "term": term, "retmax": 200, "retmode": "json"})
-        ids = json.loads(get(f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?{q}"))["esearchresult"]["idlist"]
-        time.sleep(0.4)
-        if not ids:
-            continue
-        q = urllib.parse.urlencode({"db": "pubmed", "id": ",".join(ids), "retmode": "xml"})
-        root = ET.fromstring(get(f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?{q}"))
-        time.sleep(0.4)
-        for art in root.iter("PubmedArticle"):
-            doi = next((x.text for x in art.iter("ArticleId") if x.get("IdType") == "doi" and x.text), None)
-            parts = []
-            for a in art.iter("AbstractText"):
-                txt = "".join(a.itertext()).strip()
-                label = a.get("Label")
-                parts.append(f"{label}: {txt}" if label else txt)
-            pmid = art.findtext(".//PMID")
-            if doi:
-                found[doi.lower()] = (" ".join(parts).strip(), pmid)
+        try:
+            term = " OR ".join(f'"{d}"[doi]' for d in chunk)
+            q = urllib.parse.urlencode({"db": "pubmed", "term": term, "retmax": 200, "retmode": "json"})
+            ids = json.loads(quick(f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?{q}"))["esearchresult"]["idlist"]
+            time.sleep(0.4)
+            if ids:
+                q = urllib.parse.urlencode({"db": "pubmed", "id": ",".join(ids), "retmode": "xml"})
+                root = ET.fromstring(quick(f"https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?{q}"))
+                time.sleep(0.4)
+                for art in root.iter("PubmedArticle"):
+                    doi = next((x.text for x in art.iter("ArticleId") if x.get("IdType") == "doi" and x.text), None)
+                    parts = []
+                    for a in art.iter("AbstractText"):
+                        txt = "".join(a.itertext()).strip()
+                        label = a.get("Label")
+                        parts.append(f"{label}: {txt}" if label else txt)
+                    pmid = art.findtext(".//PMID")
+                    if doi:
+                        found[doi.lower()] = (" ".join(parts).strip(), pmid)
+            source_result("PubMed")
+        except Exception as e:
+            source_result("PubMed", e)
     return found
 
 
 def openalex_abstracts(dois):
     found = {}
     for i in range(0, len(dois), 40):
+        if not source_ok("OpenAlex"):
+            break
         chunk = dois[i:i + 40]
-        q = urllib.parse.urlencode({
-            "filter": "doi:" + "|".join(chunk), "per-page": 50,
-            "select": "doi,abstract_inverted_index", **POLITE,
-        })
-        for w in json.loads(get(f"https://api.openalex.org/works?{q}")).get("results", []):
-            inv = w.get("abstract_inverted_index")
-            if not inv or not w.get("doi"):
-                continue
-            words = sorted((p, word) for word, ps in inv.items() for p in ps)
-            found[w["doi"].replace("https://doi.org/", "").lower()] = " ".join(x for _, x in words)
+        try:
+            q = urllib.parse.urlencode({
+                "filter": "doi:" + "|".join(chunk), "per-page": 50,
+                "select": "doi,abstract_inverted_index", **POLITE,
+            })
+            for w in json.loads(quick(f"https://api.openalex.org/works?{q}")).get("results", []):
+                inv = w.get("abstract_inverted_index")
+                if not inv or not w.get("doi"):
+                    continue
+                words = sorted((p, word) for word, ps in inv.items() for p in ps)
+                found[w["doi"].replace("https://doi.org/", "").lower()] = " ".join(x for _, x in words)
+            source_result("OpenAlex")
+        except Exception as e:
+            source_result("OpenAlex", e)
     return found
 
 
 def europepmc_abstracts(dois):
+    """Tek istekte 20 DOI sorulur."""
     found = {}
-    for d in dois:
+    for i in range(0, len(dois), 20):
+        if not source_ok("Europe PMC"):
+            break
+        chunk = dois[i:i + 20]
         try:
-            q = urllib.parse.urlencode({"query": f'DOI:"{d}"', "format": "json", "resultType": "core"})
-            rs = json.loads(get(f"https://www.ebi.ac.uk/europepmc/webservices/rest/search?{q}"))["resultList"]["result"]
-            if rs and rs[0].get("abstractText"):
-                found[d] = clean(rs[0]["abstractText"])
+            q = urllib.parse.urlencode({"query": " OR ".join(f'DOI:"{d}"' for d in chunk),
+                                        "format": "json", "resultType": "core", "pageSize": 100})
+            for r in json.loads(quick(f"https://www.ebi.ac.uk/europepmc/webservices/rest/search?{q}"))["resultList"]["result"]:
+                if r.get("doi") and r.get("abstractText"):
+                    found[r["doi"].lower()] = clean(r["abstractText"])
+            source_result("Europe PMC")
         except Exception as e:
-            print(f"  Europe PMC hatası ({d}): {e}", file=sys.stderr)
-        time.sleep(0.2)
+            source_result("Europe PMC", e)
+        time.sleep(0.3)
     return found
 
 
@@ -164,13 +216,16 @@ def cambridge_abstracts(dois):
     for d in dois:
         if not d.startswith("10.1017/") and not d.startswith("10.1192/"):
             continue
+        if not source_ok("Cambridge"):
+            break
         try:
-            page = get(f"https://doi.org/{d}").decode("utf-8", "ignore")
+            page = quick(f"https://doi.org/{d}").decode("utf-8", "ignore")
             m = re.search(r'<meta[^>]+name="citation_abstract"[^>]+content="([^"]*)"', page, re.I)
             if m:
                 found[d] = clean(m.group(1))
+            source_result("Cambridge")
         except Exception as e:
-            print(f"  Cambridge hatası ({d}): {e}", file=sys.stderr)
+            source_result("Cambridge", e)
         time.sleep(0.5)
     return found
 
@@ -188,7 +243,7 @@ def is_complete(text):
 
 def find_abstracts(items):
     """items: [{doi, abstract}] — eksik özetleri sırayla diğer kaynaklarda arar.
-    Gerçek özet / tam metin, giriş paragrafına tercih edilir; aynı türdeyse uzun olan tutulur."""
+    Gerçek özet, giriş paragrafına tercih edilir; aynı türdeyse uzun olan tutulur."""
     def need():
         return [a["doi"] for a in items if not is_complete(a.get("abstract") or "")]
 
@@ -262,6 +317,8 @@ def main():
         print(f"{j['name']}: {count} yeni")
         time.sleep(1)
 
+    global enrich_deadline
+    enrich_deadline = time.monotonic() + ENRICH_BUDGET
     find_abstracts(new)
 
     # Özeti eksik kalan eski makaleler: özet sonradan PubMed vb. kaynaklara düşebilir
@@ -269,7 +326,8 @@ def main():
     by_doi = {a["doi"]: a for a in articles}
     cutoff = (today - dt.timedelta(days=RECHECK_DAYS)).isoformat()
     recheck = {d: r for d, r in recheck.items() if d in by_doi and r["since"] >= cutoff}
-    old = [{"doi": d, "abstract": ""} for d in recheck]
+    oldest = sorted(recheck, key=lambda d: recheck[d]["since"])[:RECHECK_MAX]
+    old = [{"doi": d, "abstract": ""} for d in oldest]
     updated = []
     if old:
         find_abstracts(old)
@@ -291,6 +349,11 @@ def main():
     (DATA / "pending.json").write_text(json.dumps(pending, ensure_ascii=False, indent=1), "utf-8")
     (DATA / "recheck.json").write_text(json.dumps(recheck, indent=1), "utf-8")
     (DATA / "state.json").write_text(json.dumps(state, indent=1), "utf-8")
+    if time.monotonic() > enrich_deadline:
+        print("Not: özet tamamlama süresi doldu; kalan makaleler yarın yeniden aranacak.")
+    skipped = [n for n, c in source_fails.items() if c >= SOURCE_MAX_FAILS]
+    if skipped:
+        print("Not: bu çalışmada hata veren kaynaklar atlandı: " + ", ".join(skipped))
     full = sum(1 for a in new if is_complete(a["abstract"]))
     print(f"Toplam {len(new)} yeni makale ({full} tanesinin tam özeti var).")
     print(f"Sonradan özeti bulunan eski makale: {len(updated)}. Özeti hâlâ beklenen: {len(recheck)}.")
