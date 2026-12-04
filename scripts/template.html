@@ -112,6 +112,7 @@ header.top h1 { margin: 0; font-size: clamp(2.1rem, 6vw, 3rem); line-height: 1.0
   color: var(--muted); cursor: pointer; transition: background-color 400ms var(--ease), color 400ms var(--ease), box-shadow 400ms var(--ease); }
 .seg button[aria-pressed="true"] { background: var(--surface); color: var(--ink); box-shadow: 0 1px 2px rgba(31, 41, 55, 0.08), 0 0 0 1px var(--ring); }
 .switch { margin-left: auto; display: inline-flex; align-items: center; gap: 10px; font-size: 13.5px; color: var(--muted); cursor: pointer; user-select: none; }
+.switch.sw2 { margin-left: 0; }
 .switch input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 .switch .track { width: 38px; height: 22px; border-radius: 999px; background: var(--surface-2); box-shadow: inset 0 0 0 1px var(--ring);
   position: relative; transition: background-color 400ms var(--ease); }
@@ -148,6 +149,12 @@ article.bezel { min-width: 0; transition: opacity 500ms var(--ease); }
 article .core { padding: 22px 22px 18px; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
 .head { display: flex; gap: 12px; align-items: baseline; justify-content: space-between; font-size: 13px; }
 .jn { font-weight: 600; color: var(--c); letter-spacing: -0.005em; }
+.kind { display: inline-flex; align-items: center; gap: 5px; margin-bottom: 8px; padding: 3px 9px 3px 7px; border-radius: 999px;
+  font-size: 11.5px; font-weight: 600; letter-spacing: 0.01em; color: var(--kc); background: color-mix(in srgb, var(--kc) 13%, transparent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--kc) 28%, transparent); }
+.kind i { font-size: 13px; }
+.kind.k-meta { --kc: #b4531f; } .kind.k-umb { --kc: #9a3412; } .kind.k-sys { --kc: #a16207; } .kind.k-rev { --kc: #7c5a10; } .kind.k-gui { --kc: #0f766e; }
+@media (prefers-color-scheme: dark) { .kind.k-meta { --kc: #f0a372; } .kind.k-umb { --kc: #f39a76; } .kind.k-sys { --kc: #e6c35c; } .kind.k-rev { --kc: #d9bb7a; } .kind.k-gui { --kc: #5fd0c2; } }
 .when { color: var(--faint); font-variant-numeric: tabular-nums; white-space: nowrap; }
 article h3 { margin: 0; font-size: 18px; line-height: 1.32; font-weight: 600; letter-spacing: -0.018em; text-wrap: pretty; overflow-wrap: anywhere; }
 article h3 a { color: var(--ink); text-decoration: none; transition: color 400ms var(--ease); }
@@ -301,6 +308,7 @@ footer a:hover { color: var(--accent); }
           <button data-r="all" type="button">Tümü</button>
         </div>
         <label class="switch"><input type="checkbox" id="unread"><span class="track"></span>Okunmamışlar</label>
+        <label class="switch sw2"><input type="checkbox" id="reviews"><span class="track"></span>Yalnız derlemeler</label>
       </div>
       <div class="row chips" id="groups"></div>
       <div class="row chips journals" id="chips" hidden></div>
@@ -323,7 +331,24 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} }
 };
-const state = Object.assign({ range: "last", unread: false, only: null }, store.get("dt-view", {}));
+const KINDS = [
+  ["umb", "Şemsiye derleme", "ph-umbrella-simple", /\bumbrella review/i],
+  ["meta", "Meta-analiz", "ph-chart-bar-horizontal", /\bmeta[\s‐-]?analy(s|z|tic)|\bmeta[\s‐-]?regression|\bnetwork meta/i],
+  ["sys", "Sistematik derleme", "ph-list-magnifying-glass", /\bsystematic(ally)?\b.{0,20}\breview|\bscoping review|\bcochrane review|\brapid review|\bliterature review|\bevidence (synthesis|map)/i],
+  ["gui", "Kılavuz / uzlaşı", "ph-compass", /\bguidelines?\b|\bconsensus (statement|recommendations?|report|paper)|\bposition (statement|paper)|\bpractice (parameter|recommendations)/i],
+  ["rev", "Derleme", "ph-books", /\b(narrative|comprehensive|critical|integrative|state[\s-]of[\s-]the[\s-]art|clinical|selective|mini|updated?) review\b|:\s*(a )?review\b|\breview of (the )?(literature|evidence|current)|\ban? (updated? )?(overview|review)\b|\bprimer\b|\breview\s*$/i],
+];
+const NOT_REVIEW = /^(comment|(response|reply)( to| letter|:)|letter|correction|corrigendum|erratum|retraction|concerns? regarding|re:|reviewers\b)|\b(erratum|corrigendum|retraction)\b|\bpeer review|\bchart review|\breview(ers)? (for|of manuscripts)|\bmisuse of\b/i;
+const kindCache = new Map();
+function kindOf(a) {
+  if (kindCache.has(a.doi)) return kindCache.get(a.doi);
+  const t = a.title || "";
+  let k = null;
+  if (!NOT_REVIEW.test(t)) for (const x of KINDS) if (x[3].test(t)) { k = x; break; }
+  kindCache.set(a.doi, k);
+  return k;
+}
+const state = Object.assign({ range: "last", unread: false, reviews: false, only: null }, store.get("dt-view", {}));
 delete state.off;
 if (state.only && !J[state.only]) state.only = null;
 const G = Object.fromEntries((DATA.groups || []).map(g => [g.id, g]));
@@ -497,7 +522,7 @@ function inRange(a) {
 }
 
 function render() {
-  store.set("dt-view", { range: state.range, unread: state.unread, only: state.only, group: state.group || null });
+  store.set("dt-view", { range: state.range, unread: state.unread, reviews: state.reviews, only: state.only, group: state.group || null });
   renderSync();
   document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.v === state.view));
   document.getElementById("savedN").textContent = files.saved.data.length || "";
@@ -505,8 +530,9 @@ function render() {
   if (state.view === "saved") return renderSaved();
   document.querySelectorAll("#range button").forEach(b => b.setAttribute("aria-pressed", b.dataset.r === state.range));
   document.getElementById("unread").checked = state.unread;
+  document.getElementById("reviews").checked = state.reviews;
 
-  const base = DATA.articles.filter(a => inRange(a) && (!state.unread || !isRead(a.doi)));
+  const base = DATA.articles.filter(a => inRange(a) && (!state.unread || !isRead(a.doi)) && (!state.reviews || kindOf(a)));
   const q = norm(state.q.trim());
   const match = a => !q || norm(a.title + " " + a.ozet + " " + a.authors).includes(q);
 
@@ -519,7 +545,7 @@ function render() {
   const main = document.getElementById("main");
   if (!shown.length) {
     const who = state.only ? `${esc(J[state.only].name)} için ` : state.group ? `${esc(G[state.group].name)} grubunda ` : "";
-    const msg = state.unread ? `${who}bu aralıkta okunmamış makale kalmadı.` : `${who}bu aralıkta makale yok.`;
+    const msg = state.reviews ? `${who}bu aralıkta derleme ya da meta-analiz yok.` : state.unread ? `${who}bu aralıkta okunmamış makale kalmadı.` : `${who}bu aralıkta makale yok.`;
     const wider = state.range !== "all" ? `<br><button class="btn-pill" type="button" id="widen">Son 90 güne bak</button>` : "";
     main.innerHTML = `<p class="empty">${msg.charAt(0).toUpperCase() + msg.slice(1)}${wider}</p>`;
     return;
@@ -583,9 +609,11 @@ function card(a) {
   const isR = isRead(a.doi);
   const isSaved = savedSet().has(a.doi);
   const open = expanded.has(a.doi);
+  const k = kindOf(a);
   return `<article class="bezel${isR ? " read" : ""}" data-doi="${esc(a.doi)}" style="--c:${color(a.journal)}">
     <div class="core">
       <div class="head"><span class="jn" lang="en">${esc(j.name)}</span><span class="when">${esc(fmtShort.format(d(a.online)))}</span></div>
+      ${k ? `<span class="kind k-${k[0]}"><i class="ph-fill ${k[2]}"></i>${k[1]}</span>` : ""}
       <h3><a href="https://doi.org/${esc(a.doi)}" target="_blank" rel="noopener">${txt(a.title)}</a></h3>
       ${a.authors ? `<div class="authors">${esc(a.authors)}</div>` : ""}
       <p class="ozet ${a.ozet ? (open ? "" : "clamp") : "none"}">${a.ozet ? txt(a.ozet) : "Türkçe özet henüz yok."}</p>
@@ -606,6 +634,7 @@ document.getElementById("range").addEventListener("click", e => {
   state.range = b.dataset.r; go();
 });
 document.getElementById("unread").addEventListener("change", e => { state.unread = e.target.checked; go(); });
+document.getElementById("reviews").addEventListener("change", e => { state.reviews = e.target.checked; go(); });
 document.getElementById("q").addEventListener("input", e => { state.q = e.target.value; render(); });
 document.getElementById("groups").addEventListener("click", e => {
   const b = e.target.closest(".chip"); if (!b) return;
