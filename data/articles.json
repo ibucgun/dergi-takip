@@ -1,5 +1,105 @@
 [
  {
+  "doi": "10.1111/acps.70156",
+  "journal": "acta",
+  "title": "Adverse Childhood Experiences ( ACEs ) and Psychiatric Disorders: A Comprehensive Nationwide Register‐Based Study",
+  "authors": "Kazi Ishtiak‐Ahmed, Katherine Musliner, Loa Clausen ve ark.",
+  "online": "2026-12-07",
+  "ozet": "Amaç: Dokuz çocukluk çağı olumsuz deneyiminin (ÇÇOD) 20 psikiyatrik bozukluğun ilk tanısı ve sonraki akut psikiyatrik hastane kullanımı ile ilişkisini değerlendirmek. Yöntem: 1980–2010 arasında Danimarka'da doğan, 5 yaş öncesi psikiyatrik tanısı olmayan 1.770.534 kişiyle ulusal kayıtlara dayalı kohort çalışması; Poisson regresyonu ile IRR hesaplandı. Bulgular: ÇÇOD sayısı arttıkça 20 bozukluğun tamamında risk arttı; >3 ÇÇOD'de en yüksek risk madde kullanım bozuklukları (IRR 4,48), TSSB (IRR 3,67) ve şizofreni spektrumu (IRR 3,56) için saptandı. Daha fazla ÇÇOD, somatoform bozukluklar (RR 2,28), OKB (RR 1,93) ve yeme bozukluklarında (RR 1,77) daha çok psikiyatrik başvuruyla ilişkiliydi; istismar tanı oranlarını genelde daha fazla artırdı. Sonuç: ÇÇOD transdiagnostik bir risk faktörüdür ve sonraki akut hastane kullanımının artışıyla ilişkilidir.",
+  "added": "2026-12-07"
+ },
+ {
+  "doi": "10.1111/acps.70155",
+  "journal": "acta",
+  "title": "Real‐World Outcomes of Maintenance Intravenous Ketamine in Treatment‐Resistant Depression: Delayed Clinical Improvement Following Subthreshold Response to Acute Induction",
+  "authors": "I. Autran, T. M. Kvam, M. Scarth ve ark.",
+  "online": "2026-12-07",
+  "ozet": "Amaç: Tedaviye dirençli depresyonda (TDD) intravenöz ketamin idame tedavisinin sonuçlarını, indüksiyon sonrası yanıta göre incelemek. Yöntem: Norveç'te bir ayaktan kliniğe başvuran, altı ketamin infüzyonu sonrası idame tedavisi alan 127 erişkinde (ort. yaş 45,0; başlangıç MADRS 33,3) doğal gözlemsel kohort; idameye devam kararı sabit eşik yerine klinik değerlendirmeyle verildi. Bulgular: Tam yanıt ve remisyon oranları T1'de %62,2 ve %36,2, T2'de %51,2 ve %37,8 idi. İndüksiyonda <%50 iyileşen ve idameye devam eden 48 hastanın 18'i (%37,5) T2'de tam yanıt verdi; T1'de minimal yanıtlı 17 hastanın 10'u (%58,8) en az kısmi yanıta ulaştı. T1'de tam yanıtlı 79 hastanın 32'si (%40,5) T2'de yanıtı kaybetti. Sonuç: İndüksiyon yanıtı idame sonuçlarıyla ilişkili ama belirleyici değildi; ≥%50 ölçütü bu hastaları dışlayabilir, prospektif çalışmalar gereklidir.",
+  "added": "2026-12-07"
+ },
+ {
+  "doi": "10.1192/bjp.2026.10778",
+  "journal": "bjp",
+  "title": "The views of psychiatrists in the UK on mental illness and psychiatry",
+  "authors": "Gin S. Malhi, Kinga Szymaniak, Julian Eaton ve ark.",
+  "online": "2026-12-06",
+  "ozet": "Editoryal: Birleşik Krallık'taki psikiyatristlerin ruhsal hastalık ve psikiyatrinin geçmişi, bugünü ve beklenen geleceği hakkındaki görüşleri derlenmiştir. Yazı, Birleşik Krallık'ta ruhsal hastalığı olanlara en iyi bakımı sağlayacak stratejilerin geliştirilmesi ve uygulanmasına katkı sunmak amacıyla dikkat gerektiren başlıkları vurgulamaktadır.",
+  "added": "2026-12-07"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107136",
+  "journal": "nbr",
+  "title": "Psychostimulant use disorders: Rethinking the contribution of drug pharmacokinetics",
+  "authors": "Dana Conlisk, Alec Langlois, Serge H. Ahmed ve ark.",
+  "online": "2026-12-06",
+  "ozet": "Psikostimülan kullanım bozukluklarında ilacın farmakokinetiğinin katkısını yeniden ele alan bir yazıdır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-07"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107138",
+  "journal": "nbr",
+  "title": "The Cerebellum in Late-Life Depression: An Overlooked Node in Cognitive-Affective Networks. A Scoping Review",
+  "authors": "Maria Devita, Daniela Mapelli",
+  "online": "2026-12-06",
+  "ozet": "Geç dönem depresyonda serebellumun bilişsel-duygulanımsal ağlardaki rolünü ele alan bir kapsam derlemesidir (scoping review). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-07"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122842",
+  "journal": "jad",
+  "title": "Predictors of selective serotonin reuptake inhibitors (SSRI) persistence: A Canadian population-based cohort study",
+  "authors": "Md. Abdul Aziz, Christine Leong, James M. Bolton ve ark.",
+  "online": "2026-12-06",
+  "ozet": "Kanada'da nüfus temelli bir kohort çalışmasında SSRI tedavisinin sürdürülmesini (persistence) öngören faktörler incelenmiştir. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-07"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122833",
+  "journal": "jad",
+  "title": "Long-term psychotherapy outcomes in Late-Life Depression",
+  "authors": "Julijana Buschmann, Katarina Kuss-Gondorf, Kathrin Heser ve ark.",
+  "online": "2026-12-06",
+  "ozet": "Geç dönem depresyonda uzun dönem psikoterapi sonuçlarını ele alan bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-07"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122839",
+  "journal": "jad",
+  "title": "Kraepelin's development of his diagnosis of manic-depressive insanity: A close reading of the relevant texts",
+  "authors": "Kenneth S. Kendler",
+  "online": "2026-12-06",
+  "ozet": "Kraepelin'in manik-depresif cinnet tanısını nasıl geliştirdiğini ilgili metinlerin yakın okumasıyla inceleyen tarihsel bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-07"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122846",
+  "journal": "jad",
+  "title": "Speech acoustic features in non-suicidal self-injury and suicidal ideation screening status among participants with NSSI: An exploratory machine learning and longitudinal study",
+  "authors": "Huiru Yan, Mengyuan Li, Kewei Rao ve ark.",
+  "online": "2026-12-06",
+  "ozet": "Kendine zarar verme (NSSI) olan katılımcılarda konuşma akustik özellikleri ile intihar düşüncesi tarama durumu arasındaki ilişkiyi makine öğrenmesi ve boylamsal yaklaşımla araştıran keşfedici bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-07"
+ },
+ {
+  "doi": "10.1007/s40263-026-01352-2",
+  "journal": "cnsdrugs",
+  "title": "A Review of Remibrutinib, a Highly Selective Bruton’s Tyrosine Kinase Inhibitor, in Multiple Sclerosis",
+  "authors": "Heinz Wiendl, Laura Airas, Robert Bermel ve ark.",
+  "online": "2026-12-06",
+  "pmid": "43144505",
+  "ozet": "Derleme: BTK inhibitörleri, B hücreleri ve makrofaj/mikroglia gibi miyeloid hücrelerdeki BTK'yı hedefleyerek MS'te hem periferik hem MSS kompartmanlı inflamasyona etki edebilir; relaps oranını azaltma ve engellilik ilerlemesini geciktirme potansiyeli taşır. Yazıda BTK inhibitörlerinin MS'teki gelişim durumu özetlenmiş; seçici, kovalent, MSS'ye geçen oral BTK inhibitörü remibrutinibin relapsing MS ve sekonder progresif MS için mevcut verileri ayrıntılı ele alınmıştır.",
+  "added": "2026-12-07"
+ },
+ {
+  "doi": "10.1016/j.jagp.2026.11.013",
+  "journal": "ajgp",
+  "title": "Stoic Wisdom in Late Life: Meaning, Emotional Regulation, Neurobiology, and Social Engagement in the AI Era",
+  "authors": "George S. Alexopoulos, Charles F. Reynolds",
+  "online": "2026-12-06",
+  "ozet": "Geç yaşamda Stoacı bilgeliği; anlam, duygu düzenleme, nörobiyoloji ve sosyal katılım boyutlarıyla, yapay zekâ çağı bağlamında ele alan bir yazıdır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-07"
+ },
+ {
   "doi": "10.1016/j.biopsych.2026.11.012",
   "journal": "bp",
   "title": "Negativity Bias, Sleep, and Psychedelic Action: A Unified Model Through Sleep-Dependent Emotional Recalibration",
@@ -13170,8 +13270,9 @@
   "title": "The Interaction between stress vulnerability and alcohol consumption on white matter integrity in late-life depression",
   "authors": "Brent Heineman, David C. Steffens, Godfrey Pearlson ve ark.",
   "online": "2026-11-19",
-  "ozet": "Başlığa göre çalışma, geç yaş depresyonunda stres kırılganlığı ile alkol tüketiminin beyaz cevher bütünlüğü üzerindeki etkileşimini araştırmaktadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-11-23"
+  "ozet": "Amaç: Stres kırılganlığının (SV) alkol tüketimi ile beyaz cevher bütünlüğü arasındaki ilişkiyi düzenleyip düzenlemediğini incelemek. Yöntem: Geç dönem depresyonlu (GDD) 77 katılımcıda; SV öznel stres, durumluk anksiyete ile ters kodlanmış dayanıklılık ve iyimserlikten hesaplandı, riskli içme ile ilişkili beyaz cevher kümelerinden fraksiyonel anizotropi (FA) çıkarıldı; yaş, cinsiyet ve depresyon şiddeti kontrol edildi. Bulgular: SV, alkol tüketimi ile tüm beyin ortalama FA ilişkisini düzenledi; posterior singulatta keşfedici düzeltilmemiş bir etki de görüldü. Yüksek SV'si olanlarda fazla içme düşük FA ile ilişkiliyken düşük SV'de ilişki yoktu. Sonuç: SV, GDD'de alkol kullanımı ile düşük beyaz cevher bütünlüğü arasındaki ilişkide düzenleyici bir etmendir.",
+  "added": "2026-11-23",
+  "pmid": "43143451"
  },
  {
   "doi": "10.1016/j.jagp.2026.10.016",
