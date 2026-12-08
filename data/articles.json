@@ -1,5 +1,133 @@
 [
  {
+  "doi": "10.1016/s2215-0366(26)00306-8",
+  "journal": "lanpsy",
+  "title": "Psychiatric advance directives at the transition to adult mental health care",
+  "authors": "Trae Stewart",
+  "online": "2026-12-08",
+  "ozet": "Lancet Psychiatry'de yayımlanan bu yazı, ergenlikten erişkin ruh sağlığı hizmetlerine geçiş döneminde psikiyatrik ileri yönergeler (psychiatric advance directives) konusunu ele almaktadır. Başlığa göre, geçiş dönemindeki genç hastaların gelecekteki kriz durumları için tedavi tercihlerini önceden belirtmesinin yeri tartışılmaktadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-08"
+ },
+ {
+  "doi": "10.1016/j.biopsych.2026.11.014",
+  "journal": "bp",
+  "title": "Cross-disorder convergence of cortical thickness alterations across neuropsychiatric conditions",
+  "authors": "Sebastian Quiroz Monnens, Ilan Libedinsky, Sophie van der Sluis ve ark.",
+  "online": "2026-12-08",
+  "ozet": "Biological Psychiatry'de yayımlanan bu çalışma, nöropsikiyatrik hastalıklar arasında kortikal kalınlık değişikliklerinin ortak/yakınsayan örüntülerini incelemektedir. Başlık, bozukluklar arası (cross-disorder) bir karşılaştırmaya işaret etmektedir. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-08"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107140",
+  "journal": "nbr",
+  "title": "The neurobiology of social eating: why it matters who is at the table",
+  "authors": "Alexandra Kupferberg, Gregor Hasler",
+  "online": "2026-12-08",
+  "ozet": "Neuroscience & Biobehavioral Reviews'te yayımlanan bu yazı, sosyal yemenin nörobiyolojisini ve yemek sırasında masada kimlerin bulunmasının neden önemli olduğunu ele almaktadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-08"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122831",
+  "journal": "jad",
+  "title": "Investigation of gene expression changes in the prefrontal cortex associated with bipolar disorder and the temporal expression profiles of candidate genes",
+  "authors": "Rongwei Gao, Ikuo Otsuka, Toshiyuki Shirai ve ark.",
+  "online": "2026-12-08",
+  "ozet": "Journal of Affective Disorders'ta yayımlanan bu çalışma, bipolar bozuklukla ilişkili prefrontal korteks gen ekspresyonu değişikliklerini ve aday genlerin zamansal ekspresyon profillerini araştırmaktadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-08"
+ },
+ {
+  "doi": "10.1016/j.biopsych.2026.11.013",
+  "journal": "bp",
+  "title": "Quantifying Ethanol Metabolism by the Human Brain In Vivo with 13C Magnetic Resonance Spectroscopy",
+  "authors": "Mark K. Britton, Lihong Jiang, Gustavo A. Angarita ve ark.",
+  "online": "2026-12-07",
+  "ozet": "Biological Psychiatry'de yayımlanan bu çalışma, insan beyninde etanol metabolizmasının in vivo olarak 13C manyetik rezonans spektroskopisi (MRS) ile nicelleştirilmesiyle ilgilidir. Başlığa göre beynin etanolü kendi içinde metabolize etme kapasitesi ölçülmeye çalışılmıştır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-08"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107139",
+  "journal": "nbr",
+  "title": "The Maternal Gut Microbiota-Fetal Brain Axis: Mechanisms Linking Prenatal Microbial Signals to Neurodevelopment",
+  "authors": "Rishikesh, Dayamrita Kollaparampil Kishanchand, Krishnapriya ve ark.",
+  "online": "2026-12-07",
+  "ozet": "Neuroscience & Biobehavioral Reviews'te yayımlanan bu derleme, annenin bağırsak mikrobiyotası ile fetal beyin arasındaki ekseni ele almaktadır. Gebelikteki mikrobiyal sinyallerin nörogelişimi etkileyebileceği mekanizmalar tartışılmaktadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-08"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122845",
+  "journal": "jad",
+  "title": "What machine-learning screening models prioritize in student depression: Class-balancing effects on calibration and predictor-ranking stability across universities",
+  "authors": "Xinqi Yu, Renhui Fang, Ying Liu ve ark.",
+  "online": "2026-12-07",
+  "pmid": "43144734",
+  "ozet": "Amaç: Öğrenci depresyonu için makine öğrenmesi taramasında sınıf dengelemenin kalibrasyon ve belirteç sıralamalarına etkisini üniversiteler arasında incelemek. Yöntem: Wuhan'daki altı üniversiteden 5777 Çinli öğrencinin anket verisi, iki BDI-II eşiği (≥14 ve ≥20) ile dört algoritma ve dört dengeleme yaklaşımı (yok, sınıf ağırlıklandırma, rastgele alt örnekleme, SMOTEN) kullanılarak havuzlanmış 5 katlı ve üniversite-dışı bırakma (LOUO) doğrulamasıyla değerlendirildi. Bulgular: Yaşam doygunluğu ve başa çıkma sık görülen üst sıralı belirleyicilerdi; dengeleme sonrası sıra değişimi bu yapılarda arka plan değişkenlerine göre daha küçüktü (0,47'ye karşı 1,63; 1,01'e karşı 1,88). Dengeleme bazen duyarlılığı artırırken ham kalibrasyonu bozdu; yeniden kalibrasyon 64 yapılandırmanın 55'inde Brier skorunu düşürdü. Sonuç: Sınıf dengeleme hem tarama performansını hem de belirteç önemini değiştirmektedir; sıralamalar farklı analiz seçimleri ve üniversiteler arasında kalibrasyonla birlikte değerlendirilmelidir.",
+  "added": "2026-12-08"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122843",
+  "journal": "jad",
+  "title": "Comorbidity clusters and risk of major depressive disorder in psoriasis: A population-based cohort study",
+  "authors": "Yoav Elizur, Ziva Dessie Vaknin, Shira Dor ve ark.",
+  "online": "2026-12-07",
+  "ozet": "Journal of Affective Disorders'ta yayımlanan bu popülasyon temelli kohort çalışması, psoriazisli bireylerde komorbidite kümeleri ile majör depresif bozukluk (MDB) riski arasındaki ilişkiyi incelemektedir. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-08"
+ },
+ {
+  "doi": "10.1111/bdi.70208",
+  "journal": "bd",
+  "title": "Specific SERINC2 Variants Confer Risk for Bipolar Disorder in the Chinese Han Population: A Comprehensive Gene‐, Phenotype‐, and Brain‐Wide Association Study",
+  "authors": "Ruilan Yang, Zewen Tan, Jianshan Chen ve ark.",
+  "online": "2026-12-07",
+  "ozet": "Amaç: Çin Han popülasyonunda bipolar bozukluk (BP) için tekrarlanabilir SERINC2 risk alellerini belirlemek, özgüllüklerini ve biyolojik işlevlerini incelemek. Yöntem: İki bağımsız Çin Han BP kohortunda 1425 SERINC2 SNP'si analiz edildi; 56 kohorttan 962.418 kişilik meta-analizle 16 nöropsikiyatrik bozukluk ile ilişkiler, ayrıca görüntüleme ve cis-eQTL analizleri yapıldı. Bulgular: Dokuz SNP her iki kohortta aynı yönde nominal olarak BP ile ilişkiliydi (meta p<0,05); altısı Avrupalılarda alkol bağımlılığıyla aynı yönde, biri ters yönde ilişkiliydi; bir varyant OKB ile ilişkiliydi. Dokuz varyantın dördü BP hastalarında kortikal kalınlık, ortalama eğrilik ve beyaz cevher hipointensitelerini etkiliyor; bazı risk alelleri korteks, hipokampüs, bazal ganglia ve serebellumda SERINC2 ekspresyonunu artırıyordu. Sonuç: SERINC2, Çin Han popülasyonunda BP risk genidir; genetik etkileri kısmen etnik gruplar ve bozukluklar arasında paylaşılmaktadır.",
+  "added": "2026-12-08"
+ },
+ {
+  "doi": "10.1186/s40345-026-00457-3",
+  "journal": "ijbd",
+  "title": "The relationship between adverse childhood experiences and suicidal ideation in bipolar disorder: a matched case-control study",
+  "authors": "Jake Gluckman, Noelle Foster, Rexella Gyambrah ve ark.",
+  "online": "2026-12-07",
+  "ozet": "International Journal of Bipolar Disorders'ta yayımlanan bu eşleştirilmiş vaka-kontrol çalışması, çocukluk çağı olumsuz yaşantıları ile bipolar bozuklukta intihar düşüncesi arasındaki ilişkiyi incelemektedir. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-08"
+ },
+ {
+  "doi": "10.1155/da/9519299",
+  "journal": "da",
+  "title": "Artificial Intelligence for Predicting and Mitigating Adolescent Risky Behaviors: A Scoping Review",
+  "authors": "Hamidreza Sadeghsalehi, Hassan Joulaei",
+  "online": "2026-12-07",
+  "ozet": "Amaç: Yapay zekânın (YZ) ergen risk davranışlarını öngörme ve azaltmadaki rolünü haritalamak. Yöntem: Arksey-O'Malley çerçevesi ve JBI metodolojisiyle kapsam derlemesi; 10–19 yaş ergenlerde YZ tabanlı çalışmalar tarandı. Bulgular: 78 çalışma dahil edildi (çoğu 2022–2024, %46,2'si ABD); en sık makine öğrenmesi ve doğal dil işleme kullanıldı. Hedef davranışlar madde kullanımı (%50) ve intihar davranışlarıydı (%24,3); çalışmaların %82'si öngörü modellemesi içeriyordu, YZ temelli müdahaleler (ör. cinsel sağlık sohbet botları) azınlıktaydı. Sonuç: Öngörü modelleri madde kullanımı ve intihar için yüksek retrospektif doğruluk gösterse de kesitsel veriye dayanmaları klinik kullanımı sınırlar; müdahale çalışmaları fizibilite ve yüksek katılım göstermiş ancak uzun dönem etkililik verisi yoktur. Etik ve adil, boylamsal çalışmalar gerekmektedir.",
+  "added": "2026-12-08"
+ },
+ {
+  "doi": "10.1016/j.euroneuro.2026.113916",
+  "journal": "enp",
+  "title": "GLP-1 receptor agonists in schizophrenia spectrum disorders: data checks before clinical translation",
+  "authors": "Ervin Cotrik, Antônio Geraldo da Silva",
+  "online": "2026-12-07",
+  "ozet": "European Neuropsychopharmacology'de yayımlanan bu yazı, şizofreni spektrum bozukluklarında GLP-1 reseptör agonistlerine ilişkin verilerin klinik uygulamaya aktarılmadan önce gözden geçirilmesi gerektiğini ele almaktadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-08"
+ },
+ {
+  "doi": "10.1007/s40263-026-01351-3",
+  "journal": "cnsdrugs",
+  "title": "Metabolic Syndrome in Antipsychotic-Treated Patients: A Qualitative Review of Pharmacodynamic Variants Influencing Genetic Susceptibility",
+  "authors": "Marco Pozzi, Beatrice Corti, Laura Camillo ve ark.",
+  "online": "2026-12-07",
+  "pmid": "43147522",
+  "ozet": "Bu klinik odaklı anlatı derlemesi, antipsikotiğe bağlı metabolik sendrom ile ilişkili farmakodinamik genetik polimorfizmleri inceler. 120 yayına dayanarak varyantlar, antropometrik ölçüm, lipid, glisemik kontrol, kan basıncı ve metabolik sendromla ilişkilerin tutarlılığına göre altı sezgisel basamağa ayrıldı; sonuçlar beyaz, Han ve Han-dışı Asya popülasyonlarında tabakalandı. Üst basamak kanıt, beyazlarda LEP/LEPR, MC4R, MTHFR gibi genleri (HTR2C, CNR1 dahil), Han popülasyonunda HTR2C, INSIG2, LEP, MC4R ve MTHFR'yi, Han-dışı Asyalılarda LEP'i destekledi; SLC6A4, DRD2 ve ADIPOQ için kanıt yetersiz/tutarsızdı. Sınırlılıklar: yüksek heterojenlik nedeniyle sistematik derleme yapılamaması, basamakların sezgisel olması, Siyah ve diğer popülasyonların yetersiz temsili. Yazarlar, bir düzine farmakodinamik varyantın genotiplenmesinin bireysel duyarlılığı belirlemede yararlı olabileceğini öne sürmektedir.",
+  "added": "2026-12-08"
+ },
+ {
+  "doi": "10.1016/j.jagp.2026.11.014",
+  "journal": "ajgp",
+  "title": "Delirium Assessment in a Study of CXCL10 and Depression in Hospitalized Older Adults: Authors’ Response",
+  "authors": "Katarzyna Mądra-Gackowska, Kornelia Kędziora-Kornatowska",
+  "online": "2026-12-07",
+  "ozet": "American Journal of Geriatric Psychiatry'de yayımlanan bu yazı, hospitalize yaşlı erişkinlerde CXCL10 ve depresyon çalışmasında deliryum değerlendirmesine ilişkin bir editöre mektuba verilen yazar yanıtıdır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-08"
+ },
+ {
   "doi": "10.1111/acps.70156",
   "journal": "acta",
   "title": "Adverse Childhood Experiences ( ACEs ) and Psychiatric Disorders: A Comprehensive Nationwide Register‐Based Study",
@@ -214,7 +342,7 @@
   "authors": "Hugues Lamothe, Jacques Daaboul, Antoine Pelissolo ve ark.",
   "online": "2026-12-04",
   "pmid": "43134149",
-  "ozet": "Çocuk ve ergenlerde obsesif-kompulsif bozuklukta, maksimum standart dozlara klinik olarak yetersiz yanıt veren hastalarda ultra-yüksek doz SSRI kullanımının yeri, açık etiketli retrospektif bir çalışmayla ele alınmıştır. (Ayrıntılı özet mevcut değil.)",
+  "ozet": "Amaç: Standart maksimum SSRI dozlarına yetersiz yanıt veren çocuk ve ergen OKB'de ultra yüksek dozların (UHD) etkinliğini araştırmak. Yöntem: Açık etiketli retrospektif çalışma; standart maksimum dozu (MSD) aşan SSRI monoterapisi alan 28 pediatrik hastada tedavi öncesi/sonrası CY-BOCS değişimi. Bulgular: UHD tedavisi OKB belirtilerinde anlamlı iyileşme ile ilişkiliydi. Sonuç: UHD SSRI'lar MSD'ye yanıtsız çocuk ve ergen OKB'de bir seçenek olabilir; bulguları doğrulamak için RKÇ'ler gereklidir.",
   "added": "2026-12-05"
  },
  {
@@ -251,8 +379,9 @@
   "title": "Advancing the ‘effectiveness potential’ of school-based universal prevention programmes for adolescent mental health: current challenges and promising directions",
   "authors": "Michelle Torok, Aliza Werner-Seidler, Laura Prichett ve ark.",
   "online": "2026-12-04",
-  "ozet": "Ergen ruh sağlığına yönelik okul temelli evrensel önleme programlarının \"etkililik potansiyelini\" artırmaya ilişkin güncel zorlukları ve umut verici yönleri tartışan bir yazıdır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-05"
+  "ozet": "Perspektif yazısı: Ergen ruh sağlığı için okul temelli evrensel önleme programlarının etkililik potansiyelini ele alır. Bu programların denemelerinde etkiler genellikle kısa dönemde küçük olup zamanla azalmakta, bazı denemelerde zarar kanıtı bile bulunmaktadır. Yazarlar bu mütevazı etkilerin evrensel önlemenin başarısızlığını değil, program ve deneme tasarımında önleme biliminden uzaklaşmayı yansıttığını savunur; müdahale hedefleri, gelişimsel zamanlama, sistem karmaşıklığı, değişim mekanizmaları ve okul düzeyi heterojenlik gibi etkenler yeterince tanımlanmamaktadır. Önleme bilimi, dinamik sistemler kuramı ve hassas halk sağlığına dayanarak programların ve denemelerin daha etkili ve bilgilendirici tasarlanması için alanlar sunulur.",
+  "added": "2026-12-05",
+  "pmid": "43139368"
  },
  {
   "doi": "10.1016/j.bpsc.2026.09.005",
@@ -10405,8 +10534,9 @@
   "title": "Abnormal nonlinear functional connectivity gradients and their transcriptomic decoding in major depressive disorder",
   "authors": "Jing Li, Wenyuan Zhang, Xinyu Jiang ve ark.",
   "online": "2026-12-04",
-  "ozet": "Majör depresif bozuklukta (MDB) anormal doğrusal olmayan fonksiyonel bağlantısallık gradyanlarını ve bunların transkriptomik çözümlemesini inceleyen bir görüntüleme çalışması. Başlığa göre beyin ağı organizasyonundaki bozulmalar gen ekspresyon örüntüleriyle ilişkilendirilmiştir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-04"
+  "ozet": "Amaç: MDB'de açıkça doğrusal olmayan bütün-beyin fonksiyonel bağlantısallık (ENL-wFC) gradyanlarındaki değişiklikleri ve transkriptomik karşılıklarını incelemek. Yöntem: 16 merkezden 1597 katılımcının (827 MDB, 770 sağlıklı kontrol) fMRG verisi; nörotransmitter sistemleri, bilişsel terimler ve transkriptomik örüntülerle ilişkiler. Bulgular: MDB'de görsel, duyusal-motor, varsayılan mod ve frontoparietal ağlarda anormal gradyanlar vardı; bunlar serotonin, GABAerjik, noradrenerjik, glutamat ve dopamin D2 reseptörleriyle pozitif, D1 ve dopamin taşıyıcısıyla negatif ilişkiliydi. PLS1- genleri sinaptik sinyalleme ve metabolik süreçlerle, endotel hücreleriyle ve korteks II. katmanıyla; PLS1+ genleri nöronal süreçlerle, III–IV. katmanlarla ve striatum/serebellum ile ilişkiliydi. Sonuç: Bağlantısallık değişiklikleri ile anormal transkriptomik örüntüler arasındaki karmaşık etkileşime yeni bilgiler sunmaktadır.",
+  "added": "2026-12-04",
+  "pmid": "43132353"
  },
  {
   "doi": "10.1016/j.jad.2026.122827",
@@ -10414,8 +10544,9 @@
   "title": "Guilt, depressed mood and suicidal ideation in major depression: between- and within-person evidence from three multicenter cohorts",
   "authors": "Jingyu Lin, Jingxu Chen, Xin Yu ve ark.",
   "online": "2026-12-04",
-  "ozet": "Majör depresyonda suçluluk, depresif duygudurum ve intihar düşüncesi arasındaki ilişkiyi üç çok merkezli kohortta hem bireyler arası hem birey içi düzeyde inceleyen bir çalışma. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-04"
+  "ozet": "Amaç: Majör depresyonda hangi belirtilerin intihar düşüncesi (İD) için değerlendirme ipucu olduğunu belirlemek. Yöntem: Keşif kohortu (REST-meta-MDD, n=420) ve iki doğrulama kohortu (n=449; n=901); İD, HAM-D-17 madde 3 ile ölçüldü; kişiler arası kısmi korelasyonlar ve iki tedavi panelinde (362 ve 345 hasta, 0–8. hafta) kişi içi ağ ve kümülatif bağlantılı karma modeller; tutarlılık beş analizin tümünde bağ gerektiriyordu. Bulgular: Suçluluk ve depresif duygudurum beş analizin tümünde İD ile ilişkili tek belirtilerdi (kısmi r 0,13–0,35 ve 0,11–0,18); kişi içinde İD, her ikisiyle genel şiddetin ötesinde arttı (OR 1,68–2,37/SD). Suçluluk her iki doğrulama kohortunda ve tüm merkezlerle de tutarlıydı; depresif duygudurum aynı tutarlılığı göstermedi. Sonuç: Suçluluk, proaktif intihar riski değerlendirmesi için klinik olarak ilgili bir ipucudur.",
+  "added": "2026-12-04",
+  "pmid": "43132351"
  },
  {
   "doi": "10.1016/j.jad.2026.122828",
@@ -10423,8 +10554,9 @@
   "title": "Unmet counseling needs, emotional distress, and suicidal and self-harm behaviors among U.S. high school students",
   "authors": "Anvar Sadath, Minija S. Kamal",
   "online": "2026-12-04",
-  "ozet": "ABD'li lise öğrencilerinde karşılanmamış danışmanlık ihtiyaçları, duygusal sıkıntı ile intihar ve kendine zarar verme davranışları arasındaki ilişkiyi inceleyen bir çalışma. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-04"
+  "ozet": "Amaç: ABD lise öğrencilerinde karşılanmamış danışmanlık ihtiyacının duygusal sıkıntı, intihar davranışları ve intihar dışı kendine zarar verme ile ilişkisini incelemek. Yöntem: 2025 Ulusal Gençlik Risk Davranışı Anketi (10.710 öğrenci), ihtiyacı karşılanmayanlar ile danışmanlık alanların karşılaştırılması; ağırlıklı lojistik regresyon, Holm düzeltmesi. Bulgular: Karşılanmamış ihtiyaç; üzüntü (%58,1'e karşı %48,6), kötü ruh sağlığı (%48,2'ye karşı %33,2), intihar düşüncesi (%32,3'e karşı %25,2) ve kendine zarar verme (%33,5'e karşı %27,8) düzeltilmiş yaygınlığının yüksekliğiyle ilişkiliydi; intihar girişimi sonucu belirsizdi (oran 1,07; %95 GA 0,87–1,31). Kalıcı üzüntü bildiren alt grupta düşünce, kendine zarar verme ve girişimle ilişki anlamlı değildi; kötü ruh sağlığı yüksek kaldı (1,21). Sonuç: Karşılanmamış ihtiyaç daha fazla duygusal sıkıntıyla ilişkilidir; kesitsel tasarım ve eksik yanıtlar (%23,4) yorumu sınırlar.",
+  "added": "2026-12-04",
+  "pmid": "43132354"
  },
  {
   "doi": "10.1002/alz.72034",
@@ -10486,8 +10618,9 @@
   "title": "Posttraumatic stress disorder onset and longitudinal change in biological aging",
   "authors": "Kyle J. Bourassa, Melanie E. Garrett, Michelle Dennis ve ark.",
   "online": "2026-12-03",
-  "ozet": "Travma sonrası stres bozukluğunun (TSSB) başlangıcı ve boylamsal seyrinin biyolojik yaşlanma ile ilişkisi incelenmiş bir çalışma. Yalnızca başlıktan anlaşıldığı kadarıyla TSSB başlangıcı ve zaman içindeki değişimle biyolojik yaşlanma göstergeleri arasındaki bağlantı araştırılmıştır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-04"
+  "ozet": "Amaç: TSSB başlangıcı ve değişimin biyolojik yaşlanma değişimiyle ilişkisini boylamsal incelemek. Yöntem: Post-Deployment Mental Health Study'den yaklaşık 12 yıl arayla iki kez değerlendirilen 400 gazi; DunedinPACE, PC-GrimAge ve PC-PhenoAge epigenetik yaşlanma ölçümleri. Bulgular: Yeni TSSB gelişen gazilerde biyolojik yaşlanma anlamlı arttı (ΔΧ2=11,17; p=0,011; β 0,16–0,28); TSSB remisyonu yaşlanmada anlamlı azalma sağlamadı (p=0,111). TSSB belirtilerindeki azalma yavaşlamış yaşlanma ile ilişkiliydi (ΔΧ2=11,02; p=0,012; β 0,06–0,09). Sonuç: TSSB başlangıcı ve belirti değişimi biyolojik yaşlanma değişimiyle ilişkilidir; TSSB'yi önlemek ve belirtileri azaltmak yaşlanmayı yavaşlatıp kötü sağlık riskini azaltabilir.",
+  "added": "2026-12-04",
+  "pmid": "43132851"
  },
  {
   "doi": "10.1016/j.jad.2026.122807",
@@ -10495,8 +10628,9 @@
   "title": "Divergent fluid–parenchymal profiles in adolescent mood disorders: Integrating choroid plexus volume, fluid dynamics, and tissue-specific white matter microstructure",
   "authors": "Yuhang Yang, Jun Luo, Hang Hou ve ark.",
   "online": "2026-12-03",
-  "ozet": "Ergenlerde duygudurum bozukluklarında koroid pleksus hacmi, sıvı dinamiği ve dokuya özgü beyaz madde mikroyapısını birlikte değerlendiren bir görüntüleme çalışması. Başlığa göre sıvı ve parankim profilleri arasında ayrışan örüntüler bildirilmektedir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-04"
+  "ozet": "Amaç: Ergen bipolar bozukluk (BB) ile MDB'yi beyin omurilik sıvısı (BOS) ve beyaz cevher profilleri açısından ayırt etmek. Yöntem: 145 ergen (56 MDB, 45 BB, 44 sağlıklı kontrol) multimodal MRG; koroid pleksus (ChP) hacmi, DTI-ALPS, gBOLD-BOS eşleşmesi ve serbest su düzeltmeli TBSS ile beyaz cevher mikroyapısı. Bulgular: MDB'de seçici ChP büyümesi ve BB ile kontrollere göre yüksek ALPS indeksi; her iki hasta grubunda kontrollere göre sağ taraflı ALPS yüksekliği; gBOLD-BOS eşleşmesinde grup farkı yoktu. Serbest su düzeltmesi sonrası BB'de sağ kallozal-korona radiata ve singulum yollarında MDB'ye göre daha yüksek ortalama ve aksiyal difüzivite vardı; MDB'de ALPS depresyon/anksiyete şiddetiyle, gBOLD-BOS anksiyeteyle ilişkiliydi. Sonuç: MDB perivasküler sıvı arayüzü bozukluğuyla, BB sağ fronto-limbik yollardaki doku bölmesi değişiklikleriyle ayrışmaktadır.",
+  "added": "2026-12-04",
+  "pmid": "43132350"
  },
  {
   "doi": "10.1016/j.jad.2026.122826",
@@ -10504,8 +10638,9 @@
   "title": "Immune-metabolic depression and electroconvulsive therapy effectiveness in older age",
   "authors": "Floris Q. Tas, Philip F.P. van Eijndhoven, May Korkis ve ark.",
   "online": "2026-12-03",
-  "ozet": "Yaşlı bireylerde immün-metabolik depresyon ile EKT etkinliği arasındaki ilişkiyi inceleyen bir çalışma. Başlıktan anlaşıldığı kadarıyla immün-metabolik depresyon özelliklerinin ileri yaşta EKT yanıtını nasıl etkilediği araştırılmıştır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-04"
+  "ozet": "Amaç: Yaşlı MDB hastalarında EKT etkililiği ile immün-metabolik depresyon (IMD) arasındaki ilişkiyi incelemek. Yöntem: Prospektif çalışma kohortunun ikincil analizi, ≥55 yaş 145 katılımcı; IMD'yi IDS belirtileri, BMI, metabolik sendrom indeks skoru (MSIS) ve MSIS+CRP bileşik indeksi tanımladı; sonlanım remisyon (MADRS <10) ve yanıt (≥%50 azalma), lojistik regresyon. Bulgular: IDS (n=97) ve bileşik indeks (n=70) sonuçları öngörmedi; yüksek BMI daha düşük remisyon şansıyla ilişkiliydi (OR=0,85; p<0,05), yanıtla değil; yüksek MSIS hem remisyonu (OR=0,26) hem yanıtı (OR=0,16; p<0,01) öngördü. IDS ile biyolojik belirteçler arasındaki korelasyonlar düşüktü. Sonuç: Yüksek BMI ve metabolik sendrom yaşlılarda EKT remisyon ve yanıt oranlarını düşürmektedir; metabolik profile dikkat EKT'de de önemlidir.",
+  "added": "2026-12-04",
+  "pmid": "43132352"
  },
  {
   "doi": "10.1016/j.jad.2026.122830",
@@ -10513,8 +10648,9 @@
   "title": "Metabolic dysfunction-associated steatotic liver disease in bipolar disorder: A scoping review",
   "authors": "Ramiro Manzano-Nunez, Marcel Camino-i-Gibernau, Monica Sanchez-Autet ve ark.",
   "online": "2026-12-03",
-  "ozet": "Bipolar bozuklukta metabolik disfonksiyonla ilişkili steatotik karaciğer hastalığını (MASLD) ele alan bir kapsam (scoping) derlemesi. Bu hasta grubunda MASLD ile ilgili mevcut literatürü haritalamayı amaçlamaktadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-04"
+  "ozet": "Amaç: Bipolar bozuklukta (BB) metabolik disfonksiyonla ilişkili steatotik karaciğer hastalığının (MASLD) literatürünü haritalamak. Yöntem: PRISMA-ScR'ye uygun kapsam derlemesi; PubMed ve Scopus Haziran 2026'ya kadar tarandı. Bulgular: Çoğu kesitsel yedi çalışma (343–14.377 hasta) dahil edildi; medyan MASLD prevalansı %28,4 (aralık %1,1–44,6) idi. Çok değişkenli modeller MASLD'yi yüksek BMI, diyabet ve dislipidemi ile ilişkilendirdi; ancak psikiyatrik parametreler sistematik olarak eksik raporlandı: yalnızca üç çalışma antipsikotik maruziyetini veya klinik durumu belirtmiş, hiçbiri doz, serum düzeyi veya tedavi süresi vermemişti. Sonuç: BB'de MASLD kanıtı kıt ve metodolojik olarak sınırlıdır; sık bir komorbiditedir, ancak ilaç verisi eksikliği metabolik etkinin değerlendirilmesini engellemektedir. Gelecek boylamsal çalışmalar ayrıntılı ilaç değişkenleri içermelidir.",
+  "added": "2026-12-04",
+  "pmid": "43132355"
  },
  {
   "doi": "10.1111/bdi.70213",
@@ -10558,8 +10694,9 @@
   "title": "Evaluating statin treatment on depression outcomes among adults with depressive disorder using electronic health records",
   "authors": "Najmeh Davoodian, Lana J Williams, Michael Berk ve ark.",
   "online": "2026-12-03",
-  "ozet": "Depresif bozukluğu olan erişkinlerde statin tedavisinin depresyon sonlanımları üzerindeki etkisini elektronik sağlık kayıtları kullanarak değerlendiren bir çalışma. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-04"
+  "ozet": "Amaç: 40 yaş üstü depresyonlu erişkinlerde statin başlanmasının depresyon şiddetiyle ilişkisini NeuroBlu EHR verisinde incelemek. Yöntem: 2862 statin başlatan, 4370 statin kullanıcısı ve 51.413 kullanmayan; ters olasılık ağırlıklandırması ve GEE ile PHQ-9 karşılaştırması (2023 sonuna dek izlem). Bulgular: Statin başlanması daha düşük PHQ-9 ≥8 olasılığı (OR 0,92; %95 GA 0,87–0,97) ve sürekli skorda -0,40 puanlık fark (-0,61 ile -0,18) ile ilişkiliydi; psikiyatrik hospitalizasyon riski ve süresinde anlamlı fark yoktu. Eşlik eden antidepresan, antipsikotik, antihipertansif veya antidiyabetik ile kullanımda yanıt daha iyiydi; kardiyometabolik komorbiditeler daha kötü yanıtı öngördü. Sonuç: Gözlemsel bulgular antidepresan etkiyi kanıtlamaz ve depresyon için statin reçetesini desteklemez; kardiyometabolik endikasyonla verildiğinde ek yarar olabilir, artık karıştırıcılar dışlanamaz.",
+  "added": "2026-12-04",
+  "pmid": "43131686"
  },
  {
   "doi": "10.1016/j.neubiorev.2026.107130",
@@ -10779,8 +10916,9 @@
   "title": "Technology experience and mobile device proficiency in relation to mental health among older adults: The role of cognitive functioning",
   "authors": "Jhon Alexander Moreno, Mégan Dubois, Célia Rigoulat ve ark.",
   "online": "2026-12-02",
-  "ozet": "Yaşlı erişkinlerde teknoloji deneyimi ve mobil cihaz yeterliliğinin ruh sağlığıyla ilişkisini, bilişsel işlevlerin rolü bağlamında inceleyen bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-02"
+  "ozet": "Amaç: Yaşlılarda biliş, depresyon ve anksiyetenin teknoloji deneyimi ve mobil cihaz yeterliliğiyle ilişkisini incelemek. Yöntem: CIMA-Q'dan 233 yaşlı (ort. yaş 76,6; bilişsel olarak sağlam, subjektif bilişsel gerileme, MCI ve majör nörobilişsel bozukluk) ile kesitsel çalışma; MoCA, GAI, GDS, Technology Experience Profile ve Mobile Device Proficiency Questionnaire kullanıldı. Bulgular: Daha iyi bilişsel işlev ve daha fazla depresif belirti, daha fazla teknoloji deneyimi ve cihaz yeterliliğiyle ilişkili görünüyordu (bulgular betimleyicidir, bilişsel gruplar arası fark kanıtı değildir); anksiyete ilişkili değildi. Birlikte değerlendirildiğinde teknoloji deneyimiyle en güçlü ilişki bilişsel işlevle, mobil cihaz yeterliliğiyle ise yaşla görüldü. Sonuç: Teknoloji, yaşlıların bilişsel gereksinimlerine uyarlanmalı ve bilişsel değişimle birlikte düzenli yeniden değerlendirilmelidir.",
+  "added": "2026-12-02",
+  "pmid": "43119340"
  },
  {
   "doi": "10.1192/bja.2026.10226",
@@ -10848,7 +10986,7 @@
   "authors": "Ned H. Kalin",
   "online": "2026-12-01",
   "pmid": "43114656",
-  "ozet": "Psikiyatride teknoloji, sosyal medya ve ruh sağlığı uygulamalarını ele alan bir yazıdır (editoryal/giriş). (Ayrıntılı özet mevcut değil.)",
+  "ozet": "American Journal of Psychiatry sayısının editoryal tanıtımıdır. Sayı, Dr. Ipsit Vahia'nın psikiyatrik hastalıkların tanı ve tedavisinde kullanılabilecek güncel teknolojilere genel bakışıyla başlıyor; 800'den fazla ruh sağlığı uygulamasının ömrünü ve sürdürülebilirliğini belirleyen faktörler ile ABCD veri tabanında ergenlerde sosyal medya kullanımının sonraki alkol, kanabis ve nikotin denemeleriyle ilişkisini inceleyen çalışmaları içeriyor. Ayrıca OKB'nin küresel prevalansı ve bipolar bozuklukta uzun etkili enjektabl ile oral antipsikotiklerin uzun dönem kullanımı karşılaştırılıyor. (Yalnızca giriş bölümüne erişilebildi.)",
   "added": "2026-12-02"
  },
  {
@@ -10875,8 +11013,9 @@
   "title": "Routinely collected health data carry recoverable predictive signal for mental health admission or death after paracetamol overdose: a resampling study in a Scottish emergency department cohort",
   "authors": "Joseph Oxley, Lisa Schölin, Gearóid Brennan ve ark.",
   "online": "2026-12-01",
-  "ozet": "İskoç bir acil servis kohortunda, parasetamol aşırı dozu sonrası ruh sağlığı nedenli yatış veya ölüm için rutin toplanan sağlık verilerinin kurtarılabilir bir öngörü sinyali taşıdığını gösteren bir yeniden örnekleme (resampling) çalışmasıdır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-02"
+  "ozet": "Amaç: Paracetamol zehirlenmesi sonrası acil servis başvurusunda rutin EHR verisinin ruh sağlığı yatışı veya ölüm için öngörü sinyali taşıyıp taşımadığını ve belirsizliğini test etmek. Yöntem: NHS Lothian acil servislerine 2017–2023'te başvuran 4095 yetişkinde 37 rutin özellikli elastic-net lojistik regresyon; 1000 bootstrap yeniden örneklemesi ve %20 bağımsız test seti. Bulgular: Bileşik sonlanım 0–7, 8–30 ve 31–365. günlerde sırasıyla %5,5, %2,0 ve %7,9'da görüldü; medyan test AUROC 0,74, 0,79 ve 0,78 idi (tüm aralıklar 0,5'in üzerinde), nihai modellerde 0,704, 0,864 ve 0,744. Önceki ruh sağlığı hizmeti teması ve psikotrop reçetesi en güçlü sinyali taşıdı. Sonuç: Rutin veriler kurtarılabilir öngörü sinyali taşır; klinik olarak yararlı öngörü için kendine zarar verme odaklı sonlanımlar ve daha geniş yordayıcı seti gerekir.",
+  "added": "2026-12-02",
+  "pmid": "43119709"
  },
  {
   "doi": "10.1038/s41380-026-03973-x",
@@ -10902,8 +11041,9 @@
   "title": "Gamma entrainment as a new therapeutic strategy for depression: The interplay between microglial modulation and brain plasticity",
   "authors": "Janine Kox, Fanny S. Bunn, Colby Sandberg ve ark.",
   "online": "2026-12-01",
-  "ozet": "Depresyonda yeni bir tedavi stratejisi olarak gama entrainment'ı, mikroglia modülasyonu ve beyin plastisitesi etkileşimi bağlamında ele alan bir yazıdır (derleme olması muhtemel). (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-02"
+  "ozet": "Derleme: Depresyonda gama salınımlarının bozulması ile mikroglia modülasyonu ve beyin plastisitesi arasındaki ilişkiyi ele alır. MDB'nin yalnızca monoaminerjik değil devre işlev bozukluğu, plastisite azalması ve nöroimmün dengesizlik bozukluğu olarak görüldüğü vurgulanır; mikrogliaların eksitatör-inhibitör dengeyi düzenleyerek gama aktivitesini etkilediği, inflamatuvar koşullarda sitokin ve nitrik oksit aracılı mekanizmalarla gama senkronizasyonunu bozduğu belirtilir. Geleneksel antidepresanların salınım koordinasyonunu düzeltmedeki sınırlı kapasitesi ve ketamin, psikedelikler, kolinerjik ajanlar, antiinflamatuvar yaklaşımlar, duyusal entrainment, non-invazif beyin stimülasyonu ve vagus sinir stimülasyonu gibi stratejiler tartışılır. Yazarlar mikroglia-gama etkileşimini daha hızlı ve kalıcı tedaviler için umut verici bir hedef olarak görmektedir.",
+  "added": "2026-12-02",
+  "pmid": "43119318"
  },
  {
   "doi": "10.1016/j.jad.2026.122808",
@@ -10911,8 +11051,9 @@
   "title": "Differences in the structure and connectivity of symptom network by intervention outcomes in older adults with depressive symptoms: evidence from a large-scale community-based study in Hong Kong",
   "authors": "Frederick H.F. Chan, Lucy X. Lu, Branda Y.M. Yu ve ark.",
   "online": "2026-12-01",
-  "ozet": "Hong Kong'da toplum temelli geniş ölçekli bir çalışmada, depresif belirtileri olan yaşlı erişkinlerde müdahale sonuçlarına göre belirti ağının yapısı ve bağlantısallığındaki farklılıkları inceleyen bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-02"
+  "ozet": "Amaç: Depresif belirtili yaşlılarda başlangıç semptom ağı özelliklerinin ve sonraki ağ değişimlerinin girişim sonucuyla ilişkisini incelemek. Yöntem: Hong Kong'da toplum temelli kademeli bakım programında bilişsel-davranışçı girişim alan 6837 yaşlı; olumlu sonuç (PHQ-9 <5 ve ≥%50 azalma; 4844 kişi) ve olumsuz sonuç (1993 kişi) gruplarından başlangıç şiddeti dengelenerek 1618'er kişilik gruplar eşleştirildi. Bulgular: Olumsuz sonuç grubunda başlangıç küresel ağ gücü daha yüksek ve ağ yapısı farklıydı; suçluluk ile psikomotor değişiklikler arasındaki bağ daha güçlüydü. Tedavi sonrası olumlu grupta küresel güç belirgin azaldı ve yapı değişti; olumsuz grupta azalma daha az ve yapısal değişiklik olmaksızındı. Sonuç: Zayıf yanıt daha yoğun başlangıç semptom ağlarıyla, olumlu sonuç ise semptomlar arası ilişkilerin belirgin zayıflamasıyla ilişkiliydi.",
+  "added": "2026-12-02",
+  "pmid": "43119163"
  },
  {
   "doi": "10.1016/j.jad.2026.122809",
@@ -10920,8 +11061,9 @@
   "title": "The effect of worry exposure interventions for adults with generalised anxiety disorder or high trait worry: A systematic review and meta-analysis",
   "authors": "Amaani H. Hatoum, Maree J. Abbott, Tracy Macmillan ve ark.",
   "online": "2026-12-01",
-  "ozet": "Yaygın anksiyete bozukluğu veya yüksek özellik kaygısı olan erişkinlerde kaygı (worry) maruz bırakma müdahalelerinin etkisini değerlendiren bir sistematik derleme ve meta-analizdir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-02"
+  "ozet": "Amaç: Yaygın anksiyete bozukluğu (YAB) veya yüksek özellik kaygısında endişe maruz bırakma girişimlerinin etkisini değerlendirmek. Yöntem: PROSPERO'ya kayıtlı (CRD42022347062), PRISMA'ya uygun sistematik derleme ve meta-analiz; altı veri tabanından 2551 kayıt, 13 çalışma dahil, rastgele etkili modeller, RoB-2 ve ROBINS-I-V2. Bulgular: Maruz bırakma girişimleri kontrollere göre endişeyi (g=-0,30), anksiyeteyi (g=-0,28) ve depresif belirtileri (g=-0,33) küçük-orta etkiyle azalttı; sonuçlar duyarlılık analizlerinde sağlamdı. Belirsizliğe tahammülsüzlük ve bilişsel kaçınma için gruplar arası etki yoktu. Sonuç: Endişe maruz bırakması YAB ve yüksek kaygılı bireylerde tek başına yararlı olabilir ve BDT'nin etkili bir aktif bileşenidir.",
+  "added": "2026-12-02",
+  "pmid": "43119164"
  },
  {
   "doi": "10.1111/bdi.70222",
@@ -10948,8 +11090,9 @@
   "title": "Brain complexity reverses across sleep and wakefulness in early human development",
   "authors": "Alice Rossi Sebastiano, Simone Russo, Karol Poles ve ark.",
   "online": "2026-12-01",
-  "ozet": "Erken insan gelişiminde beyin karmaşıklığının uyku ve uyanıklık arasında yön değiştirdiğini (tersine döndüğünü) bildiren bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-02"
+  "ozet": "Amaç: Erken gelişimde uyku ve uyanıklık durumlarına göre beyin karmaşıklığını incelemek. Yöntem: Yetişkinlerde uyarıya EEG yanıtından etkin bağlantısallığı ölçen Perturbasyonel Karmaşıklık İndeksi (PCI), dokunsal uyaranlı bebeklere uygun duyusal PCI'ya (sPCI) uyarlandı; yetişkinlerde doğrulandıktan sonra yenidoğanlarda (<4 gün) ve 3–4 aylık bebeklerde uyanıklık ve uykuda uygulandı. Bulgular: Bebeklerde yetişkin benzeri ayrışma görüldü, uyanıklıkta sPCI daha yüksekti; yenidoğanlarda ise uykuda daha yüksek olma eğilimi vardı ve uyku sırasındaki patlama (bursting) aktivitesi izole edildiğinde sPCI uykuda belirgin yüksekti. Sonuç: Beyin karmaşıklığı yenidoğanda endojen uyku kaynaklı moddan bebeklikte eksojen uyanıklık kaynaklı moda geçmektedir; bu, atipik gelişim çalışmalarına katkı sağlayabilir.",
+  "added": "2026-12-02",
+  "pmid": "43119236"
  },
  {
   "doi": "10.1016/j.neurom.2026.11.014",
@@ -10975,7 +11118,7 @@
   "title": "Ultrasound transcutaneous auricular vagus nerve stimulation modulates semantic processing",
   "authors": "Youbin Kang, Marcus Kaiser, JeYoung Jung",
   "online": "2026-12-01",
-  "ozet": "Ultrason ile transkütanöz aurikülar vagus sinir stimülasyonunun anlamsal (semantik) işlemlemeyi modüle ettiğini bildiren bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "ozet": "Amaç: Ultrason temelli transkutanöz aurikuler vagus sinir stimülasyonunun (taVNS) semantik işlemlemeyi artırıp artırmadığını sınamak. Yöntem: Sağ cymba conchae'ye uygulanan taVNS ile 27 sağlıklı yetişkinde tek kör, sham kontrollü, çapraz (within-subject) tasarım; stimülasyon öncesi/sonrası 30 dk stimülasyonla semantik ilişkilendirme ve sayı yargılama kontrol görevi. Bulgular: Aktif taVNS sham ve başlangıca göre semantik erişim performansında seçici iyileşme sağladı, kontrol görevi değişmedi; yan etkiler minimaldi ve gruplar arasında farklı değildi. Sonuç: Ultrason taVNS semantik erişim verimliliğini akut olarak artırabilir; taVNS'nin bilişsel etkileri epizodik ve duygusal bellek alanlarının ötesine genişlemekte, ölçeklenebilir bellek güçlendirme yaklaşımı olarak fizibilite göstermektedir.",
   "added": "2026-12-02"
  },
  {
@@ -11047,7 +11190,7 @@
   "title": "World Dementia Council Update",
   "authors": "",
   "online": "2026-12-01",
-  "ozet": "Dünya Demans Konseyi'nin güncel çalışmalarını bildiren bir güncelleme (update) yazısıdır. (Ayrıntılı özet mevcut değil.)",
+  "ozet": "World Dementia Council (WDC) Zirvesi hakkında bir güncelleme yazısıdır. 20 Ekim 2026'da Londra'daki Francis Crick Enstitüsü'nde toplanan zirve, araştırmacıları, klinisyenleri, sektör temsilcilerini ve savunucuları 'Yeni Hasta: Semptomlardan Önce, Tanıdan Sonra' temasıyla bir araya getirmiş; demans tanı, tedavi ve önlemedeki gelişmelerin alanı nasıl şekillendirdiği ele alınmıştır. (Yalnızca giriş bölümüne erişilebildi.)",
   "added": "2026-12-01"
  },
  {
@@ -11112,7 +11255,7 @@
   "authors": "Cristian-Daniel Llach, Sebastian Badulescu, Aniqa Tabassum ve ark.",
   "online": "2026-11-30",
   "pmid": "43109210",
-  "ozet": "Majör depresif bozuklukta semaglutidin sağlıkla ilişkili yaşam kalitesi üzerindeki etkisini değerlendiren, bir randomize klinik çalışmanın ikincil analizidir; başlığa göre semaglutid yaşam kalitesini iyileştirmiştir. (Ayrıntılı özet mevcut değil.)",
+  "ozet": "Amaç: Majör depresif bozuklukta (MDB) oral semaglutidin sağlıkla ilişkili yaşam kalitesine (HRQoL) etkisini incelemek. Yöntem: 16 haftalık çift kör, plasebo kontrollü RKÇ'nin keşfedici ikincil analizi; SF-36 ile ölçüm, yaş, cinsiyet ve HAM-D-17 değişimi için düzeltme; 72 katılımcı (semaglutid 35, plasebo 37). Bulgular: SF-36 toplam puanında anlamlı tedavi×zaman etkileşimi (p=0,027); 16. haftada semaglutid grubunda daha fazla iyileşme (+11,8'e karşı +4,0; p=0,015). İyileşme motivasyon değişimiyle düzenlendi (β=-1,80; p=0,038) ve kısmen HbA1c düşüşüyle aracılandı (dolaylı etki 5,20). Sonuç: Eşlik eden oral semaglutid, duygudurum belirtileri düzeltildikten sonra bile daha fazla HRQoL iyileşmesiyle ilişkiliydi; bulgular keşfedicidir ve metabolik müdahalelerin ileri araştırılmasını destekler.",
   "added": "2026-12-01"
  },
  {
@@ -11248,8 +11391,9 @@
   "title": "Electric field modeling reveals inter-target and inter-individual variability in induced TMS dose in obsessive-compulsive disorder",
   "authors": "Hidde J. Woerdman, Sophie M.D.D. Fitzsimmons, Willem de Haan ve ark.",
   "online": "2026-11-30",
-  "ozet": "Obsesif-kompulsif bozuklukta TMS ile indüklenen dozun, hedefler arası ve bireyler arası değişkenliğini elektrik alan modellemesiyle inceleyen bir çalışmadır; başlığa göre doz anlamlı değişkenlik göstermektedir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-01"
+  "ozet": "Amaç: Tedaviye dirençli OKB'de rTMS'de dinlenme motor eşiği (rMT) temelli dozlamanın motor korteks dışı hedeflere iletilen dozu yansıtıp yansıtmadığını elektrik alanı (E-alanı) modellemesiyle incelemek. Yöntem: Kişiselleştirilmiş fMRI tabanlı hedeflerle 57 yetişkinde E-alanı modellendi; E-alan şiddeti ile fMRI aktivasyonu ve Y-BOCS değişimi ilişkisi ile alternatif dozlama stratejileri simüle edildi. Bulgular: Bireyler arası belirgin değişkenlik vardı; DLPFC dozu amaçlanan %110 rMT'ye yakınken preSMA belirgin biçimde düşük dozlanmıştı (p<0,001). E-alanı yalnızca preSMA grubunda fMRI aktivasyon değişimiyle ilişkiliydi, semptom şiddetindeki azalmayla ilişkili değildi; tutarlı preSMA dozlaması ortalama %199,7 rMT gerektirecekti. Sonuç: Yalnızca rMT temelli dozlama motor dışı hedeflerde doz doğruluğunu sınırlar; E-alan modellemesi kişiselleştirilmiş rTMS dozlaması için umut vericidir.",
+  "added": "2026-12-01",
+  "pmid": "43138813"
  },
  {
   "doi": "10.1016/j.clinph.2026.2112484",
@@ -11257,7 +11401,7 @@
   "title": "Functional correlates of aperiodic EEG activity in mild cognitive impairment",
   "authors": "Genevieve Z. Steiner-Lim, Aland Astudillo, Jack S. Fogarty ve ark.",
   "online": "2026-11-30",
-  "ozet": "Hafif bilişsel bozuklukta aperiyodik EEG aktivitesinin işlevsel korelatlarını inceleyen bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "ozet": "Amaç: Hafif bilişsel bozuklukta (MCI) aperiyodik EEG aktivitesini (pembe ve beyaz gürültü) ve bilişsel, duygudurum, işlev ve plazma AD belirteçleriyle ilişkisini incelemek. Yöntem: 73 katılımcıda (MCI 54, kontrol 19) açık/kapalı göz istirahat EEG'si PaWNExtra algoritmasıyla analiz edildi. Bulgular: Biliş, duygudurum, yaşam kalitesi ve plazma Aβ40'ta grup farkı olmasına rağmen gruplar arasında EEG farkı bulunmadı. Pembe gürültü reaktivitesi yaşam kalitesiyle pozitif ilişkiliydi ve yaş, grup ve Aβ40 kontrolünden sonra tek anlamlı yordayıcıydı; kapalı göz beyaz gürültü genliği sözel bellek ve global biliş ile ilişkiliydi ancak çoklu düzeltmeden geçmedi. APOE-ε4 durumu ayırt edici değildi. Sonuç: Aperiyodik EEG, MCI durumundan bağımsız işlevsel olarak anlamlı bilgi taşımaktadır.",
   "added": "2026-12-01"
  },
  {
