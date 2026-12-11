@@ -1,5 +1,306 @@
 [
  {
+  "doi": "10.1016/j.bpsc.2026.11.013",
+  "journal": "cnni",
+  "title": "Diffusion Tensor Imaging of Olfactory Network Abnormalities in Early-Stage Psychosis",
+  "authors": "Jingqi He, Andreia Faria, Ningna Hu ve ark.",
+  "online": "2026-12-11",
+  "ozet": "Erken evre psikozda koku ağı anormalliklerini difüzyon tensör görüntüleme (DTI) ile inceleyen bir çalışmadır (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107144",
+  "journal": "nbr",
+  "title": "Parsing the role of melanin concentrating hormone in learning and reward processing",
+  "authors": "Lorelei Baron, Katherine L. Furman, Liam E. Potter ve ark.",
+  "online": "2026-12-11",
+  "ozet": "Melanin yoğunlaştırıcı hormonun öğrenme ve ödül işlemedeki rolünü ele alan bir yazıdır (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122825",
+  "journal": "jad",
+  "title": "Blinding integrity in psychiatric repetitive transcranial magnetic stimulation randomized clinical trials: A systematic review and meta-epidemiologic analysis",
+  "authors": "Uğur Takım, Halil İbrahim Eren",
+  "online": "2026-12-11",
+  "ozet": "Psikiyatrik tekrarlayıcı transkraniyal manyetik stimülasyon (rTMS) RKÇ'lerinde körlemenin bütünlüğünü değerlendiren bir sistematik derleme ve meta-epidemiyolojik analizdir (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.neurom.2026.11.016",
+  "journal": "neuromod",
+  "title": "Quantification of Multifidus Activity Resulting from Restorative Neurostimulation using 18FDG PET/CT",
+  "authors": "Kavita Poply, Athar Haroon, Theresa Wodehouse ve ark.",
+  "online": "2026-12-11",
+  "ozet": "Restoratif nörostimülasyon sonucu multifidus aktivitesinin 18FDG PET/BT ile ölçümünü konu alan bir çalışmadır (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.jagp.2026.12.007",
+  "journal": "ajgp",
+  "title": "Smartphone Speech in Mild Cognitive Impairment, Alzheimer's Dementia, and Parkinson's Disease: Matched Classification and a Speech-Derived Age Gap",
+  "authors": "Hamed Azami",
+  "online": "2026-12-11",
+  "ozet": "Hafif bilişsel bozukluk, Alzheimer demansı ve Parkinson hastalığında akıllı telefon konuşma verisiyle eşleştirilmiş sınıflandırma ve konuşma kaynaklı yaş farkını inceleyen bir çalışmadır (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.jagp.2026.12.009",
+  "journal": "ajgp",
+  "title": "Commentary on Acceptability, feasibility and preliminary efficacy of a digital cognitive intervention for post-acute sequelae of SARS-CoV-2 infection (PASC) in older adults",
+  "authors": "Dora Kanellopoulos",
+  "online": "2026-12-11",
+  "ozet": "Yaşlı erişkinlerde COVID-19 sonrası akut sekeller (PASC) için dijital bilişsel müdahalenin kabul edilebilirlik, uygulanabilirlik ve ön etkinliğini bildiren çalışmaya yönelik bir yorum yazısıdır (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1192/bjp.2026.10917",
+  "journal": "bjp",
+  "title": "Human uniqueness and vulnerability to mental disorder – CORRIGENDUM",
+  "authors": "Riadh T. Abed, Benjamin Griffin, Paul St John-Smith",
+  "online": "2026-12-10",
+  "pmid": "43162159",
+  "ozet": "Cambridge'de yayımlanan \"Human uniqueness and vulnerability to mental disorder\" makalesine ait düzeltme (corrigendum) notudur. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1192/bjp.2026.10869",
+  "journal": "bjp",
+  "title": "ADHD masking: foundational research questions to inform clinical practice",
+  "authors": "Ana-Maria Butura Santos, Georgia Pavlopoulou, Edmund Sonuga-Barke",
+  "online": "2026-12-10",
+  "ozet": "Editoryal. ADHD'de maskeleme kavramı yaygın biçimde tartışılmakta ancak tanımı belirsizdir. Yazı, maskelemenin alabileceği biçimleri ve ilişkili kavramlardan nasıl ayrılabileceğini ele alıyor. Kavramın klinik uygulamada güvenle kullanılabilmesi için kavramsal ve ampirik çalışma gerektiren sekiz temel alanı ortaya koyuyor.",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1192/bjp.2026.10879",
+  "journal": "bjp",
+  "title": "Can psychiatry–neurology collaboration manage immunopsychiatric complexity? The Oxford CNS Antibody MDT meeting",
+  "authors": "Alexander P. Conway, Sophie N. M. Binks, Patrick Waters ve ark.",
+  "online": "2026-12-10",
+  "pmid": "43162151",
+  "ozet": "Oxford CNS Antikor MDT toplantısı üzerine, psikiyatri–nöroloji iş birliğinin immünopsikiyatrik karmaşıklığı yönetmedeki rolünü ele alan bir yazıdır (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1192/bjp.2025.10413",
+  "journal": "bjp",
+  "title": "BJP volume 229 issue 6 Cover and Front matter",
+  "authors": "",
+  "online": "2026-12-10",
+  "ozet": "BJP cilt 229, sayı 6'nın kapak ve ön sayfa bölümü (makale değildir). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1192/bjp.2025.10414",
+  "journal": "bjp",
+  "title": "BJP volume 229 issue 6 Cover and Back matter",
+  "authors": "",
+  "online": "2026-12-10",
+  "ozet": "BJP cilt 229, sayı 6'nın kapak ve arka sayfa bölümü (makale değildir). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1192/bjp.2026.10766",
+  "journal": "bjp",
+  "title": "Kolyma Tales (1978) and psychological degradation in the gulag – Psychiatry in literature",
+  "authors": "Alexander Smith, Roman Schleifer, Agustín Artese ve ark.",
+  "online": "2026-12-10",
+  "ozet": "\"Psychiatry in literature\" serisinden, Kolyma Hikâyeleri (1978) üzerinden gulagdaki psikolojik yıkımı ele alan edebiyat–psikiyatri yazısıdır (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1192/bjp.2026.10812",
+  "journal": "bjp",
+  "title": "The closed ward – Poem",
+  "authors": "Prathishta Diwakar",
+  "online": "2026-12-10",
+  "ozet": "\"The closed ward\" adlı şiir (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1017/s0033291726106473",
+  "journal": "psymed",
+  "title": "When psychotic illnesses are difficult to treat",
+  "authors": "Fiona Gaughran, Cameron Watson, David Shiers ve ark.",
+  "online": "2026-12-10",
+  "ozet": "Görüş/derleme yazısı. Tedaviye dirençli şizofreni (TRS) terimi klozapine yönlendirmede ve araştırma popülasyonu tanımlamada önemli olsa da kişinin iyilik halini ve hastalığın zorlandığı farklı dönemleri yeterince yansıtmaz. Yazı, depresyonda yakın zamanda benimsenen \"tedavisi zor\" (DtT) sezgisel yaklaşımının psikotik hastalıklarda değerini tartışıyor. DtT, TRS'nin yerini almaz; hastalığın veya tedavinin yarattığı yüke öncelik veren, her durumu yeniden değerlendirip ortak karar ile sonraki adımları belirleyen geniş bir yaklaşımdır. Semptom/tedavi yükünün azaltılması, yaşam kalitesi, öz-yönetim ve düzenli gözden geçirme vurgulanıyor.",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1017/s0033291726106801",
+  "journal": "psymed",
+  "title": "Cumulative indicators of circadian rhythm disturbance and its clinical, functional, and genetic correlates in the Brisbane Longitudinal Twin Study: A cross-sectional analysis",
+  "authors": "Mirim Shin, Emiliana Tonini, Joanne S. Carpenter ve ark.",
+  "online": "2026-12-10",
+  "ozet": "Brisbane Longitudinal İkiz Çalışması'nda 2.773 genç erişkinde (ort. 25,6 yaş) altı sirkadiyen ritim bozukluğu (SRB) fenotipinin (mevsimsellik, hipersomni, sosyal jetlag, gecikmiş uyku, akşamcıllık, uyku ataleti) kalıtılabilirliği ve klinik, işlevsel ve genetik ilişkileri kesitsel olarak incelendi. Katılımcıların %49,2'sinde ≥1, %20,5'inde ≥2 SRB vardı; mevsimsellik dışındakiler kalıtsaldı (h2=0,11–0,48). Yüksek SRB yükü; daha fazla psikolojik sıkıntı, tam eşikli ruhsal bozukluk (OR=1,28) ve işlevsellik kaybı ile ilişkiliydi. Poligenik riskte majör depresyon (OR=1,14) ve bipolar bozukluk (OR=1,14) ile ilişki vardı; şizofreni, ADHD, otizm, nörotisizm ve anksiyete ile yoktu. Yazarlar, yüksek yük taşıyan gençleri belirlemede kısa sirkadiyen değerlendirmelerin test edilmesini öneriyor.",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.bpsc.2026.11.014",
+  "journal": "cnni",
+  "title": "The 5-HT2A Receptor, Familial Depression Risk, and Parental Bonding: A PET Study",
+  "authors": "Lea Marston, Vibeke H. Dam, Patrick M. Fisher ve ark.",
+  "online": "2026-12-10",
+  "ozet": "5-HT2A reseptörü, ailesel depresyon riski ve ebeveyn bağlanması arasındaki ilişkiyi PET ile inceleyen bir çalışmadır (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107137",
+  "journal": "nbr",
+  "title": "Neurophysiological Signatures of Statistical Learning: An EEG Meta-Analysis",
+  "authors": "Qing Guo, Xin Wang, Mei Zhou ve ark.",
+  "online": "2026-12-10",
+  "ozet": "İstatistiksel öğrenmenin nörofizyolojik imzalarını inceleyen bir EEG meta-analizidir (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107143",
+  "journal": "nbr",
+  "title": "Innate and Adaptive Immunity Interactions: Implications of Neuroinflammation in Cognitive Impairment.",
+  "authors": "Benjamim Fidalgo, Adelaide Fernandes",
+  "online": "2026-12-10",
+  "ozet": "Doğal ve edinsel bağışıklık etkileşimlerini ve bunların bilişsel bozulmadaki nöroinflamasyonla ilişkisini ele alan bir yazıdır (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122855",
+  "journal": "jad",
+  "title": "Directionality of the relationship between problematic social media use and internalizing problems in adolescents: Methodological considerations regarding the study by Berges et al.",
+  "authors": "Franco Sebastian Páucar Baldeón, Carmen Sandra Guzmán Calcina",
+  "online": "2026-12-10",
+  "ozet": "Berges ve ark.'nın çalışmasına yönelik, ergenlerde sorunlu sosyal medya kullanımı ile içselleştirme sorunları arasındaki ilişkinin yönselliğine dair metodolojik değerlendirmeleri içeren yorum/yazışma yazısıdır (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122864",
+  "journal": "jad",
+  "title": "Time, place, and circumstance of suicide deaths and their association with suicide methods: A nationwide study based on the Korean national investigations of suicide victims (2013–2020)",
+  "authors": "Lita Kim, Eung Ju Park, Sooyoung Kim ve ark.",
+  "online": "2026-12-10",
+  "ozet": "Kore ulusal intihar mağdurları soruşturmaları (2013–2020) verisine dayanan ulusal bir çalışmada intihar ölümlerinin zamanı, yeri ve koşullarının intihar yöntemleriyle ilişkisi incelenmiştir (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122856",
+  "journal": "jad",
+  "title": "Daytime light exposure, vitamin D, and depressive symptoms: A longitudinal study of mood disorders",
+  "authors": "Chun-I Liu, Chiao-Erh Chang, I-Ming Chen ve ark.",
+  "online": "2026-12-10",
+  "ozet": "Duygudurum bozukluklarında gün içi ışık maruziyeti, D vitamini ve depresif belirtiler arasındaki ilişkiyi inceleyen boylamsal bir çalışmadır (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1111/bdi.70229",
+  "journal": "bd",
+  "title": "Reconsidering Comorbid Schizophrenia in Bipolar Disorder: Nosological and Methodological Concerns Regarding the Concept of Sequential Schizoaffective Disorder",
+  "authors": "Karim Abdel Aziz, João Gama‐Marques",
+  "online": "2026-12-10",
+  "pmid": "43162448",
+  "ozet": "Bipolar bozuklukta eşlik eden şizofreni fikrini ve ardışık şizoafektif bozukluk kavramına ilişkin nozolojik ve metodolojik kaygıları tartışan bir yazıdır (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1111/bdi.70225",
+  "journal": "bd",
+  "title": "Dysbiosis of Gut Microbiota Induced Bipolar Disorder in Adolescent via Disruption of Tryptophan Metabolism in Feces",
+  "authors": "Dongfeng Song, Duoduo Ren, Xuejun Chai ve ark.",
+  "online": "2026-12-10",
+  "ozet": "Amaç: Bipolar bozukluk (BB) depresif dönemindeki ergenlerde bağırsak mikrobiyotası ve metabolik değişiklikleri incelemek. Yöntem: DSM-5'e göre BB depresyonu olan 41 ergen ile 31 yaş uyumlu sağlıklı kontrolün dışkısında 16S rRNA dizilemesi ve hedefsiz LC–MS metabolomik analiz yapıldı. Bulgular: Alfa çeşitliliği benzerken beta çeşitliliği anlamlı farklıydı (p<0,01); Flavonifractor, Eggerthella, Actinomyces, Lactococcus ve Lachnoclostridium BB grubunda artmıştı (p<0,05). Metabolomik farklılıklar belirgindi ve KEGG analizinde en çok etkilenen yol triptofan metabolizmasıydı. Yazarlar, inflamasyonla ilişkili cinslerin artışına ve triptofan yolundaki değişikliklere dikkat çekiyor.",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1155/da/7254035",
+  "journal": "da",
+  "title": "Internet Use in Senegalese Adults: Associations With Anxiety and Depression",
+  "authors": "Joshua Wednesday Edefo",
+  "online": "2026-12-10",
+  "ozet": "Amaç: Senegal'de internet kullanımının depresyon ve anksiyete ile ilişkisini cinsiyet, yaş ve yerleşim yerine göre incelemek. Yöntem: 2023 Senegal Demografik ve Sağlık Anketi'nden 15–59 yaş 22.830 kişi; sonuçlar sağlık çalışanınca bildirilen depresyon/anksiyete, lojistik regresyon. Bulgular: Depresyon %1, anksiyete kadınlarda %4,4, erkeklerde %3,6 idi. Kadın ve erkekler birlikte analiz edildiğinde ilişkiler anlamını yitirdi; erkeklerde hemen her gün internet kullananlarda depresyon (AOR 0,52) ve anksiyete (AOR 0,61) olasılığı daha düşüktü, ancak sınırda anlamlıydı. Yazarlar erkeklerde olası bir ilişki olduğunu belirtip boylamsal çalışma gereğini vurguluyor.",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1155/da/6010262",
+  "journal": "da",
+  "title": "Bullying Victimization and Anxiety Among Adolescents With Internet Addiction: Nonlinear Associations and Moderation by Help‐Seeking",
+  "authors": "Yazhuo Qi, Zhen Wei, Suyun Li ve ark.",
+  "online": "2026-12-10",
+  "ozet": "Amaç: İnternet bağımlılığı olan ergenlerde zorbalığa uğramanın anksiyete ile doğrusal olmayan ilişkisini ve yardım aramanın düzenleyici rolünü incelemek. Yöntem: 2024'te Shandong (Çin) okul temelli kesitsel çalışma; internet bağımlısı 17.939 ergen (karşılaştırma için 156.281 ergen), GAD-7, çok değişkenli regresyon ve kısıtlı kübik spline. Bulgular: Zorbalık anksiyete ile ilişkiliydi (β=3,08); her ek zorbalık türü anksiyeteyi artırıyordu (β=1,75). İlişki doğrusal değildi ve yardım arama ile düzenleniyordu; internet bağımlılığı durumuna göre doğrusal etkileşim anlamsızdı (p=0,729), ortak RCS etkileşimi (p=0,034) ve üçlü etkileşim (p<0,001) anlamlıydı. Yazarlar yardım aramanın düzenleyici etkisinin internet bağımlılığı durumuna göre farklılaştığını bildiriyor.",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.brs.2026.103279",
+  "journal": "brs",
+  "title": "The Effectiveness of Transcranial Magnetic Stimulation for Major Depressive Disorder: Associations with Sex and Age",
+  "authors": "Harold A. Sackeim, Eleanor J. Cole, James Crowley ve ark.",
+  "online": "2026-12-10",
+  "ozet": "Majör depresif bozuklukta transkraniyal manyetik stimülasyonun etkinliğini cinsiyet ve yaş ile ilişkileri açısından inceleyen bir çalışmadır (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.neurom.2026.11.017",
+  "journal": "neuromod",
+  "title": "Oscillation Target Engagement in Alzheimer's and Parkinson's Disease: Neuromodulation Mechanisms, Stimulation Modes, and Translational Criteria",
+  "authors": "Weiran Zheng, Xiang Ji, Yuyu Ma ve ark.",
+  "online": "2026-12-10",
+  "ozet": "Alzheimer ve Parkinson hastalığında osilasyon hedef etkileşimini; nöromodülasyon mekanizmaları, stimülasyon biçimleri ve translasyonel ölçütler çerçevesinde ele alan bir yazıdır (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.euroneuro.2026.113911",
+  "journal": "enp",
+  "title": "Clinical and genetic predictors of treatment outcomes across psychiatric disorders",
+  "authors": "Giovanni Cantarella, Giuseppe Fanelli, Marika Faiella ve ark.",
+  "online": "2026-12-10",
+  "ozet": "Psikiyatrik bozukluklarda tedavi yanıtının klinik ve genetik belirleyicilerini ele alan bir çalışmadır (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.euroneuro.2026.113912",
+  "journal": "enp",
+  "title": "Antidepressants, antipsychotics, and cancer risk: an overview of reviews with evidence redundancy mapping",
+  "authors": "Joan Vicent Sánchez-Ortí, Jaume Forés-Martos, Vui Doan ve ark.",
+  "online": "2026-12-10",
+  "ozet": "Antidepresan ve antipsikotiklerin kanser riski ile ilişkisini, kanıt tekrarı haritalaması ile inceleyen bir derlemeler derlemesidir (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.euroneuro.2026.113909",
+  "journal": "enp",
+  "title": "Postsynaptic density-based gene expression connectivity of clozapine compared with a D2R antagonist and a D2R partial agonist: translational implications for treatment resistant schizophrenia",
+  "authors": "Licia Vellucci, Anita Nasti, Annarita Barone ve ark.",
+  "online": "2026-12-10",
+  "ozet": "Klozapinin, D2R antagonisti ve D2R parsiyel agonisti ile karşılaştırıldığında postsinaptik yoğunluk temelli gen ifadesi bağlantısallığını inceleyen ve tedaviye dirençli şizofreni için translasyonel çıkarımlar tartışan bir çalışmadır (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.inpsyc.2026.100328",
+  "journal": "ipg",
+  "title": "Depression in older people: Association with cognition, risk factors and burden",
+  "authors": "Latha Velayudhan",
+  "online": "2026-12-10",
+  "pmid": "43161163",
+  "ozet": "Yaşlılarda depresyonun biliş, risk faktörleri ve yük ile ilişkisini ele alan bir yazıdır (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.inpsyc.2026.100329",
+  "journal": "ipg",
+  "title": "Advancing global psychogeriatrics: Culturally responsive assessment, models of risk, and research transparency",
+  "authors": "Alastair J. Flint",
+  "online": "2026-12-10",
+  "ozet": "Küresel psikogeriatriyi kültürel olarak duyarlı değerlendirme, risk modelleri ve araştırma şeffaflığı başlıkları üzerinden ele alan bir yazıdır (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
+  "doi": "10.1016/j.jagp.2026.12.004",
+  "journal": "ajgp",
+  "title": "Systematic review of the efficacy of electroconvulsive therapy on neuropsychiatric symptoms and cognitive functioning in patients with Dementia with Lewy bodies",
+  "authors": "Eivind Haga Ronold, Vittoria Lepri, Lucia Wagner ve ark.",
+  "online": "2026-12-10",
+  "ozet": "Lewy cisimcikli demansta EKT'nin nöropsikiyatrik belirtiler ve bilişsel işlevler üzerine etkinliğini inceleyen bir sistematik derlemedir (başlıktan). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-11"
+ },
+ {
   "doi": "10.1016/j.jad.2026.122848",
   "journal": "jad",
   "title": "The cerebellar vermis-precuneus circuit in non-pharmacological treatment of mild-to-moderate major depressive disorder: A cross-sectional and longitudinal resting-state fMRI study",
@@ -417,8 +718,9 @@
   "title": "CCL2/CCR2-mediated monocyte-macrophage recruitment drives methamphetamine-induced depressive-like behaviors in male mice under elevated ambient temperature",
   "authors": "Congcong Hou, Rongji Hui, Wenjing Zhang ve ark.",
   "online": "2026-12-08",
-  "ozet": "Başlığa göre, yüksek ortam sıcaklığında erkek farelerde metamfetamine bağlı depresif benzeri davranışlarda CCL2/CCR2 aracılı monosit-makrofaj toplanmasının rolünü inceleyen bir hayvan çalışması. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-09"
+  "ozet": "Amaç: Metamfetamin (METH) ilişkili depresif belirtilerin mekanizmasını araştırmak. Yöntem: Erkek farelerde yüksek ortam sıcaklığında (28 °C) binge METH modeli; CCR2 genetik delesyonu ve RS504393 ile farmakolojik inhibisyon, mPFK tek hücre RNA dizileme, monosit transferi, IL-1β nötralizasyonu ve mikroglia deplesyonu. Bulgular: Model depresif-benzeri davranış, sistemik sitokin artışı ve Ly6Chi monosit artışı yaptı; mPFK, koroid pleksus ve meninkslerde CCR2 bağımlı monosit kaynaklı makrofaj birikimi görüldü. CCR2 bozulması bu birikimi, nöroinflamasyonu ve sinaptik hasarı önledi, depresif-benzeri defisitleri düzeltti; mPFK'de IL-1β nötralizasyonu ve mikroglia deplesyonu da koruyucuydu. Yazarlar CCL2/CCR2 ekseni ve IL-1β sinyalini madde kullanımıyla ilişkili duygudurum bozuklukları için olası terapötik hedefler olarak öne sürüyor (hayvan çalışması).",
+  "added": "2026-12-09",
+  "pmid": "43155135"
  },
  {
   "doi": "10.1038/s41380-026-03981-x",
@@ -426,8 +728,9 @@
   "title": "Mapping peripheral inflammation to brain structure and function in depression: a systematic review of MRI evidence",
   "authors": "Ting Li, Beisheng Yang, Graham J. Kemp ve ark.",
   "online": "2026-12-08",
-  "ozet": "Başlığa göre, depresyonda periferik inflamasyonun beyin yapısı ve işlevi ile ilişkisini MRG kanıtları üzerinden inceleyen bir sistematik derleme. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-09"
+  "ozet": "Amaç: Depresyonda periferik inflamasyonun (CRP, IL-6, TNF-α, IL-1β) MRG ile ölçülen beyin yapı ve işlevi ile ilişkisini sistematik olarak derlemek. Yöntem: PRISMA'ya uygun, PROSPERO kayıtlı sistematik derleme; 1.911 kayıttan 40 çalışma, heterojenlik nedeniyle nitel sentez. Bulgular: Yüksek inflamasyon en tutarlı olarak korpus kallozum ve limbik yollarda daha düşük beyaz madde bütünlüğü, prefrontal ve hipokampal bölgelerde daha düşük gri madde hacmi/kalınlığı ve kortiko-striato-limbik ödül devresi ile default mode–ventral dikkat ağları arasında azalmış fonksiyonel bağlantı ile ilişkiliydi; duyusal-motor ve görsel ağlarda da değişiklikler vardı. Yazarlar inflamasyonun duygu düzenleme, ödül ve biliş devrelerini kapsayan dağınık beyin değişiklikleriyle ilişkili olduğunu belirtiyor; belirteç-özgül mekanizmalar spekülatif kalıyor.",
+  "added": "2026-12-09",
+  "pmid": "43155136"
  },
  {
   "doi": "10.1038/s41380-026-03942-4",
@@ -593,8 +896,9 @@
   "title": "Psychiatric advance directives at the transition to adult mental health care",
   "authors": "Trae Stewart",
   "online": "2026-12-08",
-  "ozet": "Lancet Psychiatry'de yayımlanan bu yazı, ergenlikten erişkin ruh sağlığı hizmetlerine geçiş döneminde psikiyatrik ileri yönergeler (psychiatric advance directives) konusunu ele almaktadır. Başlığa göre, geçiş dönemindeki genç hastaların gelecekteki kriz durumları için tedavi tercihlerini önceden belirtmesinin yeri tartışılmaktadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-08"
+  "ozet": "Kişisel Görüş yazısı. Psikiyatrik ileri yönergeler ağır ruhsal hastalığı olanların kriz dönemleri için tedavi tercihlerini, ret kararlarını, kriz kişilerini ve vekil belirlemesini kaydetmesini sağlar; RKÇ meta-analizleri bu müdahalelerle zorunlu yatışlarda göreli azalma bildirse de tekil çalışmalar tutarsızdır. Yazar, desteklenen ve tekrarlanan görüşmenin yasal belgeden en az o kadar önemli olduğunu savunuyor, ancak çalışmalar bu bileşeni ayıramıyor. Çoğu yargı alanı geçerli yönergeleri yetişkinlerle sınırlıyor; oysa 10–19 yaşlarının yaklaşık yedide birinde ruhsal bozukluk var ve yatan gençlerin yaklaşık dörtte biri zorla tutuluyor. Yazar, 18 yaş eşiğinin gözden geçirilebilir bir politika tercihi olduğunu savunup kapasite temelli, aile destekli, geri alınabilir ve güvenceli, yetişkin yönergesine doğru ilerleyen gelişimsel bir yol öneriyor.",
+  "added": "2026-12-08",
+  "pmid": "43148588"
  },
  {
   "doi": "10.1016/j.biopsych.2026.11.014",
@@ -602,8 +906,9 @@
   "title": "Cross-disorder convergence of cortical thickness alterations across neuropsychiatric conditions",
   "authors": "Sebastian Quiroz Monnens, Ilan Libedinsky, Sophie van der Sluis ve ark.",
   "online": "2026-12-08",
-  "ozet": "Biological Psychiatry'de yayımlanan bu çalışma, nöropsikiyatrik hastalıklar arasında kortikal kalınlık değişikliklerinin ortak/yakınsayan örüntülerini incelemektedir. Başlık, bozukluklar arası (cross-disorder) bir karşılaştırmaya işaret etmektedir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-08"
+  "ozet": "Amaç: Nöropsikiyatrik bozukluklarda kortikal kalınlık (KK) değişikliklerinin ortak örüntüsünü incelemek. Yöntem: On bozuklukta (ADHD, anksiyete, OSB, BB, MDB, uykusuzluk, OKB, şizoaffektif bozukluk, şizofreni, madde kullanım bozukluğu) 7.366 hasta ve 7.338 sağlıklı kontrolde vertex bazlı mega-analiz. Bulgular: Tüm bozukluklarda anlamlı KK değişikliği vardı (Cohen d=-0,62 ile 0,40). BB, MDB, şizoaffektif bozukluk, şizofreni ve madde kullanım bozukluğunda örüntüler benzeşiyordu (ort. r=0,36), esas olarak incelme şeklinde; en çok frontal kutup, superior frontal korteks ve pars opercularis, ayrıca salience-ventral dikkat ve default-mode ağlarını etkiliyordu. Ortak harita mu-opioid ve GABAA α5 reseptör yoğunluğu ve sosyal, yürütücü ve duygu görevleri ile örtüşüyordu. Yazarlar ortak kortikal değişikliklerin moleküler ve bilişsel uzamsal ilişkilerine dair içgörü sağladığını belirtiyor.",
+  "added": "2026-12-08",
+  "pmid": "43148808"
  },
  {
   "doi": "10.1016/j.neubiorev.2026.107140",
@@ -611,8 +916,9 @@
   "title": "The neurobiology of social eating: why it matters who is at the table",
   "authors": "Alexandra Kupferberg, Gregor Hasler",
   "online": "2026-12-08",
-  "ozet": "Neuroscience & Biobehavioral Reviews'te yayımlanan bu yazı, sosyal yemenin nörobiyolojisini ve yemek sırasında masada kimlerin bulunmasının neden önemli olduğunu ele almaktadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-08"
+  "ozet": "Anlatısal derleme. Yalnız yemek yeme yüksek gelirli toplumlarda yaygınlaşmakta ve daha düşük iyilik haliyle ilişkilidir. Yazı, yemek bağlamının (yalnız veya başkalarıyla) beslenmenin nöral ve fizyolojik kontrolünü nasıl değiştirebileceğini; vagal/beyin sapı yolları, hipotalamik ve hipokampal devreler, mezolimbik ödül sistemi, kortikal ağlar, mikrobiyom ve bağırsak hormonları üzerinden inceliyor. Oksitosin en açık örnek; hipokampal oksitosin tanıdık bir eşlikçi varlığında yemeyi kolaylaştırabilir. Depresyon, otizm ve yeme bozukluklarında yemek bağlamı bozuklukları ile ortak öğünlerin bilişsel yaşlanma ve uzun ömürle ilişkisi tartışılıyor. Yazarlar yemek bağlamının nörobilim, psikiyatri ve halk sağlığında değiştirilebilir bir biyodavranışsal değişken olarak ele alınmasını öneriyor.",
+  "added": "2026-12-08",
+  "pmid": "43148703"
  },
  {
   "doi": "10.1016/j.jad.2026.122831",
@@ -620,8 +926,9 @@
   "title": "Investigation of gene expression changes in the prefrontal cortex associated with bipolar disorder and the temporal expression profiles of candidate genes",
   "authors": "Rongwei Gao, Ikuo Otsuka, Toshiyuki Shirai ve ark.",
   "online": "2026-12-08",
-  "ozet": "Journal of Affective Disorders'ta yayımlanan bu çalışma, bipolar bozuklukla ilişkili prefrontal korteks gen ekspresyonu değişikliklerini ve aday genlerin zamansal ekspresyon profillerini araştırmaktadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-08"
+  "ozet": "Amaç: Bipolar bozuklukta (BB) prefrontal korteksteki gen ifade değişikliklerini ve bunların gelişimsel zamansal profilini incelemek. Yöntem: BB'li ve sağlıklı bireylerin ölüm sonrası PFK örneklerine ait dört kamuya açık RNA dizileme veri seti analiz edildi. Bulgular: Gen düzeyinde NPAS4, transkript düzeyinde NR4A1 en belirgin azalmış ifade gösterdi. Diferansiyel ifadeli genler BB GWAS risk genleriyle az örtüştü; azalmış genler BB'de sık kullanılan ilaçların hedefleri arasında daha fazla zenginleşti. Gelişen PFK'de tek çekirdek analizleri, hücre tipine ve zamana özgü zenginleşme gösterdi; NPAS4 ve NR4A1 için sanal knockout analizleri yapıldı. Yazarlar bulguların BB'de transkripsiyonel değişiklikleri aydınlattığını ve erken nörogelişimsel dönemlerin hastalığın başlangıcında rol oynadığını belirtiyor.",
+  "added": "2026-12-08",
+  "pmid": "43148864"
  },
  {
   "doi": "10.1016/j.biopsych.2026.11.013",
@@ -629,8 +936,9 @@
   "title": "Quantifying Ethanol Metabolism by the Human Brain In Vivo with 13C Magnetic Resonance Spectroscopy",
   "authors": "Mark K. Britton, Lihong Jiang, Gustavo A. Angarita ve ark.",
   "online": "2026-12-07",
-  "ozet": "Biological Psychiatry'de yayımlanan bu çalışma, insan beyninde etanol metabolizmasının in vivo olarak 13C manyetik rezonans spektroskopisi (MRS) ile nicelleştirilmesiyle ilgilidir. Başlığa göre beynin etanolü kendi içinde metabolize etme kapasitesi ölçülmeye çalışılmıştır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-08"
+  "ozet": "Amaç: İnsan beyninin etanolü oksitleyip oksitlemediğini ve asetaldehit maruziyetini belirlemek (sıçan astrositlerinde bu gösterilmişti). Yöntem: 18 mevcut içici (%44'ü son 60 günde yoğun alkol kullanımı; %33 kadın) eş zamanlı intravenöz [1,2-13C2]asetat ve [2-13C]etanol infüzyonu aldı; etiketli glutamat ve glutamin 13C MRS ile ölçülüp metabolik modelleme ile astrosit ve nöron etanol oksidasyonu TCA döngüsü hızının yüzdesi olarak kestirildi. Bulgular: Yoğun içici grupta astrositik etanol oksidasyonu (medyan %16,2) hafif içici gruptan (%6,5) yüksekti; nöronal oksidasyon her iki grupta minimaldi. Yazarlar insan astrositlerinin etanolü oksitlediğini, yoğun içiciliğin serebral oksidasyonu artırabileceğini ve asetaldehit maruziyetinin nörotoksisite ve zararlı alkol tüketimine katkıda bulunabileceğini belirtiyor.",
+  "added": "2026-12-08",
+  "pmid": "43148807"
  },
  {
   "doi": "10.1016/j.neubiorev.2026.107139",
@@ -638,8 +946,9 @@
   "title": "The Maternal Gut Microbiota-Fetal Brain Axis: Mechanisms Linking Prenatal Microbial Signals to Neurodevelopment",
   "authors": "Rishikesh, Dayamrita Kollaparampil Kishanchand, Krishnapriya ve ark.",
   "online": "2026-12-07",
-  "ozet": "Neuroscience & Biobehavioral Reviews'te yayımlanan bu derleme, annenin bağırsak mikrobiyotası ile fetal beyin arasındaki ekseni ele almaktadır. Gebelikteki mikrobiyal sinyallerin nörogelişimi etkileyebileceği mekanizmalar tartışılmaktadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-08"
+  "ozet": "Derleme. Anne bağırsak mikrobiyotasının fetal beyin gelişimini bağışıklık, metabolik ve nöroendokrin yollarla (SCFA gibi mikrobiyal metabolitler, anne immün aktivasyonu ve sitokinler, plasental modülasyon, endokrin etkileşimler) nasıl etkilediği ele alınıyor. Diyet, enfeksiyon, stres veya antibiyotikle oluşan anne disbiyozunun, OSB, ADHD, anksiyete ve şizofreni gibi nörogelişimsel bozukluk riski ile ilişkisi hayvan ve insan çalışmalarından derleniyor. Mekanistik kanıtın büyük kısmı hayvan modellerinden gelmekte, insanda doğrudan nedensel yollar tam anlaşılmış değil. Mikrobiyotayı hedefleyen müdahalelerde güvenlik, zamanlama ve geri dönüşebilirlik gözetilmeli.",
+  "added": "2026-12-08",
+  "pmid": "43148702"
  },
  {
   "doi": "10.1016/j.jad.2026.122845",
@@ -657,8 +966,9 @@
   "title": "Comorbidity clusters and risk of major depressive disorder in psoriasis: A population-based cohort study",
   "authors": "Yoav Elizur, Ziva Dessie Vaknin, Shira Dor ve ark.",
   "online": "2026-12-07",
-  "ozet": "Journal of Affective Disorders'ta yayımlanan bu popülasyon temelli kohort çalışması, psoriazisli bireylerde komorbidite kümeleri ile majör depresif bozukluk (MDB) riski arasındaki ilişkiyi incelemektedir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-08"
+  "ozet": "Amaç: Psoriazisli hastalarda başlangıçtaki komorbidite kümelerinin MDB gelişme riskiyle ilişkisini incelemek. Yöntem: Clalit Health Services kayıtlarından, daha önce depresyon tanısı olmayan 147.616 psoriazisli erişkin (medyan takip 11,5 yıl) beş kümeye ayrıldı (yalnız psoriazis, metabolik, psikiyatrik, inflamatuvar, birleşik); Cox ve Fine-Gray modelleri. Bulgular: 8.117 hastada (%5,5) MDB gelişti. Tüm kümeler yalnız psoriazis kümesine göre bağımsız olarak MDB ile ilişkiliydi: psikiyatrik (aHR 2,20), birleşik (1,97), metabolik (1,33) ve inflamatuvar (1,30). Yazarlar depresyon riskini değerlendirirken hem metabolik hem inflamatuvar komorbiditelerin dikkate alınması gerektiğini vurguluyor.",
+  "added": "2026-12-08",
+  "pmid": "43148865"
  },
  {
   "doi": "10.1111/bdi.70208",
@@ -675,7 +985,7 @@
   "title": "The relationship between adverse childhood experiences and suicidal ideation in bipolar disorder: a matched case-control study",
   "authors": "Jake Gluckman, Noelle Foster, Rexella Gyambrah ve ark.",
   "online": "2026-12-07",
-  "ozet": "International Journal of Bipolar Disorders'ta yayımlanan bu eşleştirilmiş vaka-kontrol çalışması, çocukluk çağı olumsuz yaşantıları ile bipolar bozuklukta intihar düşüncesi arasındaki ilişkiyi incelemektedir. (Ayrıntılı özet mevcut değil.)",
+  "ozet": "Amaç: Bipolar bozuklukta (BB) çocukluk çağı olumsuz yaşantıları (ÇOY) ve intihar düşüncesi ilişkisini incelemek. Yöntem: Eşleştirilmiş vaka-kontrol; 746 BB'li ve 2.321 kontrol (toplam 3.067 yetişkin), standart tanı değerlendirmesi ve 10 maddelik ÇOY anketi. Bulgular: İntihar düşüncesi BB'de %70,6, kontrollerde %2,6 idi; ortalama ÇOY puanı 4,34'e karşı 1,10 idi. Tüm ÇOY alt türleri BB'de daha sıktı; en büyük farklar duygusal istismar, fiziksel istismar ve duygusal ihmalde idi. Lojistik modelde toplam ÇOY puanı (OR=1,21) ve psikoz (OR=1,65) intihar düşüncesinin en güçlü yordayıcılarıydı (AUC=0,936); fiziksel istismar, cinsel istismar ve ailede ruhsal hastalıktan oluşan indirgenmiş model benzer başarım gösterdi (AUC=0,934). Yazarlar kısa ÇOY taraması önerip ≥2 ÇOY bildirenlerin ciddi ruhsal hastalık açısından değerlendirilmesini öneriyor.",
   "added": "2026-12-08"
  },
  {
