@@ -1,5 +1,242 @@
 [
  {
+  "doi": "10.1016/j.bpsc.2026.12.005",
+  "journal": "cnni",
+  "title": "Neuroinflammation in Post-Traumatic Stress Disorder: from Peripheral Immune Activation to Central Circuit Remodeling",
+  "authors": "Xiaoxing Wang, Han-Ting Zhang, Fang Zhang",
+  "online": "2026-12-24",
+  "ozet": "Başlığa göre TSSB'de nöroinflamasyonu, periferik immün aktivasyondan santral devre yeniden şekillenmesine kadar ele alan bir derlemedir. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1016/j.bpsc.2026.12.004",
+  "journal": "cnni",
+  "title": "The Role of Neural Reward Responsiveness in Associations between Sleep and Depressive Symptoms in the Peripartum Period: Testing Moderation and Mediation Pathways",
+  "authors": "Samantha Pegg, Emilia Cárdenas, Sarah Woronko ve ark.",
+  "online": "2026-12-24",
+  "ozet": "Başlığa göre peripartum dönemde uyku ile depresif belirtiler arasındaki ilişkide nöral ödül duyarlılığının moderatör ve aracı rolünü test eden bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1192/bja.2025.10248",
+  "journal": "bja",
+  "title": "BJA volume 33 issue 1 Cover and Back matter",
+  "authors": "",
+  "online": "2026-12-23",
+  "ozet": "BJA cilt 33, sayı 1'in kapak ve arka kapak sayfaları; bilimsel içerik taşımayan dergi künyesi materyalidir. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1192/bja.2026.10247",
+  "journal": "bja",
+  "title": "BJA volume 33 issue 1 Cover and Front matter",
+  "authors": "",
+  "online": "2026-12-23",
+  "ozet": "BJA cilt 33, sayı 1'in kapak ve ön sayfa bölümü; bilimsel içerik taşımayan dergi künyesi materyalidir. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1192/bja10.1192/bja.2026.10278",
+  "journal": "bja",
+  "title": "New from CPD eLearning",
+  "authors": "",
+  "online": "2026-12-23",
+  "ozet": "Cambridge dergisinde yer alan, CPD eLearning kaynaklarındaki yenilikleri tanıtan kısa bir duyuru/bilgilendirme yazısıdır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1192/bja.2026.10276",
+  "journal": "bja",
+  "title": "Assessing deaf people in the criminal justice system: role of deaf intermediaries",
+  "authors": "Alex Hamilton",
+  "online": "2026-12-23",
+  "ozet": "Yorum yazısı: Rix ve Pereira'nın yasal süreçlerde savunmasız kişilere destek olan aracılar (intermediary) konusundaki makalesine yanıt olarak, işitme engelli sanıkların yargılanmaya uygunluk (fitness to plead) değerlendirmesinde uzman aracılarla çalışmaya odaklanır. Kendileri de işitme engelli olan bu uzmanların yargılama sürecine tam katılımı sağladığı ve adli hataları önleyebileceği vurgulanır.",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1001/jamapsychiatry.2026.4312",
+  "journal": "jamap",
+  "title": "Access to Psychiatrists and Psychologists in Affordable Care Act Marketplace Plans",
+  "authors": "Simon F. Haeder, Tory H. Hogan",
+  "online": "2026-12-23",
+  "ozet": "Amaç: Pensilvanya'daki ACA pazaryeri planlarında yetişkin psikiyatrist ve psikolog ağlarının erişilebilirliğini ve rehber doğruluğunu değerlendirmek. Yöntem: Mart–Ağustos 2023'te tüm 8 sigortacı ve her derecelendirme bölgesini kapsayan kesitsel, simüle hasta (secret shopper) çalışması; psikiyatristlere 3068, psikologlara 3420 arama yapıldı. Bulgular: Değerlendirilebilir aramaların psikiyatristlerde %10,7'si, psikologlarda %10,3'ü randevu teklifiyle sonuçlandı; ortalama bekleme süresi sırasıyla 52,2 ve 40,8 gün oldu. Rehber hataları aramaların yaklaşık %74'ünü etkiledi; kapasite yetersizliği %28,2 ve %32,7'sinde randevuyu engelledi. Sonuç: Ağlar sıklıkla 'hayalet ağ' niteliğinde olup tedaviyi geciktirebilir veya engelleyebilir.",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1001/jamapsychiatry.2026.4324",
+  "journal": "jamap",
+  "title": "Missed Opportunity in Abortion and Mental Health Study—Reply",
+  "authors": "Julia R. Steinberg, Thomas M. Laursen, Trine Munk-Olsen",
+  "online": "2026-12-23",
+  "pmid": "43231466",
+  "ozet": "Yanıt mektubu: Kürtaj ve ruh sağlığı çalışmasına yönelik 'Missed Opportunity' başlıklı eleştiriye yazarların yanıtıdır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1001/jamapsychiatry.2026.4327",
+  "journal": "jamap",
+  "title": "Missed Opportunity in Abortion and Mental Health Study",
+  "authors": "David C. Reardon",
+  "online": "2026-12-23",
+  "pmid": "43231473",
+  "ozet": "Mektup/görüş yazısı: Kürtaj ve ruh sağlığı çalışmasında kaçırılan bir fırsata dair eleştirel bir değerlendirme sunar. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1001/jamapsychiatry.2026.4210",
+  "journal": "jamap",
+  "title": "Suicide Surveillance and Online Dissemination of Lethal Methods",
+  "authors": "Ling San Lau, Katherine M. Keyes",
+  "online": "2026-12-23",
+  "pmid": "43231435",
+  "ozet": "Görüş yazısı (Viewpoint): Gençler arasındaki intihar eğilimlerini ve intiharı önleme için dikkate alınması gereken hususları ele alır; başlığa göre intihar sürveyansı ve ölümcül yöntemlerin çevrimiçi yayılması konusu tartışılır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1016/j.biopsych.2026.12.010",
+  "journal": "bp",
+  "title": "Examining the longitudinal associations between blood-based biomarkers of brain amyloid, neurodegeneration, and neuroinflammation with depressive symptoms",
+  "authors": "Julia R. Bacci, Joanne Ryan, Mojtaba Lotfaliany ve ark.",
+  "online": "2026-12-23",
+  "ozet": "Başlığa göre kan bazlı beyin amiloidi, nörodejenerasyon ve nöroinflamasyon biyobelirteçleri ile depresif belirtiler arasındaki boylamsal ilişkilerin incelendiği bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1016/j.biopsych.2026.12.009",
+  "journal": "bp",
+  "title": "Add-On Memantine to Initial Antipsychotic Treatment in First-Episode Psychosis: Results from a Randomised Controlled Trial",
+  "authors": "Olga B. Baltzersen, Sara Godfrey, Warda T. Syeda ve ark.",
+  "online": "2026-12-23",
+  "ozet": "Başlığa göre ilk atak psikozda başlangıç antipsikotik tedavisine ek memantinin etkisini değerlendiren randomize kontrollü bir çalışmanın sonuçlarını bildirir. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1016/j.bpsc.2026.12.003",
+  "journal": "cnni",
+  "title": "Laser anterior capsulotomy for treatment-resistant obsessive-compulsive disorder: symptomatic, neuropsychological, and functional outcomes in 47 patients",
+  "authors": "Ahmet F. Atik, Nikita N. Dulin, Maureen Lacy ve ark.",
+  "online": "2026-12-23",
+  "ozet": "Başlığa göre tedaviye dirençli obsesif-kompulsif bozuklukta lazerle anterior kapsülotomi uygulanan 47 hastada semptomatik, nöropsikolojik ve işlevsel sonuçları bildiren bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107162",
+  "journal": "nbr",
+  "title": "The Impact of Prenatal Depression Exposure on Infant Physiological Function: A Systematic Review",
+  "authors": "Kiran Basra, Nicole Twum-Ampofo, Kian Yousefi Kousha ve ark.",
+  "online": "2026-12-23",
+  "ozet": "Başlığa göre prenatal depresyon maruziyetinin bebeğin fizyolojik işlevleri üzerindeki etkisini inceleyen bir sistematik derlemedir. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122917",
+  "journal": "jad",
+  "title": "Maintenance and therapeutic benefits following ketamine-assisted therapy in adults with depressive disorders: A scoping review",
+  "authors": "Vivian W.L. Tsang, Alisha Thapar, Frank X.F. Chen ve ark.",
+  "online": "2026-12-23",
+  "ozet": "Başlığa göre depresif bozukluğu olan yetişkinlerde ketamin destekli terapi sonrası etkinin sürdürülmesi ve terapötik yararları ele alan bir kapsam (scoping) derlemesidir. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122904",
+  "journal": "jad",
+  "title": "Effects of an app-based mental health and parenting program for mothers of toddlers: Six-month follow-up of a randomized controlled trial",
+  "authors": "Bailin Xie O'Rielly, Makayla Freeman, Kaeley M. Simpson ve ark.",
+  "online": "2026-12-23",
+  "ozet": "Başlığa göre küçük çocuk annelerine yönelik uygulama tabanlı ruh sağlığı ve ebeveynlik programının etkilerini değerlendiren bir RKÇ'nin altı aylık takip sonuçlarını sunar. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1111/bdi.70245",
+  "journal": "bd",
+  "title": "Social Rhythm Therapy and Bright Light Therapy for Treatment‐Resistant Bipolar Disorder: An Intensive Rhythm Stabilisation Feasibility Study",
+  "authors": "M. L. Inder, K. M. Douglas, M. C. Crowe ve ark.",
+  "online": "2026-12-23",
+  "ozet": "Amaç: Tedaviye dirençli bipolar bozuklukta parlak ışık ve sosyal ritim terapisini birleştiren yeni bir ek müdahalenin uygulanabilirliğini ve kümülatif duygudurum yüküne etkisini değerlendirmek. Yöntem: 12 haftalık müdahale (günlük ışık kutusu, haftalık sosyal ritim terapisi); 10 kişi alındı, 9'u tamamladı; ana etkinlik sonucu LIFE ile 6 ve 12. aydaki duygudurum değişimi. Bulgular: Işık kutusu kullanımı ve terapi katılımı kabul edilebilir bulundu; LIFE depresyon puanı başlangıçtan 12. aya, toplam duygulanım bozukluğu ise 6 ve 12. aya anlamlı biçimde farklıydı. Sonuç: Müdahale kabul edilebilir olup kümülatif depresyon yükünde etki işareti gösterdi; örneklem küçük olduğundan temkinli yorumlanmalı, daha büyük çalışmalar gerekir.",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1155/da/6616128",
+  "journal": "da",
+  "title": "Exploring Bridge Symptoms Between Postpartum Post‐Traumatic Stress Symptoms and Post‐Traumatic Growth: A Network Analysis",
+  "authors": "Wei Wei, Meidi Xiong, Miao Tian ve ark.",
+  "online": "2026-12-23",
+  "ozet": "Amaç: Çin'de doğum sonrası travma sonrası stres belirtileri (PP-PTSS) ile travma sonrası büyüme (PTG) arasındaki ilişkileri ağ analiziyle incelemek. Yöntem: Temmuz 2025–Ocak 2026'da Wuhan'da üçüncü basamak bir hastanede 1415 postpartum kadınla kesitsel çalışma; PPQ-C ve PTGI ölçekleri kullanıldı. Bulgular: PTG ağında en güçlü köprü düğümler yakın ilişkiler ve insanlara karşı artan takdir; PP-PTSS–PTG ağında en belirgin köprü düğüm aşırı doğum suçluluğuydu; en güçlü köprü bağ başkalarına güvenme ile konsantrasyon güçlüğü arasındaydı. Sonuç: Bu köprü belirtiler, postpartum kadınlarda psikolojik uyumu desteklemeye yönelik gelecek araştırmalar için aday hedefler olabilir.",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1155/da/6858560",
+  "journal": "da",
+  "title": "More Social Inclusion, Less Depressive Symptoms? Integrated Evidence From a Meta‐Analysis",
+  "authors": "Zaixuan Zhang, Qiqi Chen, Ko Ling Chan",
+  "online": "2026-12-23",
+  "ozet": "Amaç: Sosyal içerme ile depresif belirtiler arasındaki ilişkinin büyüklüğünü ve moderatörlerini belirlemek. Yöntem: 73 çalışmayı (k = 73) kapsayan meta-analiz. Bulgular: Sosyal içerme ile depresif belirtiler arasında göreceli olarak büyük, negatif bir ilişki saptandı (r = −0,442; %95 GA −0,487 – −0,395). Alt grup analizlerinde ilişki cinsiyet oranı, yaş grubu, bölgenin gelişmişlik düzeyi, kültürel arka plan, kırılganlık durumu ve örneklem büyüklüğü açısından kararlıydı; etki boyutu boylamsal veya deneysel tasarımlarda anlamlı olarak daha küçüktü. Sonuç: Bulgular sosyal içermenin depresif belirtileri azaltmada kullanılabileceği yaklaşımını destekliyor; psikoterapistler ve sosyal çalışmacılar için pratik çıkarımlar sunuyor.",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1155/da/3583992",
+  "journal": "da",
+  "title": "Symptoms of Mood and Anxiety Disorders: Screening by the Mental Health Inventory‐5 and Mortality 20 Years Later—A Cohort Study",
+  "authors": "Ulrich John, Hans-Juergen Rumpf, Monika Hanke ve ark.",
+  "online": "2026-12-23",
+  "ozet": "Amaç: Duygudurum ve anksiyete bozukluğu belirtilerinin MHI-5 ile taranmasının 20 yıl sonraki mortaliteyle ilişkisini incelemek. Yöntem: Kuzey Almanya'dan 1996–1997'de rastgele seçilmiş 4075 yetişkinlik genel popülasyon örneklemi; 4028 katılımcının yaşam durumu 2017–2018'de elde edildi, yaş, cinsiyet ve genel öz-bildirimli sağlık düzeltmeli Cox regresyonu kullanıldı. Bulgular: İki depresyon ve iki anksiyete belirtisi ne kadar sık yaşandıysa erken ölüm olasılığı o kadar yüksekti; iki skor birlikte alındığında belirtileri neredeyse her zaman yaşayanlarda nadiren yaşayanlara göre HR 3,68 (%95 GA 1,71–7,93) bulundu. Sonuç: Dört tekil belirtinin sıklığı, genel sağlık düzeltmesinden sonra bile ölüm zamanıyla ilişkiliydi.",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1155/da/1025623",
+  "journal": "da",
+  "title": "Decoding Somatic Comorbidity in Depression: A Data‐Driven Analysis Using Association Rules and Latent Classes",
+  "authors": "Yue-Hui Yu, Ya-Xuan Mao, Jian-Chi Wei ve ark.",
+  "online": "2026-12-23",
+  "ozet": "Amaç: Çin'de depresyonlu hastalarda somatik komorbidite örüntülerini, ağ yapısını ve hasta düzeyinde heterojenliği gerçek yaşam verisiyle incelemek. Yöntem: Belediye ruh sağlığı izlem sisteminden 18.922 depresyon hastasının ayaktan kayıtlarıyla retrospektif kesitsel çalışma; 36 somatik durum için birliktelik kuralı madenciliği, komorbidite ağı ve latent sınıf analizi (LCA) uygulandı. Bulgular: Ortalama somatik durum sayısı 8,14; hastaların %90'ından fazlasında en az bir, dörtte üçünden fazlasında üç veya daha fazla durum vardı. En sık görülenler artrit (%60,5), hipertansiyon (%59,2), kalp hastalıkları (%57,2), gastrointestinal hastalıklar (%56,2) ve omurga bozukluklarıydı (%47,1). Ağ neredeyse tam bağlantılıydı (36 düğüm, 629 bağ); beş sınıflı çözüm yük ve içerik açısından farklılıklar gösterdi. Sonuç: Somatik hastalıklar yaygın ve yoğun bağlantılıdır; yaygın kombinasyonlara dayalı entegre bakım programları geliştirilebilir.",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1016/j.clinph.2026.2112510",
+  "journal": "clinph",
+  "title": "Velocity recovery cycles of single muscle fibers",
+  "authors": "Werner J. Z’Graggen, Matthias Thomas Exl, James Howells ve ark.",
+  "online": "2026-12-23",
+  "ozet": "Başlığa göre tek kas liflerinin hız toparlanma döngülerini (velocity recovery cycles) inceleyen nörofizyolojik bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1016/j.clinph.2026.2112507",
+  "journal": "clinph",
+  "title": "Safety of accelerated TMS for depression in clinical practice: Insights from observational cohort studies",
+  "authors": "Yuki Matsuda, Fumitoshi Kodaka, Keiichiro Nishida ve ark.",
+  "online": "2026-12-23",
+  "ozet": "Başlığa göre klinik uygulamada hızlandırılmış TMS'in depresyondaki güvenliğini gözlemsel kohort çalışmalarından değerlendiren bir yazıdır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1016/j.inpsyc.2026.100335",
+  "journal": "ipg",
+  "title": "From brain to biography: Resilience and meaning beyond symptoms",
+  "authors": "Ana Luís Falcão, João Reis",
+  "online": "2026-12-23",
+  "ozet": "Başlığa göre semptomların ötesinde dayanıklılık (resilience) ve anlam kavramlarını ele alan bir görüş/derleme yazısıdır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1016/j.inpsyc.2026.100331",
+  "journal": "ipg",
+  "title": "Structural MRI-based estimation of 5-year dementia risk: Development and validation",
+  "authors": "Joaquim Radua, Miguel Ángel Rivas-Fernández, Mónica Lindín ve ark.",
+  "online": "2026-12-23",
+  "ozet": "Başlığa göre yapısal MRG'ye dayalı 5 yıllık demans riski tahmin modelinin geliştirilmesi ve doğrulanmasını bildiren bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
+  "doi": "10.1016/j.jagp.2026.12.013",
+  "journal": "ajgp",
+  "title": "Assessing for Capacity and Undue Influence in End-of-Life Care",
+  "authors": "Oliver M. Glass",
+  "online": "2026-12-23",
+  "ozet": "Başlığa göre yaşam sonu bakımda karar verme kapasitesi ve uygunsuz etki (undue influence) değerlendirmesini ele alan bir yazıdır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-24"
+ },
+ {
   "doi": "10.1016/j.bpsc.2026.12.001",
   "journal": "cnni",
   "title": "Computational Linguistic Alignment in Psychosis from Semi-Structured Clinical Interviews",
@@ -27444,8 +27681,9 @@
   "title": "Perinatal immune activation as a first hit and a later adverse second hit: effects on cognition in rodents. A systematic review of factorial studies",
   "authors": "Saúl Sal-Sarria, Andrea Fernández-Blanco",
   "online": "2026-12-16",
-  "ozet": "Başlığa göre bu, kemirgenlerde perinatal bağışıklık aktivasyonunun hem ilk vuruş hem de sonraki olumsuz ikinci vuruş olarak bilişe etkilerini inceleyen faktöriyel çalışmaların sistematik derlemesidir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-16"
+  "ozet": "Amaç: Gebelik veya erken postnatal dönemdeki bağışıklık aktivasyonunun (birinci vuruş) ardından gelen ikinci olumsuz maruziyetin kemirgenlerde bilişi daha da bozup bozmadığını sentezlemek. Yöntem: Sıçan ve farelerde LPS veya poly(I:C) sonrası ikinci maruziyet uygulanan faktöriyel çalışmaların sistematik derlemesi (PRISMA 2020; 2016–2026; SYRCLE ile yanlılık değerlendirmesi); 25 çalışma dahil edildi. Bulgular: Birleşik vuruşta tek vuruşlardan fazla bozulma en sık ancak azınlık sonuçtu (10 çalışma, %40); diğerleri tek vuruş/toplanmayan etki (8), null (3), azalma (2) ve iyileşme (2) idi. Kötüleşme ikinci vuruşun türüne göre kümelendi (immün 3/5, stres 5/11, psikoaktif 0/5). Mikroglia reaktivitesi en tutarlı biyolojik korelatti. Sonuç: İki vuruş çerçevesi genel değil koşullu bir ilke olarak ifade edilmelidir.",
+  "added": "2026-12-16",
+  "pmid": "43192712"
  },
  {
   "doi": "10.1016/j.neubiorev.2026.107147",
@@ -27453,8 +27691,9 @@
   "title": "Mitochondria as Integrative Regulators of Human Brain Development and Function: A Systematic Review and GRADE-Informed Certainty Assessment",
   "authors": "Richard E. Frye",
   "online": "2026-12-16",
-  "ozet": "Başlığa göre bu, mitokondrilerin insan beyin gelişimi ve işlevindeki bütünleştirici düzenleyici rolünü ele alan, GRADE temelli kesinlik değerlendirmesi içeren bir sistematik derlemedir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-16"
+  "ozet": "Amaç: Mitokondrilerin insan beyin gelişimi ve işlevindeki rolünü dört mekanistik eksen (dinamikler, biyoenerjetik, mitofaji, Ca²⁺/ROS) ve beş gelişim evresi üzerinden değerlendirmek. Yöntem: PRISMA 2020'ye atıfla sistematik derleme; altı veri tabanı Temmuz 2026'ya kadar tarandı, 1838 benzersiz kayıt tarandı ve GRADE temelli kanıt kesinliği değerlendirmesi yapıldı. Bulgular: Fisyon/füzyon mekanizmaları progenitör kaderini ve sinaptik yapıları belirledi (orta kesinlik); glikoliz-OXPHOS geçişi ve biyogenez her evreyi şekillendirdi (orta); mitofaji kanıtı bazı alanlarda sınırlıydı (düşük); primer mitokondriyal hastalıklar gelişimsel gecikme, regresyon, epilepsi ve lökoensefalopati yaptı (orta), bazı nörogelişimsel bozukluklarda mitokondriyal işlev bozukluğu görüldü (düşük). Sonuç: Mitokondriyal yeterlilik evre ve mekanizmaya özgüdür; seçili hastalarda biyobelirteçle tabakalı değerlendirme önerilir.",
+  "added": "2026-12-16",
+  "pmid": "43192711"
  },
  {
   "doi": "10.1016/j.jad.2026.122878",
@@ -27462,8 +27701,9 @@
   "title": "Neural mechanisms underlying the therapeutic effects of right DLPFC-targeted cTBS in major depressive disorder: An exploratory resting-state fMRI study",
   "authors": "Yun Wang, Jing Jin, Pengfei Wang ve ark.",
   "online": "2026-12-16",
-  "ozet": "Başlığa göre bu, majör depresif bozuklukta sağ DLPFK hedefli cTBS'nin tedavi etkilerinin altında yatan nöral mekanizmaları istirahat durumu fMRG ile inceleyen keşfedici bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-16"
+  "ozet": "Amaç: MDB'de sağ DLPFC hedefli sürekli theta burst stimülasyonunun (cTBS) tedavi mekanizmalarını araştırmak. Yöntem: Randomize sham kontrollü bir çalışma içinde keşfedici analiz; 70 MDB hastası iki hafta aktif veya sham cTBS aldı, 59'u analiz edildi; dinlenim fMRG (ALFF) ve HAMD tedavi öncesi/sonrası alındı. Bulgular: Aktif grup shama göre daha fazla klinik iyileşme gösterdi (p < 0,001). Sol prekuneus/postsantral girus ve putamende Grup×ΔHAMD etkileşimi bulundu; ΔALFF–ΔHAMD ilişkisi yalnızca aktif grupta anlamlıydı. Hedef ile sol PCu/PoCG arasındaki negatif bağlantının aktif tedaviden sonra güçlenme eğilimi (p = 0,073) vardı. Sonuç: Bu bölgeler cTBS için etkinlikle ilişkili düğümler olabilir; bulgular ön niteliktedir.",
+  "added": "2026-12-16",
+  "pmid": "43192646"
  },
  {
   "doi": "10.1016/j.jad.2026.122891",
@@ -27471,8 +27711,9 @@
   "title": "Partner loss and suicide among older adults: A nationwide cohort study from Austria",
   "authors": "Anna Schultz, Erwin Stolz, Emilise Pötz ve ark.",
   "online": "2026-12-16",
-  "ozet": "Başlığa göre bu, Avusturya'da yaşlı erişkinlerde partner kaybı ile intihar ilişkisini inceleyen ulusal ölçekli bir kohort çalışmasıdır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-16"
+  "ozet": "Amaç: Avusturya'da yaşlı erişkinlerde eş kaybı sonrası intihar riskini incelemek. Yöntem: 2014–2023 arasında 65 yaş ve üzeri tüm evli yaşlı erişkinler (N = 1.293.557) izlendi; düzeltilmiş kümülatif insidans fonksiyonlarına dayalı risk oranları (aRR) hesaplandı. Bulgular: Dul kalanlarda 357 intihar görüldü; insidans dullarda 56,9, diğerlerinde 29,4/100.000 kişi-yıl idi. Oranlar dul erkeklerde (170,8/100.000) ve ≥85 yaşta (94,1/100.000) yüksekti. Risk ilk ayda en yüksekti (aRR 13,6; %95 GA 8,7–22,4) ve beş yıla kadar yüksek kaldı (aRR 2,5; %95 GA 2,1–2,8). Sonuç: Yakın zamanda eşini kaybeden yaşlılarda intihar riski yüksektir; izlem ve psikososyal destek yararlı olabilir.",
+  "added": "2026-12-16",
+  "pmid": "43192645"
  },
  {
   "doi": "10.1192/bja.2026.10270",
@@ -27631,8 +27872,9 @@
   "title": "A proof-of-concept clinical trial of parameter-specific transcranial light stimulation for home-based sleep modulation",
   "authors": "Hai Jia, Siqi Liu, Zhilin Li ve ark.",
   "online": "2026-12-15",
-  "ozet": "Başlığa göre bu, evde uyku modülasyonu için parametreye özgü transkraniyal ışık stimülasyonunun kavram kanıtı niteliğinde klinik çalışmasıdır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-16"
+  "ozet": "Amaç: Transkraniyal ışık stimülasyonunun (tLS) uyku üzerindeki etkisinin dalga boyuna veya darbe frekansına bağlı olup olmadığını araştırmak. Yöntem: Çift kör, sham kontrollü, paralel gruplu çalışma; 200 sağlıklı yetişkin dört aktif kola (810/1050 nm × 10/40 Hz) veya shama randomize edildi (172'sinden analiz edilebilir EEG); ev ortamında alın EEG kaydı, iki müdahale gecesi. Bulgular: Çoklu karşılaştırma düzeltmesinden sonra hiçbir aktif kol veya birleşik aktif grup shama göre anlamlı iyileşme göstermedi. Aktif kollar arasında 3. gecede 40 Hz'in 10 Hz'e (WASO), 1050 nm'nin 810 nm'ye (uyku etkinliği ve WASO) göre daha elverişli olduğu görüldü. Sonuç: İki seans evde tLS nesnel uykuyu shama göre iyileştirmedi; 1050 nm ve 40 Hz yeterli güçte gelecek çalışmalar için öncelikli olabilir.",
+  "added": "2026-12-16",
+  "pmid": "43192705"
  },
  {
   "doi": "10.1016/j.neurom.2026.12.006",
