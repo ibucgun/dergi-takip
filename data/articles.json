@@ -1,5 +1,198 @@
 [
  {
+  "doi": "10.1016/j.transm.2026.100344",
+  "journal": "transm",
+  "title": "Stimulating Distress or Recovery? Rethinking Exposure in rTMS Protocols for PTSD",
+  "authors": "Whitney K. Norris-Mounger, Andrada D. Neacsiu",
+  "online": "2026-12-25",
+  "ozet": "Travma sonrası stres bozukluğu (TSSB) için rTMS protokollerinde maruziyet unsurunun yeniden değerlendirildiği bir yazı (muhtemelen editoryal/görüş). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107160",
+  "journal": "nbr",
+  "title": "The parabrachial nucleus: transforming bodily signals into behavioral priorities",
+  "authors": "Shuai Niu, Hongbin Yang",
+  "online": "2026-12-24",
+  "ozet": "Parabrakiyal çekirdeğin, bedensel sinyalleri davranışsal önceliklere dönüştürmedeki rolünü ele alan bir derleme. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107168",
+  "journal": "nbr",
+  "title": "The impact of early life stress on rodent models of opioid use disorder: a systematic review and meta-analysis",
+  "authors": "Alice Bakina, Aikaterini Christogianni, Daniel Patel ve ark.",
+  "online": "2026-12-24",
+  "ozet": "Erken yaşam stresinin kemirgen opioid kullanım bozukluğu modelleri üzerindeki etkisini inceleyen bir sistematik derleme ve meta-analiz. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122924",
+  "journal": "jad",
+  "title": "Transdiagnostic psychotherapy for depression and anxiety in the perinatal period: A systematic review and meta-analysis",
+  "authors": "Karley V. George, Arooba Mansoor, Kshitija Mundle ve ark.",
+  "online": "2026-12-24",
+  "ozet": "Perinatal dönemde depresyon ve anksiyete için transdiagnostik psikoterapileri inceleyen bir sistematik derleme ve meta-analiz. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122925",
+  "journal": "jad",
+  "title": "Suicidal ideation in older adults with minimal depressive symptoms: Functional and affective indicators beyond symptom thresholds",
+  "authors": "Kyung-min Kim, Bo-Hyun Yoon, Young-Hwa Sea ve ark.",
+  "online": "2026-12-24",
+  "pmid": "43234227",
+  "ozet": "Amaç, minimal depresif belirtisi olan yaşlılarda intihar düşüncesinin ayrı bir alt grup olarak incelenmesidir. Güney Kore'de toplum taramasından (2023–2025) elde edilen verilerle PHQ-8 <5 olan 5716 yaşlı değerlendirilmiş; bu grupta intihar düşüncesi %7,7 bulunmuş ve bunların %95'inde daha önce depresyon tanısı yoktur. Kötü öz-bildirimli sağlık (OR 1,33), öznel bilişsel yakınmalar (OR 1,15) ve anksiyete belirtileri (OR 1,29) bağımsız olarak ilişkili bulunmuş; PHQ-8 puanına ek düzeltmeyle ilişkiler hafif azalmış (OR 1,25, 1,13, 1,22) ve üç gösterge ayırt ediciliği artırmıştır (ΔAUC = 0,051). Sonuçlar PHQ-9 madde 9 ile de korunmuştur. Yazarlar, depresyon taramasına algılanan sağlık, bilişsel yakınma ve anksiyete değerlendirmesinin eklenmesini önermekte; kesitsel tasarım nedensellik çıkarımını engellemektedir.",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122919",
+  "journal": "jad",
+  "title": "Does adaptive delivery add value? A scoping review of AI-driven just-in-time adaptive interventions for depression and anxiety",
+  "authors": "Kaijing Xie, Minghao Wang, Xueling Yang",
+  "online": "2026-12-24",
+  "pmid": "43234228",
+  "ozet": "Amaç, depresyon ve anksiyete için yapay zekâ destekli tam zamanında uyarlanabilir müdahalelerde (JITAI) uyarlanabilir sunumun içeriğin ötesinde klinik katkı sağlayıp sağlamadığını değerlendirmektir. PRISMA-ScR'a uygun kapsam derlemesinde PubMed, Web of Science, IEEE Xplore ve Scopus'ta Ağustos 2026'ya kadar tarama yapılmış, 20 çalışma (18 RKÇ) dahil edilmiştir. 22 kontrol kolu arasında yalnızca StayWell uyarlanabilir ile sabit kurallı sunumu karşılaştırmış ve avantaj bulmamış; Limbic Care'de yapay zekâ ürettiği ile statik içerik arasında fark olmadığına dair orta düzey Bayesyen kanıt saptanmıştır (BF01 = 5,99 ve 5,86). Sekiz RKÇ düşük yanlılık riskindeydi ve tanı almış kohortta A4 veya L4a/L4b çalışması yoktu. Yazarlar, mevcut kanıtın uyarlanabilir sunumun ek değerini doğrulayamadığını belirtmekte; tanı almış popülasyonlarda içerik-eşdeğer kontrollü veya mikro-randomize çalışmalar gerekmektedir.",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122912",
+  "journal": "jad",
+  "title": "Anterior cingulate cortex subregional functional connectivity across depressive, manic, and euthymic groups in bipolar disorder: A cross-sectional study",
+  "authors": "Leyi Zhang, Yudan Ding, Tingting Li ve ark.",
+  "online": "2026-12-24",
+  "ozet": "Bipolar bozuklukta depresif, manik ve ötimik gruplarda anterior singulat korteks alt bölgelerinin fonksiyonel bağlantısını karşılaştıran kesitsel bir çalışma. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1111/bdi.70232",
+  "journal": "bd",
+  "title": "Capgras Delusion in Bipolar Disorder: A Rare Psychotic Symptom",
+  "authors": "Ubeyd Turgut Demirel, Begüm Özsaraç, Erdoğdu Akça",
+  "online": "2026-12-24",
+  "pmid": "43237442",
+  "ozet": "Bipolar bozuklukta nadir görülen bir psikotik belirti olan Capgras sanrısını ele alan bir yazı (muhtemelen olgu sunumu). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1111/bdi.70254",
+  "journal": "bd",
+  "title": "Klein‐Levin Syndrome and Bipolar Disorder: A Major Diagnostic Challenge",
+  "authors": "Luiz Felipe Baioni Aylon, Fernando Gustavo Stelzer, Alan Luiz Eckeli",
+  "online": "2026-12-24",
+  "ozet": "Olgu sunumu: Kleine–Levin sendromu (KLS) ve bipolar bozukluk (BB) birlikteliğinin tanısal ve tedavi güçlükleri ele alınmıştır. Retrospektif kayıt incelemesiyle, tekrarlayan hipersomni ve hiperfaji atakları nedeniyle 16 yaşında KLS tanısı alan ve atakları klaritromisinle başarıyla tedavi edilen hasta değerlendirilmiştir. 2023'te psikotik özellikli mani ile BB-I tanısı konmuş; lityum karbonat ve olanzapinle tam remisyon sağlanmış ve hasta bir yıl boyunca nüks olmadan izlenmiştir. Yazarlar, iki tablonun örtüşen özelliklerine dikkat çekmekte, uzun süreli izlemin önemini vurgulamakta ve lityumun hem KLS nükslerini önlemede hem mani stabilizasyonunda çift yönlü yarar sağlayabileceğini belirtmektedir.",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1111/bdi.70227",
+  "journal": "bd",
+  "title": "Grayanotoxin Induces Mania in Bipolar Patient",
+  "authors": "Adam Florman, Muhammad Ibrahim, Umair Bhutto ve ark.",
+  "online": "2026-12-24",
+  "pmid": "43237502",
+  "ozet": "Bipolar bozukluğu olan bir hastada grayanotoksinin (deli bal ile ilişkili zehir) mani tetiklemesini bildiren bir yazı (muhtemelen olgu sunumu). (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1111/bdi.70252",
+  "journal": "bd",
+  "title": "Clinical Predictors of Response to Maintenance Treatment With Valproate or Lamotrigine: A Systematic Review",
+  "authors": "Abby Kitcher, Katie Scott, Martin Alda",
+  "online": "2026-12-24",
+  "ozet": "Valproat veya lamotrijin ile idame tedavisine yanıtın klinik belirleyicilerini inceleyen bir sistematik derleme. Bipolar bozuklukta tedavi yanıtı heterojendir ve lityum dışındaki duygudurum dengeleyicilerinin yanıt belirleyicileri az bilinmektedir. 2092 benzersiz kayıttan 13 çalışma dahil edilmiştir. BB-II'si olanlar ve önceki duygudurum dengeleyicisine yanıtsızlığı olanların her iki ilaca da iyi yanıt vermesi muhtemel; ağırlıklı depresif olanlar lamotrijine, hızlı döngülü ve belirli mani belirtili olanlar valproata daha iyi yanıt vermektedir. Psikiyatrik komorbidite ve intihar girişimi öyküsü her iki ilaçta kötü yanıtla ilişkilidir. Çalışma tasarımları ve veri kalitesi kesin bulguları engellemekte, yayın yanlılığı olasıdır; yazarlar yanıt belirleyicileri üzerine araştırma eksikliğini vurgulamaktadır.",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1111/bdi.70251",
+  "journal": "bd",
+  "title": "Lithium and COVID ‐19: Infection Rates and Symptom Severity in Patients With Bipolar Disorder",
+  "authors": "Carleigh A. Litteral, Riley Freudenberger, Melis Ozyurekoglu ve ark.",
+  "online": "2026-12-24",
+  "ozet": "Amaç, lityumun bipolar bozukluğu olan hastalarda COVID-19 enfeksiyon oranı ve belirti şiddetiyle ilişkisini incelemektir. Bipolar poliklinikte, ilaç kullanımı ve COVID-19 öyküsünü sorgulayan anket çalışması 98 hastada yapılmıştır. COVID-19 geçirme olasılığı lityum alanlarda 16/29 (%55,2), almayanlarda 30/69 (%43,5) olup fark anlamlı değildir (p = 0,29); hastalık şiddeti de lityum kullanımına göre farklılaşmamıştır. Lityumun diğer duygudurum dengeleyici/antipsikotiklerle kombinasyonu için keşifsel analizler de fark göstermemiştir. Yazarlar, lityumun COVID-19'daki rolünün belirsizliğini koruduğunu belirtmektedir.",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1111/bdi.70257",
+  "journal": "bd",
+  "title": "Comparison of First‐Episode Patients With Polyphasic Versus Monophasic Mood Disorders",
+  "authors": "Paola Salvatore, Hari‐Mandir Kaur Khalsa, Mauricio Tohen ve ark.",
+  "online": "2026-12-24",
+  "ozet": "Amaç, ilk atak hastalarda polifazik (araya iyileşme girmeden duygudurum ve davranış değişimleri gösteren) ile monofazik duygudurum bozukluğu seyrini karşılaştırmaktır. Harvard–McLean İlk Atak Projesi'nden 395 katılımcı bivaryant ve çok değişkenli modellerle incelenmiştir. Polifazik atak BB-I veya şizoaffektif bozukluk (ŞAB) tanılı 287 hastanın 75'inde (%26,1), majör depresyon veya non-affektif psikozlu 108 hastanın hiçbirinde görülmüştür; erkeklerde ve ŞAB'de daha sık, mani→depresyon geçişleri tersinden 4,87 kat fazladır. Polifazik hastalar ilk psikotik atağa 4,80 yıl daha genç girmiş, atakları 1,81 kat uzun sürmüş; madde kullanımı (alkol değil) riski 1,65, hastaneye yatışta intihar girişimi 1,69, izlemde intihar girişimi 2,48 kat daha yüksektir. Depresyon ve intihar riski polifazik atak sayısıyla artmıştır.",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1111/bdi.70259",
+  "journal": "bd",
+  "title": "Homocysteine and Cognitive Function in Outpatients With Bipolar Disorder: A Cross‐Sectional Study",
+  "authors": "Adelina Tmava‐Berisha, Marko Stijic, Eva Fleischmann ve ark.",
+  "online": "2026-12-24",
+  "ozet": "Amaç, ötimik bipolar bozukluk (BB) ayaktan hastalarında homosistein (Hcy) ile bilişsel işlev ilişkisini, cinsiyet farklarını da gözeterek incelemektir. 107 ötimik BB hastası ve 93 sağlıklı kontrol nöropsikolojik testler ve açlık Hcy düzeyi (HPLC) ile değerlendirilmiştir. Genel olarak bilişsel alanlarla Hcy arasında korelasyon yoktur; ancak yalnızca BB grubunda Hcy ile Stroop Renk Adlandırma (r = −0,21, p = 0,04) ve CVLT uzun gecikmeli ipuçlu hatırlama (r = −0,22, p = 0,04) arasında negatif korelasyon bulunmuş, yüksek Hcy'li hastalarda yönetici işlev daha kötüdür (p = 0,02). Erkeklerde Hcy daha yüksek ve bilişsel örüntü farklıdır. Yazarlar Hcy ile bilişsel işlev arasında olası bir ilişki olduğunu, bunun ileri araştırma gerektirdiğini belirtmektedir.",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1111/bdi.70258",
+  "journal": "bd",
+  "title": "Holistic Care in Focus: A Survey of Unmet Needs Among Individuals With Bipolar Disorder in Germany",
+  "authors": "Helena Krüger, Linda Kokwaro, Dennis Stratmann ve ark.",
+  "online": "2026-12-24",
+  "ozet": "Amaç, Almanya'daki bipolar bozukluk (BB) bireylerinde bütüncül bakıma ilişkin karşılanmamış ihtiyaçları belirlemektir. Ağustos 2023–Ocak 2024 arasında 219 BB tanılı katılımcıyla karma yöntemli çevrimiçi anket yapılmış (QIDS-SR, ASRM, EQ-5D-3L, IE-4, 20 yaşam alanında ihtiyaçlar; açık uçlu sorulara tematik analiz). Katılımcılar ortalama 16,4 ihtiyaç bildirmiş, %71,3'ü karşılanmamıştır; en sık karşılanmayan alanlar kendini gerçekleştirme/öz-yeterlik (%79,5), egzersiz/spor (%74) ve fiziksel sağlıktır (%71,3). Karşılanmamış ihtiyaçlar depresif (r = 0,28) ve manik (r = 0,16) belirtilerle ilişkili, çoklu regresyonda yalnızca depresif belirtilerle anlamlıdır (B = 0,026, p = 0,011). Yazarlar bütüncül ve rehabilitatif müdahalelerde belirgin açık olduğunu, fiziksel aktiviteyi içeren yaşam tarzı odaklı bakımın yaşam kalitesini artırabileceğini belirtmektedir.",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1111/bdi.70248",
+  "journal": "bd",
+  "title": "Patient Characteristics Associated With Antipsychotic Monotherapy in Bipolar Disorder",
+  "authors": "Yuki Kageyama, Yuuki Kojima, Tetsuaki Furuyama ve ark.",
+  "online": "2026-12-24",
+  "ozet": "Amaç, bipolar bozuklukta (BB) farmakolojik tedavideki zamansal eğilimleri (atipik antipsikotik monoterapisi ile duygudurum dengeleyicili rejimlerin karşılaştırılması) ve bu örüntülerle ilişkili klinik özellikleri belirlemektir. MENTAT aracıyla 2019–2024 arasında 1063 BB yatan hastanın elektronik kayıtları analiz edilmiş; klorpromazin-eşdeğer (CP) dozlar iki yönlü ANOVA ile, öngörücüler çapraz doğrulamalı lojistik regresyon ve topluluk makine öğrenmesiyle incelenmiştir. CP dozları antipsikotik monoterapi grubunda zamanla anlamlı artmış, duygudurum dengeleyici grubunda artmamıştır; olanzapin ve paliperidon, katkı analizinde ayrıca lurasidon ve brekspiprazol öne çıkmıştır. Genç yaş, uzun yatış, iştah kaybı, kamu yardımı almama, ilaç reddi olmaması ve intihar düşüncesi öyküsü olmaması monoterapiyi öngörmüş (AUC = 0,63 ± 0,047); makine öğrenmesi benzer performans göstermiştir (AUC = 0,63). Öngörü doğruluğu mütevazıdır.",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1111/bdi.70246",
+  "journal": "bd",
+  "title": "Effect of Action‐Based Cognitive Remediation Combined With Psychotherapy on Cognition in People With Mood Disorders: A Randomised Controlled Trial",
+  "authors": "Katie M. Douglas, Richard J. Porter, Maree L. Inder ve ark.",
+  "online": "2026-12-24",
+  "ozet": "Amaç, bilişsel işlev bozukluğu olan duygudurum bozukluklarında grup temelli Bilişsel Düzeltme'nin (CR) Kişilerarası ve Sosyal Ritim Terapisi (IPSRT) ve ilaç yönetimine eklenmesinin etkisini değerlendirmektir. Yeni Zelanda Christchurch'te hizmetten yeni taburcu edilmiş, öznel bilişsel güçlüğü olan BB veya MDB'li erişkinler 12 ay IPSRT ve ilaç yönetimi almış; 6. ayda 8 haftalık grup CR eklenmek üzere randomize edilmiştir (RKÇ, 101 katılımcı: BB 64, MDB 37; IPSRT+CR 51, IPSRT 50). Birincil sonuç olan global bilişteki değişim kollar arasında farklı değildir (d = 0,33). Yönetici işlev tedavi sonunda (d = 0,38) ve 18. ayda (d = 0,39), çalışan bellek takipte (d = 0,39) IPSRT+CR kolunda daha fazla düzelmiştir; protokole uyanlarda öznel bilişte (d = 0,62) ve yaşam kalitesinde (d = 0,58) daha fazla iyileşme izlenmiştir. Yazarlar CR'nin yönetici işlevi ve uzun vadede çalışan belleği geliştirdiğini bildirmektedir.",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1111/bdi.70255",
+  "journal": "bd",
+  "title": "Obstetric and Neonatal Complications After Antipsychotic Use During Pregnancy: Second Generation Versus First Generation",
+  "authors": "Lisanne Schrijver, Luna van Venetië, Denise Hahn ve ark.",
+  "online": "2026-12-24",
+  "ozet": "Amaç, gebelikte birinci (F-GA) ve ikinci kuşak antipsikotik (S-GA) kullanımı ile mono- ve politerapi arasında obstetrik ve neonatal komplikasyonları (zayıf neonatal adaptasyon sendromu belirtileri dahil) karşılaştırmaktır. Antipsikotik kullanan 273 kadının 327 gebeliğine ait kayıtlar retrospektif incelenmiş, log-binomial regresyon kullanılmıştır. S-GA kullanımı gestasyonel diyabet (%18,7'ye karşı %10,1; RR 1,86) ve neonatal letarjiyle (%8,9'a karşı %1,4; RR 6,44) ilişkili bulunmuş; gestasyonel diyabet tek gebelik duyarlılık analizinde anlamsızlaşmıştır. Politerapi neonatal solunum desteği (%23,0 vs %11,1; RR 2,03), tremor (RR 3,35) ve anormal kas hareketleri (RR 4,48) ile ilişkilidir; tremor tek gebelik analizinde anlamsızdır. Mono- ve politerapi arasında obstetrik komplikasyon farkı yoktur. Yazarlar gebelikte antipsikotik kararında neonatal geçiş etkilerinin dikkate alınması gerektiğini belirtmektedir.",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1111/bdi.70253",
+  "journal": "bd",
+  "title": "Neural Correlates of Positive and Negative Emotion Processing in Individuals at High Risk for Bipolar Disorder",
+  "authors": "Paula M. Henneberg, Lara Maliske, Henrike Frevel ve ark.",
+  "online": "2026-12-24",
+  "ozet": "Amaç, bipolar bozukluk için yüksek riskli bireylerde (HR-BB) duygu işlemenin fonksiyonel nöral korelatlarını belirlemektir. PubMed taramasından 13 çalışmayla (337 HR-BB, 405 sağlıklı kontrol) Seed-based d Mapping (SDM) meta-analizi yapılmıştır. Duygu işleme sırasında bilateral temporal ve sol frontal bölgelerde hiperaktivasyon, sol insula ve sağ paryetal bölgelerde hipoaktivasyon saptanmıştır; pozitif duygu işlemede sol somatosensoriyel ve sağ temporo-paryetal aktivasyon azalmış, negatif duygu işlemede bilateral temporal ve sol frontal artış ile insula ve amigdalayı kapsayan sol limbik hipoaktivasyon görülmüştür. Yazarlar bulguları güçlü negatif duygusal reaktivite ve telafi edici düzenleme çabası ile pozitif duygu işleyen ağların azalmış devreye girmesi olarak yorumlamakta; BB'ye özgü risk ve direnç belirteçleri için prospektif boylamsal çalışma gerektiğini belirtmektedir.",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1016/j.neurom.2026.12.046",
+  "journal": "neuromod",
+  "title": "Vagus Nerve Stimulation for Rheumatoid Arthritis: A Systematic Review and Meta-analysis of Mechanisms, Clinical Evidence, Safety, and Translational Implications",
+  "authors": "Barbara Buccilli, Emma Sargent, Manlin Shao ve ark.",
+  "online": "2026-12-24",
+  "ozet": "Romatoid artrit için vagus sinir stimülasyonunun mekanizmalarını, klinik kanıtını, güvenliğini ve çeviri sonuçlarını ele alan bir sistematik derleme ve meta-analiz. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-25"
+ },
+ {
+  "doi": "10.1002/gps.70277",
+  "journal": "ijgp",
+  "title": "Relationship Between Immigrant Status, Area‐Level Ethnocultural Composition and Mental Illness in Ontario Home Care and Long‐Term Care",
+  "authors": "Cindy Wang, Ruth Ann Marrie, Karl Everett ve ark.",
+  "online": "2026-12-24",
+  "ozet": "Amaç, Ontario'daki evde bakım (HC) ve uzun süreli bakım (LTC) alan ≥18 yaş bireylerde göçmen statüsü ile ruhsal hastalık yaygınlığı ilişkisini ve bölge düzeyindeki etnokültürel kompozisyonla birleşik etkiyi incelemektir. Nisan 2012–Mart 2023 bağlantılı idari sağlık verileri ve doğrulanmış vaka algoritmalarıyla ruhsal hastalık, duygudurum/anksiyete, depresyon, anksiyete, bipolar bozukluk, şizofreni ve intihar girişimi yaygınlığı değiştirilmiş Poisson regresyonuyla incelenmiştir. Ruhsal hastalık mülteciler grubunda diğer göçmenlere göre en yüksektir (ör. depresyon: HC'de PR 1,12, LTC'de 1,16); diğer göçmenlerde yaygınlık uzun süredir yaşayanlarla benzer veya daha düşüktür. Göçmen statüsü ve etnokültürel kompozisyonun etkisi alt-toplamsaldır. Yazarlar özellikle mültecilerde ruhsal hastalığın yaygın olduğunu ve etnokültürel açıdan duyarlı ruh sağlığı hizmetlerinin gerekliliğini belirtmektedir.",
+  "added": "2026-12-25"
+ },
+ {
   "doi": "10.1016/j.bpsc.2026.12.005",
   "journal": "cnni",
   "title": "Neuroinflammation in Post-Traumatic Stress Disorder: from Peripheral Immune Activation to Central Circuit Remodeling",
@@ -19796,8 +19989,9 @@
   "title": "Paternal depression animal models for offspring psychiatric vulnerability research: A systematic comparison and model selection guide",
   "authors": "Hui Yao, Runtao Ding",
   "online": "2026-12-18",
-  "ozet": "Başlığa göre bu çalışma, yavrularda psikiyatrik kırılganlık araştırmaları için kullanılan babalık depresyonu hayvan modellerini sistematik olarak karşılaştırıyor ve model seçim rehberi sunuyor. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-18"
+  "ozet": "Derleme: Babada depresyon ve gebelik öncesi stresin yavruda psikiyatrik kırılganlık üzerindeki etkisini inceleyen 10 hayvan modeli (CMS/CUMS, CSDS, CSI, CVS, CRS, öğrenilmiş çaresizlik, CORT, MSUS, erken sosyal izolasyon, LPS) etiyolojik ilke, protokol, yavru fenotipi, kuşaklararası aktarım derinliği, cinsiyet özgüllüğü ve moleküler aracılar açısından sistematik olarak karşılaştırılmaktadır. Modeller yedi boyutta (yüz/yapı/öngörü geçerliliği, maruziyet penceresi, cinsiyete özgü aktarım, kuşaklararası derinlik, moleküler aracı tutarlılığı, maternal karıştırıcı, uygulanabilirlik) değerlendirilmiştir. Hiçbir model üstün değildir: CMS en genel amaçlı, CSDS duyarlılık ile dirençi ayırt eden, CORT HPA ekseni nedenselliği için en uygun, MSUS en derin kuşaklararası aktarımı (F4'e) gösteren, CSI ise yalnızca dişi yavruya özgü modeldir. Maruziyet penceresi ve stresin niteliği yavru fenotipinin yönünü belirler; sperm mikroRNA'sı en iyi kanıtlanan ama tek olmayan aracıdır. Yazarlar araştırma sorusuna göre model seçim önerileri ve çoklu model doğrulama stratejileri sunmaktadır.",
+  "added": "2026-12-18",
+  "pmid": "43205555"
  },
  {
   "doi": "10.1016/j.jad.2026.122869",
@@ -19868,8 +20062,9 @@
   "title": "Prefrontal–Hippocampal Circuit Reorganization during Acute NMDA Receptor Hypofunction: Implications for Psychosis and Antipsychotic Drug Action",
   "authors": "M. Victoria Puig, Thomas Gener",
   "online": "2026-12-17",
-  "ozet": "Başlığa göre bu çalışma, akut NMDA reseptör hipofonksiyonu sırasında prefrontal-hipokampal devrenin yeniden örgütlenmesini ve bunun psikoz ile antipsikotik etkisi bakımından anlamını ele alıyor. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-18"
+  "ozet": "Şizofreni ve psikozda prefrontal–hipokampal devre bozukluğunu ele alan bir derleme: Akut NMDA reseptör antagonizminin (PCP, ketamin, MK-801) prefrontal-hipokampal dinamikler üzerindeki elektrofizyolojik etkileri, yazarların önceki bulgularıyla birlikte incelenmektedir. Akut NMDAR antagonizması fizyolojik hipokampustan prefrontale teta koordinasyonunu bozmakta, patolojik yavaş ve yüksek frekanslı ağ aktivitesini artırmaktadır; PCP ile erken patolojik yukarıdan aşağı 4–8 Hz sinyalizasyon zamanla zayıflamakta, geçici yüksek-gama (~50–125 Hz) senkronizasyonu ve aşağıdan yukarı yüksek frekanslı (~140–180 Hz) etkileşimler giderek sabitlenmektedir. D2 antagonizmi fizyolojik teta senkronizasyonunu geri kazandırmaya katkı sağlasa da devre koordinasyonunu normalleştirmeye yetmemekte; 5-HT1A aktivasyonu yüksek frekanslı yönlülüğü, 5-HT2A antagonizması patolojik faz senkronizasyonu ve yönlü sinyalizasyonu daha geniş etkilemektedir. Yazarlar, atipik antipsikotiklerin geniş etkilerini açıklayabilecek dopaminerjik ve serotonerjik bir nörokimyasal model önermektedir.",
+  "added": "2026-12-18",
+  "pmid": "43205556"
  },
  {
   "doi": "10.1016/j.neubiorev.2026.107150",
@@ -19877,8 +20072,9 @@
   "title": "Social environments set health trajectories throughout development: models, mechanisms, outcomes, and new perspectives going beyond deprivation",
   "authors": "Bar Bruno Shvalbo, Keren Ruzal, Shamgar Ben-Eliyahu ve ark.",
   "online": "2026-12-17",
-  "ozet": "Başlığa göre bu çalışma, sosyal çevrenin gelişim boyunca sağlık yörüngelerini nasıl belirlediğini; modeller, mekanizmalar ve sonuçlar açısından ve yoksunluk kavramının ötesine geçen yeni bakış açılarıyla ele alıyor. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-18"
+  "ozet": "Anlatımsal derleme: Erken yaşam sosyal stresinin HPA ekseni, oksitosin sinyalizasyonu ve endojen opioid sistemini nasıl bozduğu, kemirgen paradigmaları ile insan klinik verileri birleştirilerek ele alınmaktadır. Neonatal dönem dışında juvenil ve peri-adolesan dönemlerin yeterince incelenmediği, bu dönemde sosyal uyaranların devre olgunlaşması, yapısal bağlantı, nöroimmün etkileşim ve davranışı etkilediği vurgulanmaktadır. Geleneksel yoksunluk modelleri, juvenil dönemi ve orta çocukluğu daha iyi yansıtan dinamik sosyal paradigmalarla karşılaştırılmakta; cinsiyete özgü araştırma eksikliği gibi sınırlılıklar tartışılmaktadır. Yazarlar gelecekteki çeviri araştırmaları için sosyal açıdan dinamik ve daha ekolojik modeller doğrultusunda yöntemsel öneriler sunmaktadır.",
+  "added": "2026-12-18",
+  "pmid": "43205557"
  },
  {
   "doi": "10.1016/j.jad.2026.122859",
@@ -19886,8 +20082,9 @@
   "title": "Accelerated right prefrontal transcranial direct current stimulation for adolescent psychotic mania: A retrospective short communication",
   "authors": "Vivek Attri, Swarndeep Singh, Nishant Goyal",
   "online": "2026-12-17",
-  "ozet": "Başlığa göre bu retrospektif kısa bildiri, ergenlerde psikotik maninin tedavisinde hızlandırılmış sağ prefrontal transkraniyal doğru akım stimülasyonu (tDCS) uygulamasını bildiriyor. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-18"
+  "ozet": "Amaç, psikotik manili ergenlerde hızlandırılmış sağ prefrontal anodal transkraniyal doğru akım stimülasyonunun (tDCS) güvenlik ve klinik sonuçlarını değerlendirmektir. Retrospektif kayıt incelemesinde 13–17 yaşındaki 22 yatan hasta, ilaçları değişmeden beş günde on seans (20 dk, 2 mA; anot F4, katot Fp1) tDCS almıştır. YMRS, BPRS ve CGI-S puanları başlangıç, 5. ve 14. günde anlamlı azalmış (hepsi p < 0,001; kısmi η² = 0,637–0,671); YMRS ve BPRS azalmaları güçlü korelasyon göstermiştir (r = 0,782). Üç katılımcıda geçici kafa derisi ağrısı veya karıncalanma olmuş, ciddi advers olay görülmemiştir. Yazarlar yöntemin uygulanabilir ve iyi tolere edilir olduğunu belirtmekte; kontrolsüz retrospektif tasarım, küçük örneklem, eşzamanlı tedavi ve kısa takip nedeniyle nedensellik çıkarılamayacağını, sham kontrollü prospektif çalışmalar gerektiğini vurgulamaktadır.",
+  "added": "2026-12-18",
+  "pmid": "43205608"
  },
  {
   "doi": "10.1016/j.jad.2026.122877",
@@ -19895,8 +20092,9 @@
   "title": "How adolescents co-ruminate matters: Investigating the longitudinal interplay among co-rumination, depressive symptoms, and friendship quality from a network perspective",
   "authors": "Yicheng Wang, Xinyue Zhang, Tongtong Zhu ve ark.",
   "online": "2026-12-17",
-  "ozet": "Başlığa göre bu boylamsal çalışma, ergenlerde birlikte ruminasyon, depresif belirtiler ve arkadaşlık kalitesi arasındaki ilişkiyi ağ perspektifiyle inceliyor. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-18"
+  "ozet": "Amaç, ergenlerde ko-ruminasyonun belirli davranışsal özelliklerinin depresif belirtiler ve arkadaşlık kalitesiyle boylamsal ilişkisini ağ analiziyle incelemektir. Üç dalgalı boylamsal çalışmada 882 ergen (ort. yaş 14,49) altı ay arayla izlenmiş; eşzamanlı ağ ve çapraz gecikmeli panel ağ analizleri yapılmıştır. Kesitsel olarak sorunların nedenleri hakkında spekülasyon en merkezi özellik olmuş, global ve yerel ağ özellikleri açısından anlamlı fark bulunmamıştır. Boylamsal olarak sorunların sonuçları hakkında spekülasyon ve olumsuz duygulara odaklanma en yüksek giden etkiyi, nedenler hakkında spekülasyon ve sorun tartışmasını karşılıklı teşvik yüksek gelen etkiyi göstermiştir; olumsuz duygulara odaklanma sonraki depresif duygulanımı, sorun tartışmasını teşvik ise sonraki kişilerarası güçlükleri öngörmüştür. Yazarlar ko-ruminasyonun nasıl yapıldığının önemli olduğunu belirtmekte; kültürler arası farklılıklar ve kişi-içi/kişiler-arası ayrımın yapılamaması sınırlılıklardır.",
+  "added": "2026-12-18",
+  "pmid": "43205606"
  },
  {
   "doi": "10.1111/bdi.70226",
@@ -27497,8 +27695,9 @@
   "title": "The Oxytocin Hypothesis: A New Neurobiological Framework Linking the Mediterranean Lifestyle to Chronic Disease Prevention",
   "authors": "Barbora de Courten, Mahesh Kumar Khanal, José M. Fernández-Real ve ark.",
   "online": "2026-12-17",
-  "ozet": "Akdeniz yaşam tarzını kronik hastalıkların önlenmesine bağlayan yeni bir nörobiyolojik çerçeve olarak 'oksitosin hipotezini' öneren bir derleme/kavramsal makaledir. Başlığa göre oksitosinin bu ilişkide aracı bir mekanizma olabileceği ileri sürülmektedir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-17"
+  "ozet": "Bir görüş/kavramsal çerçeve yazısı: Akdeniz yaşam tarzının kronik hastalık önlemedeki etkisine aracılık edebilecek, yeterince tanınmayan bir yol olarak oksitosin (OXT) hipotezi öne sürülmektedir. Yapılandırılmış literatür taraması anlatımsal olarak sentezlenmiştir. Dört yakınsayan yol önerilir: diyetteki ileri glikasyon son ürünlerinin azalmasıyla RAGE aracılı periferik OXT'nin beyne taşınmasının korunması; bağırsak mikrobiyotasındaki (özellikle Lactobacillus reuteri) değişimlerle vagal ve epitelyal OXT salınımı; birlikte yemek hazırlama, ortak öğün, şarkı söyleme gibi sosyal ritüellerin akut OXT salınımı (alışkanlık haline gelmiş maruziyetin kalıcı etkisi test edilmemiştir); ve OXT'nin çok yönlü etkilerinin kardiyometabolik, nörolojik ve psikolojik sonuçlarla uyumlu olması (kanıt değildir). Yazarlar kanıtın yerleşik insan verisinden preklinik bulgulara uzandığını, çerçevenin hedefli insan çalışmalarıyla desteklenmesi halinde toplumsal yaşam pratiklerini önceleyen müdahalelere yön verebileceğini belirtmektedir.",
+  "added": "2026-12-17",
+  "pmid": "43198872"
  },
  {
   "doi": "10.1016/j.clinph.2026.2112504",
@@ -27506,8 +27705,9 @@
   "title": "Normative reference range for the tibial nerve compound muscle action potential measured from the medial gastrocnemius muscle",
   "authors": "Ehsan Shandiz, Leo Liu, Jia Yee Yang ve ark.",
   "online": "2026-12-17",
-  "ozet": "Medial gastroknemius kasından ölçülen tibial sinir bileşik kas aksiyon potansiyeli (CMAP) için normatif referans aralığı belirlemeyi konu alan bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-17"
+  "ozet": "Amaç, medial gastroknemius (MG) kasından kaydedilen tibial sinir bileşik kas aksiyon potansiyeli (CMAP) için en uygun aktif elektrot konumunu ve ön referans değerlerini belirlemektir. Ardışık 145 katılımcıyla kesitsel gözlemsel pilot çalışmada 6 yüzey elektrotluk ızgara test edilmiştir. En uygun konum, medial tibia kenarının 2 cm gerisinde, kas kütlesinin en geniş düzeyidir. 18–29 yaş en geniş genlik aralığına sahiptir (sağ 12,5–28,7 mV; sol 13,0–31,9 mV; latans sağ 3,2–5,2 ms, sol 3,3–5,4 ms); 30–49 yaşta genlik 11,6–28,0 / 8,7–27,1 mV, 50+ yaşta 4,6–21,4 / 4,1–24,9 mV (latans 3,7–6,9 / 3,3–6,4 ms). Yazarlar, abduktör hallusis brevis'in test edilemediği durumlarda MG'nin alternatif kas olabileceğini belirtmektedir.",
+  "added": "2026-12-17",
+  "pmid": "43222902"
  },
  {
   "doi": "10.1001/jamapsychiatry.2026.4247",
@@ -27580,8 +27780,9 @@
   "title": "Prenatal stress induces depression-like behaviors through epigenetic repression of galanin type 2 receptor in the ventral hippocampus of offspring rats",
   "authors": "Jiahao Chen, Hui Li, Siyi Zhao ve ark.",
   "online": "2026-12-16",
-  "ozet": "Prenatal stresin yavru sıçanlarda depresyon benzeri davranışları ventral hipokampüste galanin tip 2 reseptörünün epigenetik baskılanması yoluyla oluşturduğunu inceleyen bir hayvan çalışmasıdır. Başlığa göre çalışma, prenatal stres ile depresyon benzeri davranışlar arasındaki epigenetik mekanizmaya odaklanmaktadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-17"
+  "ozet": "Amaç, doğum öncesi stresin (PS) yavrularda depresyon benzeri davranışlara yol açan moleküler mekanizmasını, ventral hipokampüste galanin tip 2 reseptörüne (GALR2) odaklanarak araştırmaktır. Sıçan çalışmasında PS'ye maruz kalan erkek yavrularda anhedoni, davranışsal umutsuzluk ve anksiyete benzeri davranış saptanmış; ventral hipokampüste (medial prefrontal kortekste değil) GALR2 mRNA ve protein ekspresyonu belirgin azalmış, bu azalma depresif davranış şiddetiyle korele ve GALR2 promotöründe artmış DNA metilasyonu ile ilişkilidir; DNMT1 ve DNMT3b aktivitesi ve promotör bağlanması artmıştır. GALR2 susturulması depresyon benzeri davranışı indüklemiş, farmakolojik aktivasyonu hafifletmiştir; DNA metilasyon inhibitörü 5-aza-dC GALR2 ifadesini ve davranışı düzeltmiş, bu etki GALR2 antagonizmiyle geri çevrilmiştir. Yazarlar GALR2 metilasyonunun stresle ilişkili duygudurum bozuklukları için olası bir tedavi hedefi olabileceğini belirtmektedir.",
+  "added": "2026-12-17",
+  "pmid": "43199634"
  },
  {
   "doi": "10.1016/j.jad.2026.122873",
@@ -27589,8 +27790,9 @@
   "title": "Components of cognitive and behavioral therapies for peripartum depression: Systematic review and meta-regression",
   "authors": "Henrique Araujo Dias de Melo, Leonardo Seda, Tatiane Borja ve ark.",
   "online": "2026-12-16",
-  "ozet": "Peripartum depresyonda bilişsel ve davranışçı tedavilerin bileşenlerini inceleyen bir sistematik derleme ve meta-regresyon çalışmasıdır. Başlığa göre hangi tedavi bileşenlerinin etkililikle ilişkili olduğu analiz edilmiştir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-17"
+  "ozet": "Amaç, peripartum depresyonda bilişsel davranışçı terapilerin (BDT) hangi bileşenlerinin sonuçlarla ilişkili olduğunu araştırmaktır. BDT'yi değerlendiren RKÇ'lerin sistematik derleme ve meta-regresyonunda 39 çalışma incelenmiş, 38'i (9006 katılımcı) meta-analize alınmıştır. BDT'ler kontrollere göre orta düzeyde etki göstermiştir (g = −0,75; %95 GA −0,94 – −0,56). Hiçbir BDT bileşeni son noktada depresif belirtilerde daha fazla azalmayla anlamlı ilişkili değildir; sosyal destek geliştirme daha az bırakma (RR = 0,70, p = 0,002), sağlık eğitimi takipte daha düşük (p = 0,048), gevşeme daha yüksek depresif belirtilerle (p = 0,020) ilişkilidir, ancak ikisi düzeltilmiş analizde anlamını yitirmiştir. Yazarlar sosyal destek unsurlarının tedavi uyumunu artırabileceğini belirtmekte; gözlemsel nitelik nedeniyle bulguların ileri araştırma gerektirdiğini vurgulamaktadır.",
+  "added": "2026-12-17",
+  "pmid": "43198749"
  },
  {
   "doi": "10.1111/bdi.70205",
@@ -27607,7 +27809,7 @@
   "title": "Lamotrigine use during pregnancy and risk of relapse in women with bipolar disorder or major depression: a population-based study",
   "authors": "Shelby Smout, Jinmei Chen, Behrang Mahjani ve ark.",
   "online": "2026-12-16",
-  "ozet": "Gebelikte lamotrijin kullanımının bipolar bozukluk veya majör depresyonu olan kadınlarda relaps riski ile ilişkisini araştıran popülasyon temelli bir çalışmadır. Başlığa göre lamotrijin maruziyeti ile relaps riski arasındaki ilişki değerlendirilmiştir. (Ayrıntılı özet mevcut değil.)",
+  "ozet": "Amaç, bipolar bozukluk veya majör depresyonu olan kadınlarda gebelikte lamotrijin bırakılmasının ağır psikiyatrik nüksle ilişkisini incelemektir. Danimarka (1998–2023) ve İsveç (2007–2017) kayıtlarında, gebelik öncesi yıl içinde ≥2 lamotrijin reçetesi alan 3894 gebelik kohort olarak analiz edilmiştir; bırakma zamana bağlı değişken olarak modellenmiş, ters olasılık ağırlıklı marjinal yapısal Cox modelleri ve rastgele etkili meta-analiz kullanılmıştır. Bırakma yüksektir (BB'de %79, majör depresyonda %82). Bırakma ile devam etme karşılaştırmasında nüks için havuzlanmış HR BB'de 0,98 (%95 GA 0,53–1,81), majör depresyonda 0,80 (0,40–1,58) olup anlamlı ilişki saptanmamıştır; ülkeler arası heterojenite düşüktür. Geniş güven aralıkları kesin sonuç çıkarmayı engellemektedir; yazarlar profilaktik tedavi kararının önceki yanıt, hastalık şiddeti ve tercihlere göre bireyselleştirilmesini önermektedir.",
   "added": "2026-12-17"
  },
  {
@@ -27644,7 +27846,7 @@
   "title": "Evaluation of Electrical Potential Distributions by Implantable Tibial Neuromodulation Devices using a Computational Model Validated with Preclinical and Compared to Clinical Data",
   "authors": "Katelynn M. Johnson, Brian J. Linder, Sarah J. Offutt ve ark.",
   "online": "2026-12-16",
-  "ozet": "Implante edilebilir tibial nörömodülasyon cihazlarının oluşturduğu elektriksel potansiyel dağılımlarını, preklinik veriyle doğrulanmış ve klinik verilerle karşılaştırılmış bir hesaplamalı modelle değerlendiren bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "ozet": "Amaç, urgency üriner inkontinans için implante edilebilir tibial nöromodülasyon cihazlarında elektrot tasarımı ve yerleşiminin elektriksel potansiyel dağılımı ile sinir aktivasyon eşiklerini nasıl etkilediğini bilgisayar modeliyle değerlendirmektir. Alt bacak sonlu elemanlar modeli, biyofiziksel akson modelleriyle birleştirilmiş; doku iletkenliği preklinik ECAP ölçümleriyle ayarlanmış, öngörüler masa üstü ölçümlerle doğrulanmış ve TITAN 2 klinik çalışmasındaki en düşük aktivasyon genlikleriyle karşılaştırılmıştır. Simüle eşikler preklinik ölçümlerin %20'si içinde kalmış, voltaj dağılımları masa üstü ölçümlerle güçlü uyumlu bulunmuştur. İki eş düzlemli elektrotlu konfigürasyon (T1, ticari cihaz) halkasal ve düzlemsel elektrotlu T2'ye göre tibial sinire daha geniş düşük eşikli aktivasyon bölgesi sağlamış, eğik yerleşimde bölge küçülüp asimetrikleşmiştir; klinik çalışmadaki eşikler model öngörüleriyle uyumludur. Yazarlar çerçevenin cihaz tasarımı değerlendirmesine yardımcı olabileceğini belirtmektedir.",
   "added": "2026-12-17"
  },
  {
@@ -27882,7 +28084,7 @@
   "title": "More Isn't Always More: Divergent Parametric Effects of taVNS on Autonomic and Neural Markers of Interoception",
   "authors": "Lisa Drost, André Schulz, Johannes Günter Herforth ve ark.",
   "online": "2026-12-15",
-  "ozet": "Başlığa göre bu çalışma, taVNS'nin farklı parametrelerinin interosepsiyonun otonomik ve nöral belirteçleri üzerindeki ayrışan etkilerini incelemekte ve daha fazla stimülasyonun her zaman daha fazla etki anlamına gelmediğini vurgulamaktadır. (Ayrıntılı özet mevcut değil.)",
+  "ozet": "Amaç, transkutanöz aurikülar vagus sinir stimülasyonunun (taVNS) frekans ve darbe genişliğinin 30 sn'lik stimülasyon sırasında otonomik ve nöral yanıtları nasıl şekillendirdiğini incelemektir. Pilot çalışmada (N = 11) 10, 25, 100 Hz ve 100–300 μs, ikinci çalışmada (N = 40) 10, 25, 50 Hz ve 100–300 μs uygulanmış; EKG, elektrodermal aktivite, EEG ve öz-bildirimler kaydedilmiştir. Her iki çalışmada sham ve taVNS başlangıcı kalp hızında yavaşlama ve cilt iletkenliğinde artış oluşturmuş; taVNS düşük frekanslarda (10/25 Hz) kalp hızı yavaşlamasını artırmıştır. İkinci çalışmada 50 Hz/300 μs'de cilt iletkenliği yanıtı arttı, erken kalp atımı-uyarılmış potansiyel (HEP) genlikleri azaldı, geç HEP arttı ve öz-bildirilen uyarılmışlık yükseldi; vagal aracılı HRV değişmedi. Yazarlar taVNS'nin yönelim yanıtını güçlendirirken kardiyak interosepsiyon işlemeyi artırdığını, kardiyak, elektrodermal ve kortikal yanıtların farklı parametre duyarlılığı gösterdiğini belirtmektedir.",
   "added": "2026-12-16"
  },
  {
