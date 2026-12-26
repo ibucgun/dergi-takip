@@ -1,5 +1,761 @@
 [
  {
+  "doi": "10.1016/j.neubiorev.2026.107169",
+  "journal": "nbr",
+  "title": "Stressing healthspan: sex and gender differences in the interplay among brain, metabolism and behavior",
+  "authors": "Letizia Giona, Francesca Cirulli, Alessandra Berry",
+  "online": "2026-12-25",
+  "ozet": "Sağlıklı yaşam süresi (healthspan) kavramı çerçevesinde beyin, metabolizma ve davranış arasındaki etkileşimde cinsiyet farklarını ele alan bir yazıdır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122906",
+  "journal": "jad",
+  "title": "Mental health outcomes of problematic social media use in an adolescent clinical population: Risk and protective factors",
+  "authors": "Beth D. Kennard, Sophia M. Jones, Abu Minhajuddin ve ark.",
+  "online": "2026-12-25",
+  "ozet": "Klinik adölesan örnekleminde problemli sosyal medya kullanımının ruh sağlığı sonuçlarını ve ilişkili risk ve koruyucu faktörleri inceleyen bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1016/j.brs.2026.103291",
+  "journal": "brs",
+  "title": "Mapping brain stimulation targets for human prosocial behaviors with electric field modeling",
+  "authors": "Gabriel Makdah, Yassine Yachou, Miles Wischnewski ve ark.",
+  "online": "2026-12-25",
+  "ozet": "Prososyal davranışlar için beyin stimülasyonu hedeflerinin elektrik alanı modellemesiyle haritalanmasını konu alan bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1016/j.clinph.2026.2112509",
+  "journal": "clinph",
+  "title": "Muscle membrane properties in patients with long COVID and neuromuscular dysfunction",
+  "authors": "Benjamin Yamin Ali Khan, Matthias Thomas Exl, Gaia Fanella ve ark.",
+  "online": "2026-12-25",
+  "ozet": "Uzun COVID ve nöromüsküler işlev bozukluğu olan hastalarda kas zarı özelliklerini inceleyen bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1016/j.jagp.2026.12.017",
+  "journal": "ajgp",
+  "title": "Comparing Psychiatric Disorders as Predictors of Incident Dementia in Heart Failure",
+  "authors": "Matthew D. Howe, Lan Jiang, Matthew F. Thompson ve ark.",
+  "online": "2026-12-25",
+  "ozet": "Kalp yetmezliği olan hastalarda psikiyatrik bozuklukların olası demans öngörücüleri olarak karşılaştırıldığı bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1016/j.jagp.2026.12.019",
+  "journal": "ajgp",
+  "title": "Development and Validation of Machine-Learning Models to Predict Improvement in Behaviours and Psychological Symptoms and Estimate Individualised Treatment Effects of Risperidone in Dementia",
+  "authors": "Hieu T. Le, Edward C.Y. Lau, Qixuan Hu ve ark.",
+  "online": "2026-12-25",
+  "ozet": "Demansta davranışsal ve psikolojik belirtilerdeki düzelmeyi ve risperidonun bireyselleştirilmiş tedavi etkisini öngörmeye yönelik makine öğrenmesi modellerinin geliştirilmesi ve doğrulanmasını konu alan bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz.72030",
+  "journal": "alz",
+  "title": "Mechanistic AI uncovers disrupted neural synchrony as a generalizable biomarker across neurodegenerative diseases",
+  "authors": "Tianmu Hu, Xinwei Huang, Guorong Wu ve ark.",
+  "online": "2026-12-23",
+  "ozet": "Amaç, nörodejenerasyonun ölçeklenebilir saptanması için MRG'den yorumlanabilir bir biyobelirteç geliştirmekti. Kuramoto dinamiklerine dayalı mekanistik yapay zekâ çerçevesi KM-net yapısal bağlantısallığı işlevsel senkronizasyona bağlıyor. ADNI ve PPMI (n > 1.300) verilerinde bu temsillerle basit bir doğrusal sınıflayıcı güncel grafik öğrenme modellerinden üstün performans gösterdi; elde edilen senkroni biyobelirteci hastalığı güçlü biçimde ayırdı ve bağımsız OASIS kohortuna (n > 700) genellendi, tutarlı anatomik bozulma paternleri ve benzer tanısal güç gösterdi. Amiloid ve tau PET'e kıyasla benzer tanısal performans sağladı ve ağ düzeyinde tamamlayıcı bilgi verdi. Bozulmuş nöral senkroni ölçeklenebilir, girişimsel olmayan bir biyobelirteç adayı.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz.72018",
+  "journal": "alz",
+  "title": "Genotype‐dependent transcriptomic and proteomic responses to chronic low‐dose ketamine in the hippocampus of wild‐type and Alzheimer's disease model mice",
+  "authors": "Ricardo Lima‐Filho, Alinny R. Isaac, Cristovão A. de Lanna ve ark.",
+  "online": "2026-12-23",
+  "ozet": "Amaç, hızlı etkili antidepresan ketaminin AD ile ilişkili hipokampal moleküler programlarla etkileşimini incelemekti. Yabanıl tip ve APP/PS1 AD model farelerine kronik düşük doz ketamin (39 gün boyunca her 5 günde bir 10 mg/kg) verildi; hipokampal transkriptom, proteom ve mikroglia morfolojisi analiz edildi. Ketamin, vehikül verilen APP/PS1 farelerindeki imzalarla kısmen örtüşen hipokampal transkriptomik ve proteomik imzalar oluşturdu ve yabanıl tip ile APP/PS1 farelerinde farklı etkiler gösterdi. Bulgular tekrarlayan düşük doz ketaminin AD ile ilişkili moleküler programları genotipe bağlı biçimde etkilediğini gösteriyor; kronik ketamin maruziyetinin uzun dönem nörolojik sonuçları araştırılmalı.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz.72073",
+  "journal": "alz",
+  "title": "World Dementia Council Update",
+  "authors": "",
+  "online": "2026-12-23",
+  "ozet": "Dünya Demans Konseyi'nin güncellemesini içeren, Çin'deki araştırmacı ve klinisyenlere ilişkin kısa bir haber/güncelleme metnidir. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz.72069",
+  "journal": "alz",
+  "title": "Sex differences in astrocytic reactivity and its association with cognitive decline in cognitively unimpaired older adults",
+  "authors": "Chelsea Reichert Plaska, Tovia Jacobs, Davide Bruno ve ark.",
+  "online": "2026-12-23",
+  "ozet": "Amaç, kadınlarda AD riskinde rol oynayabilecek astrosit reaktivitesinin cinsiyet farklarını ve bilişsel gerilemeyle ilişkisini bilişsel olarak sağlam yaşlılarda incelemekti. Longitudinal toplum temelli MERI kohortu ve ADNI'da plazma GFAP düzeyleri ve diğer AD plazma biyobelirteçleri ile bilişsel gerileme analiz edildi. Plazma GFAP iki bağımsız kohortta kadınlarda tutarlı olarak yüksekti; GFAP, AD ile ilişkili kan biyobelirteçleri ve boylamsal bilişsel gerilemeyle (MERI'de global biliş ve epizodik bellekte, ADNI'da p-tau217 ve NfL ile, global biliş ve bazı yürütücü/semantik ölçümlerde) ilişkiliydi, ancak GFAP×cinsiyet×zaman etkileşimleri anlamlı değildi. Astrosit reaktivitesi erken AD süreçlerinde rol oynuyor; cinsiyete özgü etkiler için replikasyon gerekli.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz.72065",
+  "journal": "alz",
+  "title": "Interleukin‐2 dosing frequency shapes plasma and cerebrospinal fluid proteomic responses in Alzheimer's disease",
+  "authors": "Weihua Zhao, Zheng Yin, Nazaret Gamez ve ark.",
+  "online": "2026-12-23",
+  "ozet": "Amaç, düşük doz interlökin-2'nin (IL-2; düzenleyici T hücrelerini seçici genişletir) AD'de plazma ve BOS proteomik yanıtlarını ve dozlama sıklığının etkisini incelemekti. Faz 2a çalışmadan AD'li katılımcıların plazma ve BOS proteomik profilleri çıkarıldı (4 haftada bir [IL2q4wks] ve iki haftada bir [IL2q2wks] rejimleri). IL2q4wks rejimi bağışıklık/enflamasyon, hücre iletişimi ve apoptoz yolaklarında baskılanma ile ilişkiliydi (hub proteinler: IL1B, SNCA, ARG2, HIF1A, DRD2, MNDA, CRKL, PSMD1, CASP8, S100A12); IL2q2wks rejimi ise plazma ve BOS'ta karışık yanıtlar, enflamatuvar sinyallerde eksik azalma ve süregelen hücresel stres gösterdi. Bu keşifsel bulgular Treg hedefli tedavilerin daha büyük çalışmalarında değerlendirilecek aday proteinleri ve yolakları gösteriyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz.72033",
+  "journal": "alz",
+  "title": "Gender/sex differences in associations of tau‐vulnerable unhealthy white matter connectivity and cognitive testing: A cross‐sectional analysis",
+  "authors": "Hannah E. Dewhurst, Marissa A. Gogniat, Sofie Brutsaert ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, tau'ya duyarlı bölgelerde yeni bir beyaz cevher hiperintensitesi ölçütü olan sağlıksız beyaz cevher bağlantısallığının (UWMC) bilişle ilişkisinde cinsiyet farklarını incelemekti. Kesitsel analizde UWMC medial temporal ve meta-temporal bölgelerde ölçüldü; cinsiyet ve UWMC etkileşimi yaş, ırk, eğitim ve APOE ε4 düzeltmesiyle doğrusal regresyonla test edildi. UWMC düzeyinde cinsiyet farkı yoktu ve kadınlar tüm bellek testlerinde erkeklerden iyiydi; UWMC tek başına bilişle ilişkili değildi (p ≥ 0,17). Kelime listesi öğrenmede etkileşim anlamlıydı: medial temporal UWMC erkeklerde kötü (β = –0,25), kadınlarda daha iyi (β = 0,19) öğrenmeyle ilişkiliydi (p-etkileşim = 0,01). Yazarlar UWMC'nin liste öğrenmeyle olumsuz ilişkisinin erkeklerde daha güçlü olduğunu ve kadınlardaki telafi mekanizmalarının incelenmesi gerektiğini belirtiyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012055",
+  "journal": "alz",
+  "title": "Personalized cognitive stimulation via generative AI for older adults with subjective cognitive decline: An fNIRS study",
+  "authors": "Ao Zhu, Ka Wing Tsang, Yan Luximon",
+  "online": "2026-12-22",
+  "ozet": "Amaç, öznel bilişsel gerileme (SCD) olan yaşlılarda üretken yapay zekâ ile güçlendirilmiş anı canlandırma (reminisans) sırasındaki prefrontal hemodinamik yanıtları incelemekti. Dokuz Çinli yaşlıyla (ort. yaş 68,1) yapılan denekler-içi fNIRS çalışmasında, katılımcıların yaşam öyküsü anlatılarından GPT-5, Doubao Seedream 4.5 ve Suno v4.5 ile kişiselleştirilmiş metin, görüntü ve müzik uyaranları üretildi; bunlar özgün anlatılar, tarihsel fotoğraflar ve kendi seçtikleri müzikle karşılaştırıldı. Altı prefrontal ilgi alanında oksijenli hemoglobin yanıtlarında, yapay zekâ üretimi görüntü ve müzik uyaranlarının kişiselleştirilmemiş tarihsel fotoğraf ve kendi seçilmiş müzikten daha güçlü yanıt verdiği bildirildi. Çalışma küçük örneklemli bir ön çalışmadır.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012069",
+  "journal": "alz",
+  "title": "Explainable machine learning for early detection of mild cognitive impairment via self‐administered smartphone assessment",
+  "authors": "Stephanie Ruth Young, Elizabeth M. Dworak, Julia Yoshino Benevente ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, öz-uygulamalı akıllı telefon testi MyCog Mobile ile hafif bilişsel bozukluğun (MCI) açıklanabilir makine öğrenmesiyle saptanmasıydı. 277 yaşlı (100 MCI, 177 normal bilişsel yaşlanma) testi kendileri uyguladı; 10 öngörücü uyarlanabilir elastik-ağ lojistik regresyonla modellendi (iç içe çapraz doğrulama, bağımsız test seti n = 55). Test setinde AUC 0,87 (%95 GA 0,76–0,95), duyarlılık 0,95, özgüllük 0,71 ve doğruluk 0,80 bulundu; tüm kohortta fold-dışı AUC 0,80'di. Açıklanabilirlik yöntemleri, ilişkisel bellek görevlerini (yüz-isim eşleştirme, ismin ilk harfini hatırlama) baskın katkı sağlayıcılar olarak gösterdi. Bu, birinci basamakta kullanılabilecek yorumlanabilir bir tarama yaklaşımı sunuyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012071",
+  "journal": "alz",
+  "title": "Digital signatures of ADRD risk among hispanics/latinos in the United States",
+  "authors": "Raeanne C. Moore, Alexander Demos, Emma Churchill ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, ABD'deki Hispanik/Latin kökenli orta yaşlı ve yaşlılarda akıllı telefon ve giyilebilir cihazlardan elde edilen dijital davranış ölçütlerinin ADRD ve kardiyovasküler hastalık (KVH) riskiyle ilişkisini incelemekti (SALUD-Tech ön bulguları). 50–70 yaşında 239 katılımcıya nöropsikolojik test ve KVH risk profili uygulandı; 30 gün boyunca tuş vuruşu, Fitbit aktivite ve GPS hareketlilik verisi toplandı. Katılımcıların %52,9'u MCI, %69,6'sı olumsuz KVH risk profiline sahipti. Risksiz grup (MCI-/KVH-) daha fazla hareket etti, evlerinden daha uzağa gitti, daha çok adım attı ve daha az hareketsiz kaldı; işlem hızı bozuk olanlarda gün içinde yazma hızında daha belirgin yavaşlama görüldü. Bulgular pasif dijital fenotiplemenin umut verici olduğunu gösteriyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012072",
+  "journal": "alz",
+  "title": "24‐hour sleep‐wake regularity and risk of dementia among 73118 middle‐aged and older adults from the US and Europe",
+  "authors": "Sanne J. Hoepel, Jiawen Chen, Alice Albrecht ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, 24 saatlik uyku-uyanıklık düzenliliğinin demans riskiyle ilişkisini incelemekti. ABD ve Avrupa'daki beş toplum kohortundan (MrOS, MESA, Rotterdam, Rush MAP, UK Biobank) 73.118 demanssız yetişkinin aktigrafi verisinden üç düzenlilik ölçütü (RRI, SRI, IS) hesaplandı; Cox modelleri ve rastgele etkili meta-analizle değerlendirildi. 7,6–11,6 yıllık takipte 1.782 olgu gelişti. Düzeltmeler sonrası daha yüksek düzenlilik demans riskinde %8–11 azalmayla ilişkiliydi (1 puan artış başına HR: RRI 0,91; SRI 0,90; IS 0,93). Katmanlı analizlerde ilişki orta yaşlılarda daha belirgin görünüyordu (SRI HR <65 yaş: 0,73). Bu, ters nedensellik endişesini azaltan bulgular sunuyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012099",
+  "journal": "alz",
+  "title": "Automated analysis of a remote‐collected speech motor task for subtle‐to‐mild cognitive impairment in Alzheimer’s risk‐enriched cohort",
+  "authors": "Deling He, Elizabeth Sielaff, Kristin Basche ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, evde toplanan diadokokinetik (DDK) konuşma motor görevinin Alzheimer riski yüksek kohortlarda erken bilişsel gerilemeyle ilişkisini incelemekti. WRAP ve WADRC kohortlarından 75 yaşlı (41 bilişsel olarak bozulmamış-stabil, 34 belirsiz-hafif bilişsel bozukluk) 7–8 hafta boyunca TalkTracker uygulamasıyla “puh-tuh-kuh” görevini yaptı; heceleme hızı ve ritmi doğrusal karma etkili modellerle değerlendirildi. Bozukluk grubunda hece hızı sınırda yavaştı (p = 0,065); grup×seans etkileşimi çıkarılınca anlamlı yavaşlık görüldü (p = 0,005). Hız seanslar boyunca arttı (öğrenme/uygulama etkisi); seanslar-içi değişkenlik (SD ve CV) gruplar arasında anlamlı farklıydı ve bozukluk grubunda tutarsızlık daha fazlaydı. Uzaktan konuşma motor görevi erken bilişsel değişimin duyarlı göstergesi olabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012101",
+  "journal": "alz",
+  "title": "Wearable‐derived sleep as a digital biomarker to distinguish neurodegenerative disease biology via proteomic signatures",
+  "authors": "Marirena Bafaloukou, Cecilia Rodriguez, Katarzyna Zoltowska ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, giyilebilir cihazla ölçülen uykunun Parkinson (PD) ve Alzheimer (AD) için ayrışan proteomik imzalarla ilişkisini incelemekti. UK Biobank'ta 96.434 katılımcının bilek akselerometresinden 57 uyku özelliği, 53.029 kişide 2.920 proteinlik plazma proteomiği kullanıldı; mendel randomizasyonu, faktör analizi ve proteom çapında ilişki analizleri uygulandı. PD, 24 saate yayılmış artmış uykuyla (mesor b = 22,2; p = 0,02) ilişkiliyken AD, azalmış gece uykusu (b = –2,1), artmış gündüz uykusu (b = 30,01) ve artmış uyku parçalanmasıyla (b = 0,0015) ilişkiliydi. Bu uyku fenotipleri hastalığa özgü proteomik imzalarla bağlantılıydı. Uyku, nörodejeneratif hastalıklar için biyolojik olarak bilgilendirici bir dijital belirteç olabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012103",
+  "journal": "alz",
+  "title": "Leveraging a passive digital marker and secure text messaging to engage primary care patients at risk for Dementia",
+  "authors": "Deanna R. Willis, Diana Summanwar, Zina Ben Miled ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, birinci basamakta dijital belirteç ve güvenli kısa mesajla demans riski taşıyan hastaların katılımını sağlamanın uygulanabilirliğini değerlendirmekti. 12 birinci basamak kliniğinde doğrulanmış makine öğrenmesi algoritması Pasif Dijital Belirteç (PDM) 19.302 uygun hastaya uygulandı; 3.453'ü (%17,9) yüksek riskli bulundu. 1.437 hasta mesaj alabilirdi (4.677 mesaj); %30,8'i mesaja tıkladı, mesajların %10,8'i açıldı ve %21,5'i Beyin Sağlığı Navigatörü sayfasına geçti. Mesajların %69,2'si randevudan önce okundu. Yazarlara göre yüksek riskli yaşlıların dörtte birinden fazlası mesajlaşmaya katıldı; yaklaşım ölçeklenebilir erken tespit için umut vadediyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012117",
+  "journal": "alz",
+  "title": "Clinical validation of a deep learning framework for detecting amyloid pathology via structural MRI",
+  "authors": "Manmohi D. Dake, Shashank, Jeremiah Fadugba ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, rutin T1 ağırlıklı MRG'den amiloid patolojisini saptayan bir derin öğrenme yaklaşımını klinik olarak doğrulamaktı. Model ADNI ve OASIS verilerinden 1.694 katılımcıyla eğitildi, AD sürekliliğindeki 192 kişilik bağımsız sette doğrulandı; MRG'den üretilen amiloid-temsilci görüntüler 18F-AV-45 PET ile (SUVr eşiği 1,11) kıyaslandı. Amiloid pozitifliğini %82 doğruluk, %80 AUROC, %88 özgüllük ve %73 duyarlılıkla belirledi; MRG kaynaklı SUVr değerleri PET'e istatistiksel olarak eşdeğerdi (ortalama fark %10, r = 0,66). Yazarlar yöntemin rutin MRG'den amiloid ile ilgili tanısal bilgi çıkarabileceğini belirtiyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012128",
+  "journal": "alz",
+  "title": "RouterSense: A scalable, privacy‐preserving, and unobtrusive method of behavioral monitoring for MCI with Internet traffic",
+  "authors": "Danny Yuxing Huang",
+  "online": "2026-12-22",
+  "ozet": "Amaç, pasif ağ trafiği izlemenin hafif bilişsel bozukluk için düşük yüklü, gizliliği koruyan bir dijital fenotipleme yöntemi olarak kullanılabilirliğini araştırmaktı. İki yaklaşım geliştirildi: cihaz düzeyinde VPN tabanlı izleme ve evdeki tüm cihazları izleyen Raspberry Pi tabanlı sistem. İçerik veya kimlik bilgisi toplanmadı. Yaklaşık 200 genç erişkinlik büyük kohortta (bazıları iki aya kadar) izleme sürdürülebilir ve kabul edilebilirdi, katılımcılar düşük yük bildirdi; MCI'lı 5 ve MCI'sız 5 yaşlıyla pilot çalışma sürüyor. Yöntem, uzun süreli ve ölçeklenebilir davranış izleme için umut verici.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012141",
+  "journal": "alz",
+  "title": "Benchmarking trajectories of digital speech measures against brain atrophy pattern: A longitudinal study in at‐risk Alzheimer's disease",
+  "authors": "Qingyue Li, Stefanie Köhler, Louisa Schwed ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, dijital konuşma ölçütlerinin boylamsal seyrinin MRG ile ölçülen beyin atrofisi paternleriyle uyumunu incelemekti. PROSPECT-AD çalışmasında 198 katılımcının (sağlıklı kontrol, SCD, MCI) 15 aylık semantik sözel akıcılık ve sözel öğrenme testlerinden (1.099 değerlendirme) konuşma tabanlı bilişsel (SBC) skorlar türetildi ve 108 kişiden 624 MRG ile atrofi hızlarına bağlandı. SBC global, bellek ve işlem hızı skorlarındaki değişim hipokampüs, parahipokampus, bazal ön beyin ve amigdala atrofisiyle anlamlı ilişkiliydi (en güçlü: SBC bellek–bazal ön beyin, βstd = 0,12, p < 0,001). Konuşma ölçütleri atrofiye hızlı ve ölçeklenebilir vekil olabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012144",
+  "journal": "alz",
+  "title": "Detecting core features of dementia with lewy bodies using natural language processing",
+  "authors": "Christoph Mueller, Mohamed Heybe, Lucy Gibson ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, lewy cisimcikli demansın (DLB) dört çekirdek özelliğini (görsel varsanı, bilişsel dalgalanma, parkinsonizm, REM uyku davranış bozukluğu) klinik notlardan doğal dil işlemeyle (NLP) saptamaktı. South London and Maudsley NHS kayıtlarından 2008–2021 arasında AD veya DLB tanılı 14.329 hasta (617 DLB, 13.712 AD) incelendi. Dört özellik de DLB'de AD'den anlamlı daha sıktı. AD tanılı hastaların %5,7'si (783) ilk başvuruda, tüm kayıtlar dikkate alındığında %18,7'si (2.563) olası DLB ölçütlerini karşıladı; bu alt grup AD ile DLB arasında ara özellikler gösterdi (yetersiz tanı ve karma patoloji olabilir). NLP, DLB özelliklerini ölçekli biçimde saptayabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012147",
+  "journal": "alz",
+  "title": "Sedentary behaviour classification in older adults: Algorithm optimisation and validation for dementia research",
+  "authors": "Jenny L. Wales, Aoife Hampson, Chloe Hinchliffe ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, yaşlılarda sedanter davranış sınıflamasını akselerometre ve jiroskop verisini birleştirerek iyileştirmekti. Demansı olmayan 21 yaşlı (yaş 76,6±7,2) bel IMU'su (Axivity AX6) taktı; video kaydı referans alındı. Optimize edilen algoritma, oturma ve yatma için F1 %97,3–100, ayakta durma için %82,9 elde etti; yalnızca akselerometre algoritması oturma/yatmada %61,6–87,0 ve ayakta durmada %0 performans gösterdi. Videoyla uyum mükemmeldi. Yaklaşım demans araştırmalarında sedanter davranışın daha doğru ölçümüne olanak sağlayabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012154",
+  "journal": "alz",
+  "title": "Physical and psychosocial correlates of daily walking in people living with dementia: A cross‐sectional accelerometery study",
+  "authors": "Ríona Mc Ardle, Andrew Kingston, Jenny L. Wales ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, demanslı kişilerde günlük yürümenin hastalık, fiziksel ve psikososyal özelliklerle ilişkisini incelemekti. Kesitsel çalışmada 133 demanslı kişi bir hafta boyunca bel IMU'su (Axivity AX6) taktı ve karma etkili modellerle analiz edildi; ≥3 gün verisi olan 120 kişi (yaş 80±7, %62 erkek, MMSE 21±6, %64 AD) dahil edildi. Ortalama 221 adet ≥10 sn ve 14 adet ≥60 sn yürüyüş bölümü saptandı. ≥10 sn bölümler için erkek cinsiyet ve geniş sosyal ağ daha fazla; ileri yaş, düşük algılanan hareketlilik ve fazla bakım saati daha az yürüyüşle ilişkiliydi. Psikososyal ve fiziksel değiştirilebilir faktörler müdahale hedefi olabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012168",
+  "journal": "alz",
+  "title": "The Internet‐based conversational engagement trial (I‐CONECT)",
+  "authors": "Hiroko Dodge, Lisa Silbert, Liu Chen ve ark.",
+  "online": "2026-12-22",
+  "ozet": "I-CONECT, sosyal olarak izole yaşlılarda sık görüntülü sohbetin bilişe etkisini araştıran internet tabanlı RKÇ'dir; bu sunum yeni bulguları özetliyor. Deney grubu 6 ay haftada dört kez, sonra 6 ay haftada iki kez 30 dk video konuşması yaptı; kontrol grubu yalnızca haftalık telefon görüşmesi aldı. 75 yaş ve üzeri 186 izole yaşlı (86 normal biliş, 100 MCI) randomize edildi. MCI deney grubunda MoCA 6. ayda kontrole göre yaklaşık 2 puan arttı (Cohen d = 0,73). Ek olarak dorsal dikkat ağı bağlantısallığı arttı (p = 0,03), evden uzakta geçirilen süre (normal bilişte, p = 0,015) ve arkadaşlarla iletişim sıklığı (MCI'da, p = 0,001) arttı; sosyal memnuniyet iki grupta da düzeldi, gruplar arası fark yoktu.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012175",
+  "journal": "alz",
+  "title": "From activity to function: Combining wearable and environmental sensors provides new insights into peoples lived experience of dementia",
+  "authors": "Derek Hill, Wan‐Tai Au‐Yeung, Sarah Horn ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, giyilebilir ve çevresel sensörleri birleştiren, aynı evde yaşayanları da kapsayan düşük yüklü bir dijital sağlık platformunun demans yaşantısını anlamaya katkısını göstermekti. Bilek bandı sensörleri (ivmeölçer, jiroskop, basınç) çevre sensörleriyle (sıcaklık, nem, ışık, gürültü, hava kalitesi) birleştirildi; platform kontrollerde pilotlandı ve ABD'de EFFECT-AD pilotunda MCI, erken Lewy cisimcikli ve frontotemporal demanslı kişilerde uygulandı. Aynı evdeki bakım verenle eş zamanlı veri toplanarak uyku ve aktivite ev içi konuma, evden uzakta geçen zamana ve birlikte bulunmaya bağlanabildi; haftalık şarj kabul edilebilirdi. Yaklaşım demansta işlevsel değişimin bağlam içinde izlenmesine olanak veriyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012192",
+  "journal": "alz",
+  "title": "Area Alzheimer: Design, implementation and evaluation of a user‐centred digital platform for informal Alzheimer’s caregivers",
+  "authors": "Desiree Piromalli, Marta Iivirico, Laia Ortiz ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, Katalonya ve İspanya'daki gayriresmî Alzheimer bakım verenleri için kullanıcı merkezli dijital platform AreaAlzheimer'ı tasarlamak ve değerlendirmekti. Karma yöntemli, üç aşamalı çalışmada önce 210 kişilik anket ve 22 kişilik dört odak grup, sonra 147 bakım verenle içerik geliştirme ve doğrulama, son olarak 40 bakım verenle pilot prototip testi yapıldı. Bakım verenler pratik bilgi, bakım görevi yönetimi, iletişim rehberliği ve sağlık-sosyal hizmetlere erişim konusunda ihtiyaç bildirdi; pratik ve basit kaynakları tercih etti. Pilotta kullanılabilirlik yüksekti (SUS 74,3/100), kullanım niyeti güçlüydü (4,5/5); forum ve profil düzenleme daha az sezgiseldi.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012205",
+  "journal": "alz",
+  "title": "Ai‐empowered retinal imaging analysis for brain health assessment and management in real World settings",
+  "authors": "Yuan Cai, Yuen Tung Ng, Ying Hong Chan ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, fundus fotoğraflarının yapay zekâ analizi i-Cog Brain Health'in gerçek yaşam koşullarında erken semptomatik AD taramasındaki rolünü incelemekti. Toplum temelli programdan 831 bilişsel olarak sağlam kişi, bellek kliniklerinden PET ile amiloid pozitif 48 erken AD hastası (33 MCI, 15 hafif demans) ve 27 Parkinson hastası alındı. Pozitiflik oranı demans hastalarında %66,7, sağlam kişilerde %21,1, PD'de %7,4'tü (p < 0,001); pozitif sonuç olanlarda semptomatik AD riski 2,81 kat yüksekti. Pozitif sonuçlu sağlam kişiler daha yaşlı, MoCA-5 ve Beyin Sağlığı Skoru daha düşüktü. Yöntem hızlı ve ölçeklenebilir tarama aracı olabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012210",
+  "journal": "alz",
+  "title": "Clinical use cases and recommendations for use and development of remote digital cognitive assessments in AD ‐ insights from REMOTE‐AD",
+  "authors": "David Berron, Stefano Cappa, John Clarkson ve ark.",
+  "online": "2026-12-22",
+  "ozet": "REMOTE-AD, AB JPND destekli çok uluslu bir uzman grubudur; bu çalışma erken AD'de uzaktan ve denetimsiz dijital bilişsel değerlendirmelerin kullanım senaryolarını ve önerilerini sunan bir uzlaşı/rehber niteliğindedir. Yapılandırılmış tartışmalar ve çalıştaylarla üç klinik kullanım senaryosu belirlendi: kendi başlatılan değerlendirme (erken yardım arayışı), sağlık hizmeti tarafından başlatılan uzaktan değerlendirme (MCI tanısını destekleme) ve hastalık ilerlemesi ile tedavi yanıtının uzunlamasına izlenmesi. Üçünde de temel sorun, araştırmacı ve geliştiriciler için amaca uygun çözümlerin nasıl tasarlanıp değerlendirileceğine dair net kılavuz eksikliğiydi.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012222",
+  "journal": "alz",
+  "title": "EEG slowing predicts accelerated biological aging, dementia, and mortality in humans: A 20‐year mega‐analysis Of 15,734 individuals",
+  "authors": "Abidemi Otaiku, Gregory Scott, David Sharp",
+  "online": "2026-12-22",
+  "ozet": "Amaç, bilişsel olarak sağlam kişilerde EEG yavaşlamasının ileride demans ve hızlanmış biyolojik yaşlanmayı öngörüp öngörmediğini incelemekti. 14 çalışmadan 15.734 katılımcının (yaş 2–97) polisomnografi veya dinlenim EEG'sinden theta/alfa oranı (TAR) hesaplandı ve 20 yıla kadar izlendi. TAR yaşam boyu doğrusal olmayan biçimde değişti ve APOE4 doz artışıyla yükseldi; yüksek TAR bilişsel işlevin kötü olmasıyla ilişkiliydi ve demans, hızlanmış epigenetik yaşlanma, kırılganlık ve mortaliteyi öngördü; 8 yıllık TAR artışı da mortaliteyi bağımsız öngördü. Uyanıklık, REM ve NREM EEG'sinde sonuçlar benzerdi. EEG yavaşlaması demans taraması için ölçeklenebilir, girişimsel olmayan bir belirteç olabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012225",
+  "journal": "alz",
+  "title": "Digital cognitive testing assessment associates with expedited care in older adults",
+  "authors": "Darren Gitelman, Jennifer Mishos, Anna Kallal ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, birinci basamakta 65 yaş üstü hastalarda bilişsel taramayı artırmayı hedefleyen kalite iyileştirme girişiminde dijital bilişsel testin (BrainCheck) etkisini değerlendirmekti. Hekimlere dijital test, Epic sipariş şablonları, Project ECHO eğitimi gibi destekler sunuldu. BrainCheck değerlendirmesi, ilk semptom tanısı (R41.X) için 83,9 kat, MCI/demans tanısı (F01/02/03, G31/32) için 11,2 kat daha olasılıkla ilişkiliydi; ayrıca MRG ve laboratuvar istemleri, ilaç tedavileri ve uzmana yönlendirme olasılığı daha yüksekti. Dijital bilişsel test erken tanı, tetkik ve tedaviyi kolaylaştırabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012227",
+  "journal": "alz",
+  "title": "Speech and language markers in presymptomatic genetic frontotemporal dementia",
+  "authors": "Arabella Bouzigues, John Van Swieten, Lize Jiskoot ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, presemptomatik genetik frontotemporal demans (FTD) mutasyon taşıyıcılarında erken dijital konuşma ve dil değişikliklerini ve bunların genetik grup ile dile göre farklılığını belirlemekti. GENFI kohortundan 620 katılımcının (İngilizce, Felemenkçe, İspanyolca) serbest konuşma kayıtlarından NLP ile akustik ve dilsel özellikler çıkarıldı ve dokuz kategoride toplandı. Konuşma ve dil belirteçleri semptomatik öncesi aşamada taşıyıcıları kontrollerden ayırabildi; dile göre farklar vardı (ör. Felemenkçe ve İspanyolcada daha düşük sözcük zenginliği, İspanyolcada daha yüksek somutluk ve düşük perde). Yaş, cinsiyet ve eğitim etkileri çoğunlukla küçüktü. Genetik gruplara özgü farkların ayrıştırılması için daha fazla çalışma gerekiyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012229",
+  "journal": "alz",
+  "title": "Prevalent data leakage inflates performance of omics‐based disease prediction",
+  "authors": "Lijun An, the Global Neurodegenerative Proteomics Consortium(GNPC), Jacob W. Vogel",
+  "online": "2026-12-22",
+  "ozet": "Çalışma, omik verilerle hastalık öngörüsünde yaygın bir veri sızıntısı (data leakage) uygulamasının performansı şişirdiğini göstermeyi amaçladı. Simülasyonlar ve çok merkezli gerçek veriyle (GNPC) iki makine öğrenmesi boru hattı karşılaştırıldı: biyobelirteç seçiminin veri bölünmeden önce yapıldığı “sızıntılı” ve seçimin yalnızca eğitim verisinde yapıldığı “doğru” boru hattı. Merkez içi değerlendirmede sızıntılı yaklaşım AUC'yi yaklaşık %11 şişirdi; ancak dışarıda tutulan merkezlerde yaklaşık %10 daha düşük AUC verdi. Yazarlara göre veri sızıntısı merkez içi performansı şişirip merkezler arası genellenebilirliği bozuyor; yapay zekâ modellemesinde en iyi uygulamalara dikkat edilmeli.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012232",
+  "journal": "alz",
+  "title": "Automated connected speech classification in prodromal behavioural variant frontotemporal dementia",
+  "authors": "Olaiya A. Aro, Jackie M. Poos, Esther van den Berg ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, prodromal davranışsal varyant FTD'de (bvFTD) konuşma örneklerinden derin öğrenme modelleriyle otomatik sınıflama yapmaktı. Resim tanımlama görevinden bvFTD (n = 32), prodromal FTD (n = 40) ve kontrol (n = 76) transkriptleri elde edildi; ikisi Felemenkçe web verisiyle önceden eğitilmiş beş dil modeli yeniden eğitildi ve çok sınıflı ile ikili sınıflama yapıldı. Felemenkçe ön eğitimli modeller prodromal ve semptomatik FTD'yi güvenilir biçimde ayırdı, en küçük model de iyi performans gösterdi, Felemenkçe modeller İngilizce modellerden sürekli üstündü; çok sınıflı performans ikiliden düşüktü. Dile özgü ön eğitim önemli; presemptomatik evre ve boylamsal analizler sonraki hedefler.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012234",
+  "journal": "alz",
+  "title": "Global online narratives on driving and dementia: A large language model–based thematic analysis of perspectives from people living with dementia and caregivers",
+  "authors": "Daksh Hathi, Sol Morrissey, Shahab Alizadeh ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, demans ve araba kullanmaya ilişkin küresel çevrimiçi anlatıları büyük dil modeli (LLM) tabanlı tematik analizle incelemekti. Alzheimer's Society forumlarından 2022–2025 arasında 76.077 ana gönderi dahil edildi. Üç ana tema belirlendi; sürüşün bırakılması çoğu zaman tanıdan önce gecikmiş veya gayriresmî oluyor ve yüksek duygusal yük ve belirsizlik taşıyordu. Çevrimiçi anlatılar klinik değerlendirmelerde az temsil edilen duygusal, ilişkisel ve kimlikle ilgili boyutları gösteriyor; bu da kişi merkezli, bağlama duyarlı sürüş değerlendirmesi ve iletişimi gerektiriyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012236",
+  "journal": "alz",
+  "title": "Digital driving markers of cognitive function from multimodal naturalistic driving data: Preliminary findings from a canadian cohort",
+  "authors": "Ranuki Onara Hettiarachchige, Gary Naglie, Mark J. Rapoport ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, doğal sürüş verisinden elde edilen dijital sürüş belirteçlerinin bilişsel işlevle ilişkisini incelemekti. 8 hafta boyunca 28 yaşlı sürücüden (ort. yaş 74,18; 17 sağlıklı, 11 MCI) GPS ve IMU verisi toplandı; hız düzenlemesi, araç kontrolü, dönüş hızı ve fren olayları gibi özellikler sürüş maruziyetini hesaba katan çerçevede analiz edildi. Özellikler yolculuklar arasında yüksek içsel tekrarlanabilirlik gösterdi (split-half r = 0,72–0,92; ICC 0,71–0,93); keşifsel çok değişkenli modeller bilişsel işlevdeki varyansın ancak bir kısmını açıkladı. Pilot bulgular, doğal sürüşün bilişsel bozulma için dijital belirteç kaynağı olabileceğini düşündürüyor; daha büyük boylamsal doğrulama gerekli.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012245",
+  "journal": "alz",
+  "title": "Embedding new technology in primary care to improve outcomes for patients with dementia ‐ the UKDRI minder study in West London",
+  "authors": "Monica Branca Morim, Maria Rasulo, Gaia Frigerio ve ark.",
+  "online": "2026-12-22",
+  "ozet": "UKDRI Minder çalışması, Batı Londra'da birinci basamakta demanslı hastalarda yeni teknolojileri test eden bir kohorttur; 2021–2025 verileri sunuluyor. 70.000 kişilik bir birinci basamak ağında katılımcılar GP aracılığıyla alındı, her eve en fazla 15 akıllı ev sensörü (hareket, sıcaklık, hava kalitesi, fizyolojik veri) kuruldu ve makine öğrenmesiyle dijital belirteçler geliştirildi; ayrıca biyoörnekler (mikrobiyal ve inflamatuvar belirteçler) alındı. 658 bilişsel değerlendirme ve 61 MRG yapıldı; 44 katılımcı çalışmadan ayrıldı (12 bakım evi, 7 ölüm, 19 gönüllü çekilme, 6 diğer). Karmaşık demans bakım araştırmasının birinci basamakta yürütülebileceği gösterildi.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012268",
+  "journal": "alz",
+  "title": "Non‐invasive multi‐spectral fundus images accurately detect cognitive impairment in Alzheimer’s disease",
+  "authors": "Lili Fang, Yiying Wang, Anqi Li ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, çok spektrumlu fundus görüntülerinin AD'de bilişsel bozukluğu saptamadaki değerini incelemekti. Greater Bay Area Healthy Aging Brain Study'den 161 katılımcı (128 bilişsel sağlam, 33 bilişsel bozuk) bilişsel testler, plazma biyobelirteçleri (p-Tau217, Aβ42/40, GFAP, NfL; Simoa) ve 548/605 nm çok spektrumlu fundus görüntülemesinden geçti. Bilişsel bozukluk grubunda oksijen çıkarma oranı (OEF), direnç indeksi (RI) daha yüksek ve blowout skoru daha düşüktü. Bu göstergelerden türetilen Fundus Paneli, plazma p-Tau217, Aβ42/40, p-Tau217/Aβ42, GFAP ve NfL'den daha iyi ayırt edici güce sahipti. Retina görüntüleme bilişsel bozukluk için dijital biyobelirteç olabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012270",
+  "journal": "alz",
+  "title": "Evaluation of online cognitive tracking to the treatment of Alzheimer's patients receiving donepezil, memantine, and combination therapy",
+  "authors": "Nilgün Çınar, Meral Bozdemir, Elif Bayındır ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, donepezil, memantin ve kombinasyon tedavisi alan Alzheimer hastalarında çevrimiçi bilişsel izleme platformu Beynex'in etkisini değerlendirmekti. Faz 4 tek kör klinik çalışmaya üç ilaç grubundan 180 katılımcı alındı; üç vizit (başlangıç, ara, 6. ay) boyunca Beynex grubu sürekli bilişsel izleme ve geri bildirim aldı, kontrol grubu yalnızca standart ilaç tedavisi. Beynex kullanıcılarında MoCA ortalaması 16,9→17,5 yükseldi, ADAS-Cog 15,6→14,2 düştü; kullanmayanlarda gerileme vardı. Demans şiddeti de daha düşüktü (p = 0,010). İşlevsellik ve duygudurum büyük oranda stabildi; ilaca özgü etki veya etkileşim görülmedi.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012283",
+  "journal": "alz",
+  "title": "Task‐based speech recorded during neuropsychological testing accurately differentiates mild cognitive impairment",
+  "authors": "Francesca Marino, Deepika Boyina, Julia Peterson ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, nöropsikolojik test sırasında kaydedilen ses özelliklerinin MCI'yı ayırt edip etmediğini incelemekti. Boston University ADRC'den 300 katılımcının (MCI veya bilişsel sağlam) kayıtlarından openSMILE ComParE 2016 ile 6.373 akustik özellik çıkarıldı ve LASSO ile bileşik bir akustik skor oluşturuldu. Skorun her 0,1 birim artışı MCI olasılığını %19 artırdı (OR 1,19; %95 GA 1,12–1,26); skor MCI'yı AUC 0,80 (%95 GA 0,73–0,86) ile, demografik değişkenlerle AUC 0,82 ile ayırt etti. Dijital ses erken bilişsel değişimin potansiyel biyobelirteci; skorun dış kohortlarda doğrulanması gerekiyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012286",
+  "journal": "alz",
+  "title": "Communication bridge: Building a scalable, person‐centered model for goal‐based care in ADRD",
+  "authors": "Emily Rogalski, Ollie Fegter, Matthew Bona ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Communication Bridge (CB), primer progresif afazi (PPA) hastaları ve iletişim partnerleri için geliştirilmiş, dyadik, kişi merkezli, tele-sağlıkla sunulan bir müdahale programıdır; bu bildiri programın hedef başarı ölçeklemesini (Goal Attainment Scaling, GAS) vurgulayan ölçeklenebilir bir bakım modeli olarak sunuyor. Etkinlik, aşamalı randomize kontrollü çalışmalarla gösterilmişti; program pragmatik değerlendirme ve uygulamaya hazırlık aşamasında. GAS'ın, standart dil ölçümlerinin yakalayamadığı değişimi yansıtan sağlam bir kişi merkezli sonuç ölçütü olduğu belirtiliyor. Yazarlara göre GAS'ı yapılandırılmış müdahaleye dahil etmek ADRD bakımında uygulanabilir ve ölçeklenebilir bir yaklaşım; hedef belirleme sürmekte olan CB3 çalışması için optimize edildi.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012293",
+  "journal": "alz",
+  "title": "Bridging cultures and the digital divide: Culturally adapted engagement in advanced dementia care during COVID‐19",
+  "authors": "Nancy Brown, Chariklia Tziraki",
+  "online": "2026-12-22",
+  "ozet": "Amaç, ileri evre demanslı yaşlı göçmenlerde kültürel olarak uyarlanmış, Validasyon yöntemine dayalı sanal bir programın (Zoom) sosyal bağ ve duygusal iyilik hali üzerindeki uygulanabilirliğini ve ilişkisel etkisini incelemekti. Bakım verenleri de içeren psikososyal müdahale COVID-19 döneminde uygulandı; değerlendirme nitel idi. Kültürel yeterlilik ve ilişkisel uygulamaya dayandığında, ileri demanslı kişilerin dijital grup ortamında anlamlı biçimde katılım gösterebildiği bildirildi. Teknoloji bir engel yerine sosyal bağ aracı olarak çerçevelendi; uygulayıcı uzmanlığı, bakım veren eğitimi ve dijital erişim önemli bulundu.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012298",
+  "journal": "alz",
+  "title": "Refining cognitive health screening in primary care: Adoption and impact of two EMR‐linked tools",
+  "authors": "Darlene Floden, Olivia Hogue, Saket Saxena ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, birinci basamakta bilişsel taramayı artırmak için iki EMR bağlantılı aracın benimsenmesini ve etkisini değerlendirmekti: pasif risk hesaplayıcı ve evde tamamlanabilen otomatik tarama aracı BACH (bilişsel bozukluk, depresyon ve uyku sorunlarını tarar). 44 birinci basamak hekimi araçlar konusunda eğitildi ve kullanım isteğe bırakıldı. BACH vizitlerin %7,9'unda kullanıldı (benimsendiği düşünülüyor); bilişsel endikasyonlarda yeni tanı, reçete ve yönlendirme oranları müdahale döneminde iki katından fazla arttı (hem düşük hem yüksek riskli hastalarda); duygudurum ve uyku için de artış vardı. Ön veriler araçların klinik karar vermeyi anlamlı biçimde değiştirdiğini gösteriyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012300",
+  "journal": "alz",
+  "title": "Digital cognitive phenotyping identifies imminent risk in preclinical Alzheimer’s disease",
+  "authors": "Casey R. Vanderlip, Craig Stark",
+  "online": "2026-12-22",
+  "ozet": "Amaç, kısa öz-uygulamalı dijital bilişsel testin, preklinik AD'de yakın dönem bilişsel gerileme ve tau ilerlemesini öngören yüksek riskli bir fenotipi belirleyip belirleyemediğini incelemekti. A4 ve LEARN çalışmalarından 1.146 Aβ+ ve 538 Aβ− katılımcının (4,6 yıla kadar takip) altı bilgisayarlı görev performansı k-means kümelemesiyle fenotiplere ayrıldı. Aβ+ bilişsel olarak sağlam kişilerde yüksek riskli bir alt grup, daha hızlı neokortikal tau birikimi gösterdi; plazma pTau-217 ile dijital fenotip tamamlayıcıydı ve her ikisi de pozitif olanlarda anlamlı bilişsel gerileme için HR 4,40 (%95 GA 3,32–5,84) bulundu. Yaklaşım klinik çalışmalarda katılımcı seçimi ve izleme için prognostik duyarlılığı artırabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012307",
+  "journal": "alz",
+  "title": "Determinants Of subjective memory complaints among middle‐aged and older users of terrapino mobile application",
+  "authors": "Ross Andel, Maryam N. Niazi, Katerina Sheardova ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, 50 yaş üstü Terrapino mobil uygulaması kullanıcılarında öznel bellek yakınmalarının (SMC) belirleyicilerini incelemekti. Alzheimer Risk Değerlendirme anketini tamamlayan 7.580 demanssız yetişkinde SMC (8 evet/hayır madde; 0–1, 2–3, 4+) 17 faktörle sıralı lojistik regresyon ve gradient boosting ile analiz edildi. Yaş (OR 1,01), komorbidite (OR 1,08) ve horlama (OR 1,20) SMC olasılığını artırırken uyku sağlığı (OR 0,83), sigara (OR 0,83), zihinsel aktivite (OR 0,93) ve sağlıklı beslenme (OR 0,95) azalttı; işitme sorunları, algılanan stres ve depresyon en önemli öngörücülerdi (gradient boosting önem: %12,9, %10,7, %9,2). Duyusal sağlık ve psikolojik iyilik hali SMC'nin ana belirleyicileri.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012327",
+  "journal": "alz",
+  "title": "Evaluating automatic speech recognition systems for dementia speech: A multi‐metric approach",
+  "authors": "Thayabaran Kathiresan, Oliver Smith, Loretta Gasparini ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, demans konuşmasında modern otomatik konuşma tanıma (ASR) sistemlerinin performansını çok ölçütlü bir yaklaşımla değerlendirmekti. Ticari ve açık kaynaklı sekiz ASR sistemi, demanslı yetişkinlerin ve yaşıt sağlıklı yaşlıların spontan konuşma örneklerinde sözcük doğruluğu (WER), dilbilgisel doğruluk (POS-sqWER) ve diğer ölçütlerle değerlendirildi. WER ve POS-sqWER'in yakalamadığı etikete özgü dilbilgisel bozulmalar saptandı; kekeleme saptama doğruluğu tüm sistemlerde düşüktü (CrisperWhisper demans konuşmasında en iyi ama mutlak doğruluğu sınırlıydı). Yalnızca WER'e dayalı değerlendirme klinik olarak önemli sözdizimsel ve anlamsal hataları gizleyebilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012329",
+  "journal": "alz",
+  "title": "Inferring speech dynamics from encrypted network traffic for early Alzheimer’s detection",
+  "authors": "Rameen Mahmood, Gloria Xin, Danny Yuxing Huang",
+  "online": "2026-12-22",
+  "ozet": "Amaç, şifreli internet trafiğinden ses kaydı almadan konuşma dinamiklerinin çıkarılıp çıkarılamayacağını göstermekti; hedef erken AD tespitinde pasif, gizliliği koruyan bir izleme yöntemi geliştirmek. Daha önce gösterilen düşük maliyetli, cihazdan bağımsız, sürekli açık pasif ağ trafiği izleme sistemi genişletildi. Konuşmayla ilgili davranışsal dinamiklerin, ses veya içerik yakalanmadan günlük internet trafiğinin zamansal yapısından çıkarılabildiği (ör. WhatsApp sesli arama deneyi) bildirildi. Yaklaşım, bilişsel sağlığın bireyler-içi izlenmesi için ölçeklenebilir ve gizliliği koruyan bir dijital biyobelirteç olarak konumlanıyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012378",
+  "journal": "alz",
+  "title": "Remote speech‐based digital cognitive markers capture longitudinal change beyond standard clinical measures",
+  "authors": "Zampeta‐Sofia Alexopoulou, Louisa Schwed, Johannes Tröger ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, uzaktan telefon tabanlı konuşma değerlendirmesinden türetilen bilişsel kompozit (SB-C) ve alan skorlarının (bellek, yürütücü işlev, işlem hızı), standart kağıt-kalem ölçümlerine kıyasla boylamsal değişimi yakalamasını incelemekti. PROSPECT-AD içinde DELCODE/DESCRIBE kohortlarından (başlangıçta 29 sağlıklı, 112 SCD, 67 MCI) katılımcılar 15 ay boyunca üç ayda bir otomatik konuşma değerlendirmesi, başlangıç ve 12. ayda klinik değerlendirme yaptı. SB-C, klinik ölçümlerin daha tutarsız yakaladığı boylamsal dinamikleri, özellikle az bozulmuş bireylerde erken düzelmeyi yakaladı; klinik ölçümlerde etki büyüklükleri küçüktü. Konuşma tabanlı değerlendirme erken evrede hızlı ve sık izleme için duyarlı, düşük yüklü bir araç olabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012381",
+  "journal": "alz",
+  "title": "Longitudinal speech‐based cognitive trajectories of CSF Biomarker‐positive versus Biomarker‐negative individuals",
+  "authors": "Zampeta‐Sofia Alexopoulou, Louisa Schwed, Johannes Tröger ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, konuşma tabanlı bilişsel kompozit (SB-C) ve alan skorlarının BOS biyobelirteç pozitif ve negatif bireylerde farklı boylamsal seyirleri yakalayıp yakalamadığını incelemekti. PROSPECT-AD'de DELCODE/DESCRIBE'dan BOS biyobelirteci (Aβ42, Aβ42/40, P-tau181, T-tau, Aβ42/P-tau181) olan 12 sağlıklı, 51 SCD ve 33 MCI katılımcı 15 ay boyunca otomatik uzaktan konuşma değerlendirmesi yaptı. SB-C, BOS biyobelirteç durumuna göre boylamsal farklılıklar gösterdi; iyileşme yalnızca biyobelirteç negatif bireylerde görüldü (öğrenme/uygulama kazanımı olabilir), Aβ42/40'ta etkiler sınırdaydı. Örneklem küçük ve BOS-konuşma arasında zaman farkı vardı. Konuşma belirteçleri biyobelirteç temelli sınıflamayı tamamlayabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012409",
+  "journal": "alz",
+  "title": "Unobtrusive longitudinal monitoring reveals sleep and heart rate alternations associated with amyloid pathology",
+  "authors": "Yu‐Hung Cheng, Jennifer Marcoe, Nora Mattek ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, amiloid PET ile tanımlanan patolojiye göre yaşlılarda uyku mimarisi, gece davranışları ve kalp/solunum hızı örüntülerindeki boylamsal değişimleri incelemekti. 98 katılımcının (ort. yaş 77,73; %66 kadın; amiloid pozitif n = 48) evinde elektronik yatak matı (Emfit QS) ile uyku ve gece kalp hızı verisi toplandı. Aβ+ katılımcılarda ortalama kalp hızı arttı (β = 8,5×10⁻³; p = 0,015), uyku iyileşme oranı azaldı (p = 0,012), düşük frekanslı kalp hızı değişkenliği azaldı (p = 0,0001) ve solunum hızı düştü (p = 0,002); uyanma, yataktan çıkış ve uykudan sonra uyanıklık Aβ durumuyla ilişkisizdi. Sürekli, yük getirmeyen izleme preklinik AD'de erken tespit için kullanılabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012420",
+  "journal": "alz",
+  "title": "Caregiver connect: A dementia‐specific mobile application to reduce stress and improve care coordination among unpaid caregivers",
+  "authors": "Arshia Khan, Maggie Beach",
+  "online": "2026-12-22",
+  "ozet": "Amaç, demansa özgü bir mobil uygulamanın (Caregiver Connect) gayriresmî bakım verenlerde stresi azaltıp bakım koordinasyonunu iyileştirip iyileştirmediğini incelemekti. Flutter ve Firebase ile geliştirilen uygulama ortak zamanlama, ilaç uygulama kaydı, günlük bakım takibi, bakım veren iletişimi ve kaynak merkezi içeriyordu. Demanslı kişilerin 12 gayriresmî bakım vereninde iki haftalık ön-son test saha çalışması yapıldı. Katılımcılar tek kaynakta düzen, ilaç yönetiminde güven artışı ve bilişsel/duygusal yükte azalma bildirdi; zorluklar arasında teknolojiye az alışkın kişiler için öğrenme eğrisi ve kriz anlarında kullanım güçlüğü vardı. Bu pilot, uygulamanın stresi azaltabileceğine dair ön kanıt sunuyor; daha büyük ve uzun çalışmalar gerekli.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012421",
+  "journal": "alz",
+  "title": "Distinguishing Alzheimer's disease from frontotemporal and lewy body dementia using naturalistic speech",
+  "authors": "Peter S. Pressman, Francesca Dino, Chelsea Chandler ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, doğal klinik konuşmanın akustik ve dilsel özellikleriyle AD spektrumunun FTD ve Lewy cisimcikli demans gibi AD dışı demanslardan ayrılıp ayrılamayacağını incelemekti. ASCEND veri tabanından 448 hasta (337 AD spektrumu, 111 AD dışı) alındı; kayıtlar Grandfather Passage okuma, resim tanımlama ve spontan konuşmayı içeriyordu. AD ve AD dışı ayrımında resim tanımlama AUC 0,70–0,71, spontan konuşma 0,68–0,70, Grandfather Passage 0,69 ve birleşik akustik özellikler 0,71 buldu; bağımsız iki özellik seti benzer performans verdi. Doğal konuşma biyobelirteçleri ayrımı olasılıkla destekliyor; tarama ve uzmana yönlendirme için potansiyel taşıyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012442",
+  "journal": "alz",
+  "title": "Mobile cognitive assessment is associated with structural integrity and classifies disease severity commensurately with imaging tools",
+  "authors": "Ashley Heywood, Amy Wolf, Yann Cobigo ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, mobil bilişsel değerlendirmenin beyaz cevher yapısal bütünlüğüyle ilişkisini ve hastalık şiddetini görüntüleme kadar sınıflayıp sınıflayamadığını incelemekti. UCSF Hafıza ve Yaşlanma Merkezi'nden 89 katılımcı (bilişsel normal %42,7, FTD sendromları %34,8, Alzheimer demansı %4,5, diğer %18,0) Stroop ve Flanker görevlerini yaptı. İki görev yapısal ölçütlerle (ör. temporal ve korpus kallosum; Flanker adj-R² = 0,28) ilişkiliydi; Stroop (AUC 0,83) ve Flanker (AUC 0,84) bilişsel normali semptomatik bireylerden ayırmada görüntülemeyle (frontal hacim AUC 0,83; frontal MD AUC 0,70) benzer doğruluk gösterdi; hafif davranışsal bozukluğa karşı da AUC 0,76 ve 0,79. Uzaktan bilişsel değerlendirme mikroyapısal bütünlüğü yansıtabiliyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012447",
+  "journal": "alz",
+  "title": "Digital Biomarkers of physical activity enable longitudinal measurement of disease in progressive supranuclear palsy",
+  "authors": "Anne‐Marie A. Wills, Ram Kinker Mishra, Ilkay Yildiz Potter ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, giyilebilir sensörle ölçülen fiziksel aktivite ölçütlerinin progresif supranükleer paralizi (PSP) hastalık aktivitesini 12 ay boyunca yansıtıp yansıtmadığını incelemekti. PSP-Richardson sendromlu 27 katılımcı 12 aya kadar başlangıç, 3, 6, 9 ve 12. aylarda değerlendirildi ve vizit sonrası pendant tipi sensör (PAMSys) taktı. Adım süresi değişkenliği PSPRS toplam skoru (r = 0,438, p = 0,001), motor-CBFS skoru (r = 0,387, p = 0,003) ve PSP-QoL toplam skoru (r = 0,281, p = 0,04) ile ilişkiliydi ve 12 ay boyunca tutarlı değişim gösterdi. Giyilebilir dijital belirteçler PSP'de hastalık ilerlemesini izlemek için duyarlı olabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012450",
+  "journal": "alz",
+  "title": "Naturalistic GPS‐based analysis of driving speed in dementia",
+  "authors": "Ben Au‐Yeung, Abhirup Ghosh, Mizanur Khondoker ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, doğal GPS verisiyle bilişsel bozukluğu olanlarda sürüş hızını incelemekti. Haftalık araç kullanan ≥65 yaşındaki 85 Birleşik Krallık sürücüsünün (bilişsel normal ve bozuk) arabalarına iki hafta GPS takip cihazı takıldı. MCI veya AD'li kişiler ≤40 mph yollarda 1–3 mph daha yavaş, ≥50 mph yollarda daha hızlı sürdü; fark yalnızca belirli hız sınırlarında anlamlıydı (≤20 mph: 3,36 mph daha yavaş; 50 mph: 3,03 mph ve 60 mph: 2,55 mph daha hızlı). Çevresel değişkenler hızla ilişkiliydi, demografik değişkenler değildi. Yazarlar bunu karmaşık düşük hızlı kentsel ortamlarda bilişsel aşırı yüklenme ve basit yüksek hızlı ortamlarda inhibisyon eksikliği ile ilişkilendiriyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012490",
+  "journal": "alz",
+  "title": "Machine learning‐enhanced dementia risk score for modifiable risk factors in Egypt",
+  "authors": "Shimaa Adel Heikal, Abdulrahman Shoaib, Mohamed Salama",
+  "online": "2026-12-22",
+  "ozet": "Amaç, Mısır'a özgü demans risk tahmin modeli geliştirmekti. Mısır Demans Ağı kayıt sisteminden 535 katılımcıda iki lojistik regresyon modeli kuruldu: demans varlığı (MMSE <24 vs ≥24) ve demans şiddeti (MMSE <18 vs ≥18); yedi risk faktörü (yaş, cinsiyet, BKİ, sigara, hipertansiyon, diyabet, kolesterol) kullanıldı, eksik veri gradient boosting ile dolduruldu ve katsayılar CAIDE yöntemiyle puana çevrildi. Model 1 eğitim setinde AUC 0,705 elde etti; şiddet modeli test setinde zayıf kaldı (AUC 0,543, doğruluk 0,522). Vasküler ve yaşam tarzı faktörleri demans varlığını ayırt etmede daha bilgilendirici; düşük kaynaklı ortamlarda tarama için pratik bir skor sunuluyor, prospektif doğrulama gerekli.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012497",
+  "journal": "alz",
+  "title": "Mining routine health records to detect and subtype Alzheimer's disease and related dementias",
+  "authors": "Nicolás Aparicio, Carlos E. Ramírez Martínez, Paola Ruiz Puentes ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, rutin sağlık kayıtlarından AD ve ilişkili demansların saptanması ve alt tiplendirilmesiydi. MIMIC-IV v3.1 veri tabanında hastane kayıtlarındaki ICD kodlarına dayalı üç düzeyli hiyerarşik makine öğrenmesi çerçevesi kuruldu (kontrol-bilişsel bozuk, MCI-demans, demans alt tipleri: Alzheimer, frontotemporal, vasküler, diğer); dört EHR modalitesinden hasta düzeyinde özellikler çıkarıldı. Tüm modaliteleri birleştiren modeller tek modaliteli modellerden daha iyi performans gösterdi ve alt tip ayrımını iyileştirdi; ilaç durumu (özellikle nörolojik farmasötik kategoriler) belirgindi. Rutin yatış verisi, özel bilişsel test gerektirmeden ölçeklenebilir tarama ve alt tip ayrımı için kullanılabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012509",
+  "journal": "alz",
+  "title": "Automatic speech and language indicators of mild cognitive impairment in a low‐resource peruvian population",
+  "authors": "Gonzalo N. Pérez, Ivan Caro, Marysol Alcocer‐Castro ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, Latin popülasyonlarda az incelenen konuşma ve dil belirteçleriyle MCI saptanmasını Peru'da araştırmaktı. 59 anadili İspanyolca Perulu (30 MCI, 29 bilişsel sağlam) TELL uygulamasıyla üç istemli (hikâye yeniden anlatma, resim tanımlama, video anlatımı) ve iki istemsiz görev yaptı; 22'şer kişi model geliştirmeye, 15 kişi bağımsız teste ayrıldı. Yürütücü yönden zorlayıcı, istemli görevler MCI saptamasını optimize etti ve görülmemiş bireylere genellendi; ortalama duraklama süresi, konuşma hızı ve çekirdek olmayan bağımlılık sayıları önemliydi; video anlatımındaki duraklama süresi parietal, frontal ve oksipital kortikal incelmeyle ilişkiliydi. Kısa konuşma tabanlı tarama protokolleri kaynak kısıtlı ortamlarda kullanılabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012514",
+  "journal": "alz",
+  "title": "Automated extraction of subjective cognitive decline from clinical notes in atrial fibrillation patients using large language models",
+  "authors": "Meghan Turchioe, Afra Shamnath, Marykay Pavol ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, atriyal fibrilasyonlu (AF) hastaların klinik notlarından öznel bilişsel gerilemeyi (SCD) çıkaran bir NLP boru hattı geliştirip doğrulamaktı. NewYork-Presbyterian'da 2011–2022 arasında AF tanılı hastaların EHR'leri incelendi; SCD terimleri sözlüğü kullanıldı. Hastaların ortalama yaşı 76,1±14,6, %47'si kadındı; AF sonrası 620 hastada (%24,3) ortalama 3,0±3,2 yıl sonra ADRD kodu vardı. Test setinde (220 not) zor örneklerle zenginleştirilmiş few-shot LLM yaklaşımı %86,9 kesinlik, %90,9 duyarlılık ve %94,7 F-skoruna ulaştı. LLM'ler SCD'yi klinik notlardan doğru çıkarabilir; AF popülasyonlarında erken ADRD tespitine katkı sağlayabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012515",
+  "journal": "alz",
+  "title": "Speech changes in depression and differential effects across depression dimensions in ADRC participants: An update",
+  "authors": "Carolyn W. Zhu, Nadia Ramsingh, Sunghye Cho ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, Mount Sinai ADRC katılımcılarında konuşma belirteçleri ile kendi bildirilen depresyon boyutları (disfori, apati, anksiyete, umutsuzluk, öznel bellek yakınması) arasındaki ilişkiyi bilişsel spektrum boyunca incelemekti. 209 katılımcı (108 sağlıklı, 57 MCI, 44 ADRD) nötr, olumsuz ve olumlu temalı resim tanımlama görevi yaptı. Apati ve anksiyete akıcı olmayan konuşmayla ilişkiliydi (ör. apati yüksek olanlarda olumsuz uyaranda daha uzun duraklamalar, p < 0,01); disfori yüksek olanlar duygusal uyaranlara karşı daha hızlı konuştu (olumlu p < 0,01, olumsuz p < 0,001). Subklinik düzeydekiler dahil depresif belirtiler konuşma değişikliğiyle ilişkiliydi; konuşma, bilişsel ve nöropsikiyatrik belirtiler için girişimsel olmayan bir araç olabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012519",
+  "journal": "alz",
+  "title": "Beyond cognitive tests: Domain‐wise ablation for interpretable prediction of dementia screening scores in aging cohorts",
+  "authors": "Juanita Puentes, Daniel Crovo, Nestor F. Gonzalez Garcia ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, sosyal ve yapısal alanların (iş geçmişi, aile yapısı) AD/ADRD ile ilgili riski bağımsız yakalayıp yakalamadığını incelemekti. Meksika Sağlık ve Yaşlanma Çalışması (MHAS) ve Mex-Cog verisiyle tablo halindeki anket verisinden MMSE ve CSI-D skorlarını öngörmek için BERT tabanlı model eğitildi; alan çıkarma (ablation) analizleri yapıldı. Dikkat ağırlığı ile öngörücü yarar ayrıştı: çok dikkat edilen alanlar bilgilendirici olmayabilir, düşük dikkatli alanlar sinyal taşıyabilir. İş yaşamı gidişi, emeklilik zamanı ve hane kompozisyonu gibi geleneksel olmayan alanlar bilişsel risk için vekil olabilir; bulgular kaynak kısıtlı ortamlarda ölçeklenebilir tarama için veri entegrasyonunu destekliyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012520",
+  "journal": "alz",
+  "title": "AhaTM: Agentic harmonization assistant",
+  "authors": "Paola Ruiz Puentes, Camilo Perez, Nicolás Aparicio ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, AD araştırmasında kohortlar arası veri uyumlaştırmasını hızlandıran çok ajanlı bir sistem olan Agentic Harmonization Assistant (ahaTM) tanıtmaktı. Sistem, bağlam içi öğrenmeyle çalışan birden çok büyük dil modeliyle; profil çıkarma, planlama, yürütme ve doğrulama aşamalarından oluşuyor. Dönüşümlerin doğruluğu, yürütülmesi, değişken onay/ret gerekçelerinin güvenilirliği ve uyumlaştırılmış veri kümesinin kalitesi değerlendirildi. Yazarlar ahaTM'nin küresel kohortlarda AD verisini uyumlaştırmak için güçlü ve ölçeklenebilir bir çözüm olduğunu belirtiyor; model ince ayar ve ek modalitelerle geliştirilmeye devam edecek.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012529",
+  "journal": "alz",
+  "title": "Remote and unsupervised smartphone‐based memory assessments detect subtle longitudinal change in preclinical Alzheimer’s disease",
+  "authors": "Sarah Polk, Lindsay Clark, Robert Perneczky ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, akıllı telefon tabanlı uzaktan ve denetimsiz epizodik bellek görevlerinin amiloid-β (Aβ) durumuna göre tabakalanmış, bilişsel olarak sağlam (CU) ve SCD'li yaşlılarda ince boylamsal değişimi saptayıp saptamadığını incelemekti. 175 kişide (ort. yaş 70,2±6,6; %65 kadın) üç görsel bellek görevi (nesne ve sahne mnemonik ayrımı, ilişkisel bellek, karmaşık sahne tanıma) bir yıla kadar (iki) haftalık uygulandı. Aβ+ bireylerde zamanla gerileme görülürken Aβ− bireyler stabildi (b = 0,15, p = 0,048); bir yıllık sahne belleği kesinliği değişimi sekiz yıllık bilişsel kompozit değişimiyle ilişkiliydi (r = −0,34, p < 0,001). Medial temporal lob ağlarına dayalı görevler preklinik AD'de kısa dönem gerilemeye duyarlı.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012540",
+  "journal": "alz",
+  "title": "Refer‐MCI: Enriching referrals of patients to memory clinics for mild cognitive impairment (MCI)",
+  "authors": "Emrah Düzel, Jochen René Thyrian, Vanessa Kurth ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Refer-MCI, MCI şüphesi olan hastaların bellek kliniklerine yönlendirilmesini ve uzaktan dijital bilişsel değerlendirmenin yönlendirmeleri iyileştirip iyileştirmediğini değerlendiren bir çalışma protokolü/ön rapordur. Almanya'da birinci basamakta MCI sendromlu hastaların %10'undan azı saptanıyor; çalışma, ofis tabanlı uzmanların (nörolog/psikiyatrist) yönlendirme kararlarını ve DZNE/Alman Bellek Klinikleri Ağı'na bağlı kliniklere yönlendirmeyi inceliyor. Ocak 2026 itibarıyla 18 hasta aktif olarak çalışmaya alınmış; muayenehaneler kapasite kısıtı ve MCI için sınırlı randevu bildiriyor, birinci basamaktan yönlendirmeler çoğunlukla daha ileri olgulardan oluşuyor. Standart bellek kliniği testleri ve p-tau217 ile yönlendirilenlerde AD ilişkili MCI oranı tahmin edilecek.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012549",
+  "journal": "alz",
+  "title": "A brief telephone memory test for efficient cognitive screening in dementia research",
+  "authors": "Shane Fernandez, Shannon Risacher, Frederick W. Unverzagt ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, kısa telefon tabanlı kelime hatırlama testini yüz yüze uygulanan Rey Sözel Öğrenme Testi (RAVLT) ile bilişsel sağlam (CU), MCI ve AD ayrımı açısından karşılaştırmaktı. Indiana ADRC'den 199 katılımcının (90 CU, 72 MCI, 37 AD) tarama ve başlangıç verisi analiz edildi. Telefon kelime hatırlama testi, AD ve CU ayrımında RAVLT ile benzer performans gösterdi (AUC 0,93 ve 0,94; DeLong p = 0,67); CU-MCI ayrımı AD'ye göre daha düşük doğruluktaydı. Telefon tabanlı tarama demans araştırmasında katılımcı seçimini önceliklendirmek için yararlı olabilir; erken bozulmayı ayırt etmek hâlâ zor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012552",
+  "journal": "alz",
+  "title": "AI enabled conversational agent for history taking in Alzheimer’s disease and related dementias (ADRD): A pilot study",
+  "authors": "Andrew Breithaupt, Arin Nelson, James Finch ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, ADRD için yaklaşık 70 semptomu sistematik biçimde sorgulayan, büyük dil modeli (LLM) destekli sesli bir konuşma ajanının öykü almadaki performansını pilot çalışmada değerlendirmekti. Ajan ile klinisyen öyküleri karşılaştırıldı; ajan görüşmeleri 60 dk (IQR 39–76), klinisyen öyküsü 23 dk (IQR 17–31) sürdü. Hastalar ajana daha uzun yanıt verdi (ortalama 30 vs 18 kelime/ifade), belirsizlik oranları benzerdi (%14,3 vs %20,0; p = 0,12) ve memnuniyet yüksekti (%89 olumlu). LLM'in ürettiği 29 şimdiki hastalık öyküsü özeti uzlaşı etiketleriyle %90 doğrudan uyumluydu ve uydurma içermiyordu. LLM tabanlı ajanlar klinisyene yapılandırılmış bir ön yüz olarak yardımcı olabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012554",
+  "journal": "alz",
+  "title": "GPS‐derived mobility phenotypes and cognitive function in older adults",
+  "authors": "Jinshil Hyun, Charles B. Hall, Jiangyao Zhu ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, GPS ile türetilen hareketlilik fenotiplerinin yaşlılarda bilişsel işlevle ilişkisini incelemekti. Einstein Aging Study'ye katılan Bronx'tan 112 yaşlıda GPS hareketlilik ölçütleri standart nöropsikolojik değerlendirmeyle ilişkilendirildi. Daha fazla zaman evin dışında geçirme ve daha çeşitli konumları ziyaret etme, daha az rutin (günler arası daha değişken) hareketlilik örüntüleri daha iyi yürütücü işlev ve epizodik bellekle ilişkiliydi; ilişkiler yürütücü işlev ve bellek için daha güçlüydü. GPS hareketlilik fenotipleri bilişsel yaşlanmayla ilişkili bireysel farkları yakalayabilir; yönlülük için daha büyük boylamsal çalışmalar gerekli.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012555",
+  "journal": "alz",
+  "title": "Novel plasma biomarkers track cognitive performance using digital testing",
+  "authors": "Sofia Toniolo, Sijia Zhao, Manoussos J. Broulidakis ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, geniş bir plazma biyobelirteç dizisinin dijital bilişsel test performansını izlemedeki değerini incelemekti. Pek çok biyobelirteç kullanıldı; bilinen belirteçler (pTau217, NEFL, GFAP, MAPT, pTau181, pTau231, IL-6R) kötü performansla, yeni belirteçler PRDX6, IL-6 ve VEGFD hafif koruyucu etkiyle ilişkiliydi. Uzun süreli bellek ölçütleri ACHE ve pTau217 düzeylerini en iyi öngören ölçütlerdi; ACHE düzeyleri tüm bilişsel alanlarla öngörüldü ve AD demansı olanlarda, özellikle asetilkolinesteraz inhibitörü kullananlarda kontrole göre yüksekti (pTau217'de bu yoktu). Daha geniş plazma belirteç dizisi bilişsel performansı öngörmede yararlı; ACHE umut vadediyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012573",
+  "journal": "alz",
+  "title": "Using AI for fall prevention among older adults with cognitive impairment",
+  "authors": "George Demiris, Liming Huang, Sean Harrison ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, bilişsel bozukluğu olan yaşlılarda ev içi sensörlerden türetilen yapay zekâ tabanlı fonksiyonel hareketlilik ve yürüyüş değişimlerinin, performansa dayalı klinik değerlendirmeyle karşılaştırılmasıydı (düşme önleme). Emeklilik topluluklarında yaşayan 75 MCI'lı yaşlı alındı; Timed Up and Go (TUG) süresi yapay zekâ ile sürekli ve klinik uzmanla başlangıç, 3, 6, 9 ve 12. aylarda hesaplandı. Yapay zekâ ve performansa dayalı TUG arasında güçlü pozitif korelasyon (r = 0,636, %95 GA 0,383–0,871), adım süresi ile klinik TUG arasında orta düzeyde korelasyon (r = 0,448) vardı. Sürekli evde izleme klinik olarak anlamlı hareketlilik göstergelerini yakalayabilir ve proaktif müdahaleyi kolaylaştırabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012609",
+  "journal": "alz",
+  "title": "The invisibility Gap: An AI‐driven triage framework to operationalize Brazil's National dementia Law",
+  "authors": "Raissa Vidotti Cavagnini",
+  "online": "2026-12-22",
+  "ozet": "Amaç, Brezilya'nın 14.878/2024 sayılı Ulusal Demans Yasası'nın uygulanabilirliğini nüfus düzeyi verilerle sorgulamak ve dijital öncelikli bir model önermekti. Ülke çapında coğrafi ve iş gücü analizi yapıldı. Mevcut kaynakların yasal yükümlülüğü karşılayamadığı, uzman eğitim hızıyla açığın kapanmasının onlarca yıl alacağı ve uzmanların %55,4'ünün Güneydoğu'da toplandığı, Kuzey bölgesinin “tıbbi çöl” olduğu bildirildi. Yazarlar yasanın mevcut analog altyapıyla işletilemeyeceğini belirtiyor ve kıt uzman kaynaklarını önceliklendiren yapay zekâ destekli dijital triyaj çerçevesi öneriyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012614",
+  "journal": "alz",
+  "title": "Longitudinal gaze‐speech cognitive decline Biomarkers from oral reading",
+  "authors": "Amir Laghai, Bruce Wallace, Kathleen Fraser ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, sesli okumada göz hareketi ve konuşmadan elde edilen boylamsal okuma davranışı ölçütlerinin bilişsel gerilemeyi (CD) sağlıklı kontrollerden (HC) ayırıp ayırmadığını incelemekti. Tekrarlayan vizitlerde bilişsel gerilemesi olanlarda daha sıralı, kelime kelime görsel okuma ve daha sıkı göz-konuşma senkronizasyonu (bakış-konuşma eşleşme hatası ölçütlerinde azalma) görüldü; HC'de anlamlı eğilim yoktu ve CD-HC eğim farkları anlamlıydı, bu da basit uygulama etkisinden çok CD'ye özgü değişimi düşündürüyor. Kısa, doğal bir sesli okuma görevi bilişsel gerileme için yorumlanabilir boylamsal biyobelirteçler sağlayabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012620",
+  "journal": "alz",
+  "title": "Cognitive coach or irritating intruder? Acceptability of a Co‐designed reablement program delivered via digital voice assistants",
+  "authors": "Tracy C. Yiannis, Helen Macpherson, David Scott ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, demans veya MCI'lı yaşlılar için dijital sesli asistanlarla (DVA) sunulan, birlikte tasarlanmış kişiselleştirilmiş bilişsel rehabilitasyon programı VOICE-COG'un kabul edilebilirliğini incelemekti. Program ilaç uyumu, kitap ve müzikle gevşeme ve topluluk etkinliklerine katılımda güven artışı gibi yararlar sağladı; ilk kurulum, eğitim ve sürekli teknik destek uygulamayı kolaylaştıran etkenlerdi, evin dışındaki yetişkin çocuklar uzaktan destek verebiliyordu. VOICE-COG erken evre demans veya MCI'lı bazı yaşlılar için kabul edilebilirdi; benimseme ve katılımı etkileyen etkenlerin doğrulanması için daha büyük çalışmalar ve kullanılabilirlik iyileştirmeleri gerekiyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012624",
+  "journal": "alz",
+  "title": "COMPADRE‐CART study: Room transitions and daily steps association with cognitive performance in Hispanic/Latinx older adults",
+  "authors": "Vanessa M. Young, Daniel MacCarthy, Chen‐Pin Wang ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, COMPADRE-CART çalışmasında Hispanik/Latin kökenli yaşlılarda pasif ev izleme teknolojisiyle ölçülen fiziksel, bilişsel ve sosyal aktivitenin biliş ile ilişkisini incelemekti. Daha fazla günlük adım ve fiziksel aktivite, yaşlanma ve nörodejenerasyona duyarlı bilişsel alanlarda daha iyi performansla ilişkiliydi; evin dışında daha fazla zaman geçirmek ise daha kötü epizodik bellekle ilişkiliydi (görev tamamlama süresini uzatan ince işlevsel gerilemeleri yansıtıyor olabilir). Pasif izleme teknolojileri bilişsel sağlıkla bağlantılı anlamlı aktivite örüntülerini yakalayabilir; boylamsal analizler gerilemeyi öngörüp öngörmediklerini inceleyecek.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012628",
+  "journal": "alz",
+  "title": "Dementia inclusion through virtual empathy training: A multinational VR intervention for dementia awareness",
+  "authors": "Raluca Sfetcu, Markus Garschall, Bouke David de Jong‐Bambagioni ve ark.",
+  "online": "2026-12-22",
+  "ozet": "DIVE, demansa ilişkin damgalanmayı azaltmak için sürükleyici 360° sanal gerçeklik (VR) ile duyusal ve bilişsel deneyimleri simüle eden çok uluslu bir empati eğitimi projesidir (protokol/tanıtım yazısı). Değerlendirme demans bilgisi, Demans Tutumları Ölçeği (DAS) ve Sistem Kullanılabilirlik Ölçeği (SUS) gibi ölçeklerle yapılacak; proje, katılımcılarda demans bilgisi ve empati skorlarında en az %15 ortalama iyileşme hedefliyor ve karmaşık etkileşimleri yönetmede güven artışı ile kamusal alanlarda damgalanmada azalma bekleniyor. Sonuçlar henüz bildirilmemiş, beklenen çıktılar sunulmuş.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012636",
+  "journal": "alz",
+  "title": "Implementation and use of educational chatbots to support APOE testing for anti‐amyloid therapy",
+  "authors": "Angela Bradbury, Elisabeth McCarty Wood, Laynie Dratch ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, anti-amiloid tedavi için APOE testi yaptıran hastalar için eğitici sohbet robotlarının (chatbot) uygulanmasını ve kullanımını değerlendirmekti. Klinik genetikteki randomize çalışmalardan uyarlanan hasta merkezli bir chatbot geliştirildi. Genotipe özgü bilgiyi chatbot üzerinden görüntüleyen 16 kişiden 4'ü (%25) sonuçları hekimle görüşmüş, 6'sı (%37,5) görmüş ama görüşmemiş, 4'ü (%29) henüz sonuç almamıştı; hiçbiri bireysel soru göndermedi veya genetik danışmanlık istemedi. Ayda yaklaşık 30 APOE sonucu dönüyor; Temmuz 2026'ya dek en az 200 hasta bekleniyor. Dijital araçlar bazı hastaların eğitim gereksinimini karşılayabilir ve genetik danışmanlıktan yararlanacak alt grubu belirleyebilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012645",
+  "journal": "alz",
+  "title": "Comparing one‐year longitudinal trajectories of storyteller and CDR‐SB: Data From ADNI4",
+  "authors": "Emil Fristed, Jack Weston",
+  "online": "2026-12-22",
+  "ozet": "Amaç, ADNI4'te öz-uygulamalı uzaktan hikâye hatırlama görevi Storyteller'ın bir yıllık boylamsal seyrini CDR-SB ile MCI ve bilişsel sağlam (CU) katılımcılarda karşılaştırmaktı. 416 ADNI4 katılımcısı değerlendirildi. Başlangıç skorları gruplar arasında farklıydı (Storyteller: CU 63,7±12,1, MCI 54,2±12,5; CDR-SB: CU 0,06±0,19, MCI 1,40±0,98). Karma modellerde Storyteller anlamlı zaman×tanı etkileşimi gösterdi (β = −0,453; p < 0,001; CU aylık +0,541 iyileşirken MCI stabil +0,088); CDR-SB'de etkileşim anlamlı değildi (p = 0,203). Storyteller CU ve MCI seyirlerini ayırt etti; takipteki küçük örneklem sınırlayıcı, daha büyük örneklemle doğrulanacak.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012650",
+  "journal": "alz",
+  "title": "Validation of the TabCAT brain health assessment in Latin America",
+  "authors": "Sol Fittipaldi, Marcelo Maito, Isabel Allen ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, Latin Amerika'da AD ve FTD'nin erken saptanması için kısa dijital bilişsel değerlendirme TabCAT Beyin Sağlığı Değerlendirmesi'nin (BHA) bölgeye özgü normlarla doğrulanmasıydı. Bileşik skor BHA-CS geleneksel nöropsikolojik testler ve işlevsellik ölçütleriyle ilişkiliydi (Spearman rho 0,30–0,73; p < 0,0001). AUC değerleri bilişsel bozukluk vs sağlıklı kontrol için 0,93 (%95 GA 0,92–0,94), AD vs HC için 0,94 ve FTD vs HC için 0,91 (%95 GA 0,89–0,93) idi. TabCAT-BHA farklı Latin Amerika popülasyonlarında güçlü geçerlilik ve tanısal performans gösterdi; kültürel olarak uyarlanabilir kısa bir dijital araç.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012687",
+  "journal": "alz",
+  "title": "An emotion‐conditioned digital speech metric for capturing affective prosody in behavioral variant frontotemporal dementia",
+  "authors": "Gonzalo Nicolás Pérez, Alejandro Sosa Welford, Franco Javier Ferrante ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, bvFTD'de duygu koşullu, pencere düzeyinde akustik-prozodik bir konuşma ölçütünün tanısal değerini göstermekti. Tüm kayıt özetlerine dayanan klasik “duygusal prozodi” ölçütlerinin yapı geçerliği düşük olduğundan, duygu yüklü konuşma pencereleri nesnel olarak belirlendi. Duygusal prozodi bvFTD'yi iyi saptadı (AUC 0,74 [0,68–0,80]; esas olarak olumsuz duygu pencerelerinden ve duygu analizi türevli özelliklerden) ve AD'de daha zayıftı (AUC 0,67), yani sendroma özgüydü; standart tüm-ses perde ve enerji özetleri bvFTD'de daha kötü (AUC 0,68), AD'de daha iyiydi (AUC 0,69). Yaklaşım bvFTD ayrımını iyileştiriyor ve yorumlanabilirliği artırıyor.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012698",
+  "journal": "alz",
+  "title": "Remote cognitive assessment and plasma p‐tau217 for preclinical Alzheimer’s disease risk stratification in the real AD study",
+  "authors": "Fredrik Öhman, Laura Stankeviciute, Nicolai Franzmeier ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, plazma p-tau217 ile uzaktan, denetimsiz dijital bilişsel değerlendirmeyi (neotiv RDMC) birleştirerek genel popülasyonda preklinik AD riskini tamamen uzaktan tabakalamaktı (Real AD çalışması). Yüksek p-tau217 düzeyine rağmen bilişi korunmuş bir grup saptandı (ortalama neotiv RDMC = 0,01; ortalama p-tau217 = 0,42 pg/mL); orta (n = 741) ve düşük (n = 774) p-tau217 katmanlarında da bilişsel performans alt grupları ayırdı. Plazma p-tau217 ve uzaktan bilişsel değerlendirmenin birleşimi, biyolojik ve bilişsel olarak anlamlı risk gruplarının ölçeklenebilir uzaktan tabakalanmasına olanak sağlayabilir; uygulama öncesi daha fazla doğrulama gerekli.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012725",
+  "journal": "alz",
+  "title": "Comparing acceptability of a digital cognitive screening tool to the quick mild cognitive impairment screen in primary care",
+  "authors": "Liliana Guadagno, Nusha Kheradbin, Sarah Rodriguez ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, birinci basamakta kısa, öz-uygulamalı dijital tarama aracı Memory Check'in kabul edilebilirliğini geleneksel kağıt-kalem Hızlı MCI Taraması (Qmci) ile karşılaştırmaktı. Hastalar Memory Check'te daha yüksek kabul edilebilirlik bildirdi; kendini “güvende/çok güvende” hissedenler Memory Check'te %89, Qmci'de %75'ti, “hiç/biraz endişeli” hissedenler %67 ve %55'ti (hepsinde p < .001). Hastaların %33'ü Memory Check'i, %17'si Qmci'yi tercih etti, %51'inin tercihi yoktu. Dijital bilişsel tarama aracı rutin birinci basamak bakımına entegrasyon için kabul edilebilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012756",
+  "journal": "alz",
+  "title": "Early infection detection in people living with dementia using passive digital technology",
+  "authors": "Magdalena Kolanko, Gaia Frigerio, Ana Mirza‐Davies ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, demanslı kişilerde enfeksiyonun evde pasif izlemeyle erken saptanmasıydı; enfeksiyonlar demanslılarda acil yatışların başlıca nedeni. Gece fizyolojisine dayalı bireyselleştirilmiş makine öğrenmesi modeli kuruldu; Oura veri kümesinde dış doğrulama COVID-19 saptaması için AUC 0,69 verdi. Prospektif uygulamada 165 demanslı kişi 17.810 gece uyku-aktivite verisi sağladı ve 511 yüksek riskli enfeksiyon uyarısı üretildi; duyarlılık %72, özgüllük %92 ve AUC-ROC 0,807, pozitif prediktif değer 0,34 (uyarıların yaklaşık üçte biri doğrulanmış akut enfeksiyon). Yaklaşım tarama düzeyinde performansla enfeksiyonun erken tanısına olanak sağlayabilir.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012759",
+  "journal": "alz",
+  "title": "Communication between caregivers matched via a technology tool for Peer‐to‐peer tailored support in the Connect2caregiver research study",
+  "authors": "Angela M. Lunde, Danielle Brushaber, Carly T. Mester ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, Connect2Caregiver çalışmasında demanslı kişilerin bakım verenlerini uyumlu akranlarla eşleştiren teknoloji aracında uyumluluk skoru ile iletişim ölçütleri (mesaj uzunluğu ve sıklığı) arasındaki ilişkiyi ve etkileyen özellikleri incelemekti. Demanslı kişiyle aynı yakınlık ilişkisine sahip olan (ör. eş, çocuk; p = 0,0056) ve evde çocuk olma durumu aynı olan (p = 0,0055) bakım verenler daha fazla iletişim kurdu. Yaşam koşulları, uyumluluk skorundan bağımsız olarak, demanslı kişinin demografik veya tıbbi özelliklerinden daha önemli olabilir; bu bilgi kişiye göre uyarlanmış bakım veren desteği için önemli.",
+  "added": "2026-12-26"
+ },
+ {
+  "doi": "10.1002/alz71973_012779",
+  "journal": "alz",
+  "title": "Technology‐natives versus technology‐adopters: Age differences in remote cognitive assessment for Alzheimer disease",
+  "authors": "Samhita Katteri, Hannah Wilks, Matt Welhaf ve ark.",
+  "online": "2026-12-22",
+  "ozet": "Amaç, uzaktan akıllı telefon tabanlı bilişsel değerlendirmede yaşın etkisini (teknoloji yerlisi vs teknolojiyi sonradan benimseyen) incelemekti. Genç-orta yaşlı yetişkinlerde uygulama etkisi minimaldi ve akıllı telefon görevleri ile klinik ölçümler arasındaki korelasyonlar yaşlı yetişkinlere göre anlamlı daha güçlüydü. Yaş, bilişsel yaşlanmayı ve teknolojiye aşinalıktaki kuşak farklarını yansıtarak akıllı telefon tabanlı değerlendirmeleri etkiliyor; yaşlılar güvenilirlik için daha sık katılım gerektirirken genç-orta yaşlılar daha az seansla geçerliliği koruyor. Bulgular yaşa göre uyarlanmış uzaktan izleme stratejilerini destekliyor.",
+  "added": "2026-12-26"
+ },
+ {
   "doi": "10.1016/j.transm.2026.100344",
   "journal": "transm",
   "title": "Stimulating Distress or Recovery? Rethinking Exposure in rTMS Protocols for PTSD",
@@ -12030,8 +12786,9 @@
   "title": "CSF diagnostics in psychiatry: international consensus-based recommendations for clinical practice",
   "authors": "Niels Hansen, Johann Steiner, Alexandra Neyazi ve ark.",
   "online": "2026-12-19",
-  "ozet": "Psikiyatride BOS (beyin omurilik sıvısı) tanısal incelemelerinin klinik uygulamadaki yerine ilişkin uluslararası uzlaşıya dayalı önerilerin sunulduğu bir makaledir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-19"
+  "ozet": "Psikiyatride BOS (beyin-omurilik sıvısı) tanısı için uluslararası uzlaşıya dayalı klinik uygulama önerileri sunan bir uzlaşı raporudur. Nöroimmün psikiyatrik sendromlar ve psikiyatrik bozuklukların biyolojik seyirleri nedeniyle BOS analizinin önemi artmaktadır. Rapor, immünopatolojiye odaklanan dört kademeli aciliyet düzeyine dayalı bir yaklaşım çiziyor, lomber ponksiyon endikasyonlarını ve kronik, tedaviye dirençli ve atipik psikiyatrik tablolara uzanan kapsamı ele alıyor; ülkeler arasındaki uygulama farklılıkları (ekonomik, altyapısal, düzenleyici, etik ve eğitim sorunları) küresel kılavuz önerilerini gerekli kılıyor. Yazarlar klinik yararın prospektif doğrulamasından sonra bu kılavuzların hedefe yönelik tedaviye, sonuçların iyileşmesine ve maliyet tasarrufuna katkı sağlayacağını öngörüyor; yaşanmış deneyimi olan kişiler metne geri bildirim verdi.",
+  "added": "2026-12-19",
+  "pmid": "43211647"
  },
  {
   "doi": "10.1016/j.jad.2026.122902",
@@ -12039,8 +12796,9 @@
   "title": "Proportion, characteristics, and outcome of patients who do not receive psychiatric treatment after a suicide attempt: a Danish nationwide register-based cohort study",
   "authors": "Isabel Gradert Wermuth, Trine Madsen, Katrina Witt ve ark.",
   "online": "2026-12-19",
-  "ozet": "İntihar girişimi sonrası psikiyatrik tedavi almayan hastaların oranı, özellikleri ve sonlanımını inceleyen Danimarka ulusal kayıt tabanlı bir kohort çalışmasıdır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-19"
+  "ozet": "Amaç, intihar girişimi sonrası psikiyatrik tedavi almayanların oranını, özelliklerini ve sonraki intihar hızlarını belirlemekti. Danimarka'da 2000–2023 arasında genel hastanelerdeki tüm intihar girişimleri (89.555 girişim) incelendi. 38.000'i (%42,4) iki hafta içinde psikiyatrik tedavi almadı; 10–14 yaş (OR 1,7), önceden psikiyatrik tedavisi olmayanlar (OR 2,1) ve ilk kez girişimde bulunanlar (OR 1,4) için tedavi almama olasılığı daha yüksekti. Standardize intihar hızları tedavi edilmeyen girişimlerden sonra 100.000 kişi-yılında 158, tedavi edilenlerde 473 ve genel popülasyonda 13,7 idi. Tedavisiz girişim sonrası intihar hızı genel popülasyona göre belirgin yüksek; izlemde boşluklar var.",
+  "added": "2026-12-19",
+  "pmid": "43211847"
  },
  {
   "doi": "10.1017/s1092852926101394",
@@ -12049,7 +12807,7 @@
   "authors": "Ekin Deniz Gümüştaş, Abdullah Yıldırım",
   "online": "2026-12-18",
   "pmid": "43207371",
-  "ozet": "İlk atak, daha önce tedavi görmemiş majör depresif bozukluk hastalarında obsesyonel dissosiyasyonun depresyon, anksiyete, obsesyonlar ve uykusuzlukla kesitsel ilişkilerini inceleyen bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "ozet": "Amaç, daha önce tedavi görmemiş ilk atak majör depresif bozuklukta (MDB) obsesyonel dissosiyasyonu tanımlamak ve depresif belirtiler, anksiyete, obsesyon şiddeti ve uykusuzlukla kesitsel ilişkilerini incelemekti. 86 hasta ve yaş-cinsiyet bakımından benzer 86 kontrol Y-BOCS, DASS-21, ISI, PSQI, VODQ ve DES ile değerlendirildi. Obsesyonel dissosiyasyon bu MDB örnekleminde yüksekti; diğer belirtiler ve uykusuzluk düzeltildiğinde yalnızca anksiyete VODQ Global ile ilişkisini korudu (c′ = 1,98, p < 0,001), genel dissosiyasyon düzeltmesinden sonra da sürdü. Depresyonla ilişki yalnızca ikincil modelde ve model özelliklerine duyarlı bulundu; obsesyon şiddetiyle sağlam ilişki yoktu, uykusuzluk tahminleri kesin değildi. Bulgular kesitsel olup zamansal sıra, nedensel aracılık veya tedavi etkisini kanıtlamıyor.",
   "added": "2026-12-19"
  },
  {
@@ -12085,8 +12843,9 @@
   "title": "Divergent roles of orexin and dynorphin in modulating VTA dopamine projections to the BLA after morphine exposure",
   "authors": "Aida Mohammadkhani, Hadi Semizeh, Ijeoma Ifionu ve ark.",
   "online": "2026-12-18",
-  "ozet": "Morfin maruziyeti sonrasında oreksin ve dinorfinin VTA dopamin projeksiyonlarını BLA'ya doğru modüle etmedeki farklı rollerini ele alan bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-19"
+  "ozet": "Amaç, opioid kullanım bozukluğunda lateral hipotalamik oreksin/dinorfin (LHox/dyn) nöronlarının VTA dopamin nöronlarının bazolateral amigdalaya (BLA) projeksiyonlarını nasıl modüle ettiğini morfin maruziyeti sonrası incelemekti (fare çalışması). Tuzlu su verilen farelerde LHox/dyn girdisi BLA'ya projekte VTA dopamin nöronlarını KOR sinyaliyle baskıladı; morfin veya fentanil bu etkiyi inhibitörden eksitatöre çevirdi. Bunun nedeni VTA'da artmış dinorfin salınımı ve BLA'ya projekte dopamin nöronlarında KOR işlevinde azalmaydı; bu da opioid bağımlı farelerde BLA dopaminini artırdı. Yazarlar KOR “freninin” kalkmasının dopamin projeksiyonlarının nöromodülatör aktivitesini artırdığı bir mekanizma tanımlıyor.",
+  "added": "2026-12-19",
+  "pmid": "43211819"
  },
  {
   "doi": "10.1016/j.neubiorev.2026.107149",
@@ -12094,8 +12853,9 @@
   "title": "Preparatory shielding: a time-dependent mechanism to protect actions from interference.",
   "authors": "Welber Marinovic, Aaron N. McInnes, Li-Ann Leow ve ark.",
   "online": "2026-12-18",
-  "ozet": "Eylemleri girişimden korumaya yönelik zamana bağlı bir mekanizma olan hazırlıklı korumayı (preparatory shielding) inceleyen bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-19"
+  "ozet": "Derleme/kuramsal makale. Yazarlar, hareket öncesi birkaç yüz milisaniyede görülen kortikospinal uyarılabilirlik azalmasının (hazırlık baskılanması), hazırlanan eylemi iç gürültüye ve dış girişime dirençli kılan koruyucu bir durumu (“kalkan”) yansıttığını öne sürüyor. Kalkan oluşmadan başlatılan hareket zamanında başlayabilir ama bozulmaya daha açıktır; kuvvet ve güç kaybı veya başarısızlık olabilir. Bu zamana bağımlı kırılganlık, baskılanmanın yanıtın ne zaman veya hangisinin serbest bırakılacağını denetlediği hesaplardan modeli ayırıyor. Makale kalkanın inen motor yollarda nerede etkili olabileceğini, duyusal zayıflatma ve Aktif Çıkarım ile ilişkisini, beceri öğrenimini (uygulamayla baskılanmanın güçlenmesi) ve Parkinson hastalığını (seçilen elde baskılanmanın gelişmemesi) tartışıyor ve yanlışlanabilir deneyleri öneriyor.",
+  "added": "2026-12-19",
+  "pmid": "43211939"
  },
  {
   "doi": "10.1016/j.jad.2026.122879",
@@ -12103,8 +12863,9 @@
   "title": "Network mapping of rumination-related brain abnormalities: A functional connectivity network mapping study",
   "authors": "Xinya Li, Ping Yao, Min Liu ve ark.",
   "online": "2026-12-18",
-  "ozet": "Ruminasyonla ilişkili beyin anormalliklerinin fonksiyonel bağlantısallık ağ haritalaması yöntemiyle incelendiği bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-19"
+  "ozet": "Amaç, ruminasyonla ilişkili heterojen yapısal ve işlevsel nörogörüntüleme bulgularını ortak beyin devrelerine eşleyerek tutarlı bir nörobiyolojik alt tabaka belirlemekti. Sistematik literatür taraması ve literatürden türetilmiş koordinat birleştirmesinin ardından işlevsel bağlantısallık ağ haritalaması (FCNM) yapıldı. İşlevsel haritalarda varsayılan mod ağı (DMN) baskındı ve sağlamlık analizleriyle desteklendi; yapısal bulgularda tekrarlanabilirlik daha düşüktü; MDB duyarlılık analizi benzer ağ dağılımları verdi. Özgün etkilerin yönü ayrı modellenmediğinden haritalar artış veya azalıştan çok mekânsal yakınsamayı gösteriyor. Bulgular, öz-referansiyel, duygulanımsal-mnemonik, dikkatsel ve düzenleyici süreçlerle ilişkili aday sistemlere dair hipotez üretici bir çerçeve sunuyor; klinik ilgisi ve ruminasyon şiddeti ile tedavi yanıtıyla ilişkisi sonraki çalışmalarda belirlenecek.",
+  "added": "2026-12-19",
+  "pmid": "43211843"
  },
  {
   "doi": "10.1016/j.jad.2026.122872",
@@ -12112,8 +12873,9 @@
   "title": "Associations of childhood trauma patterns with antidepressant treatment outcomes in major depressive disorder: A prospective cohort study",
   "authors": "Xiuwen Li, Xue Han, Guangduoji Shi ve ark.",
   "online": "2026-12-18",
-  "ozet": "Majör depresif bozuklukta çocukluk çağı travma örüntülerinin antidepresan tedavi sonuçlarıyla ilişkisini inceleyen prospektif bir kohort çalışmasıdır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-19"
+  "ozet": "Amaç, birlikte görülen çocukluk çağı travma örüntülerinin MDB'de başlangıç antidepresan sürdürümü ve 12 haftalık devam eden hastalarda depresif belirti ve işlevsel yetersizlikle ilişkisini incelemekti. Antidepresan monoterapisi başlayan MDB'li katılımcılar 4., 8. ve 12. haftalarda izlendi; çocukluk çağı travması Childhood Trauma Questionnaire-Short Form ile ölçüldü. Travma örüntüleri arasında depresif belirtiler (P = 0,047) ve işlevsel yetersizlik (P = 0,004) açısından farklar vardı; FDR düzeltmesi sonrası örüntü 2'de 8. ve 12. haftada PHQ-9 farkları (P-FDR < 0,01) ve 12. haftada SDS farkı (P-FDR < 0,05) anlamlı kaldı; ancak başlangıçtan 12. haftaya PHQ-9 veya SDS değişimleri, tedavi yanıtı ve remisyon farkları düzeltme sonrası anlamlı kalmadı. Travma örüntüleri tedavi sürdürümü ve belirtilerde heterojenlikle ilişkili olabilir; bulgular keşifsel olup doğrulama gerektiriyor.",
+  "added": "2026-12-19",
+  "pmid": "43211844"
  },
  {
   "doi": "10.1016/j.jad.2026.122894",
@@ -12121,8 +12883,9 @@
   "title": "Resting frontal alpha asymmetry and alpha peak frequency do not predict depressive symptoms over 13 years: A preregistered test in community-dwelling adults",
   "authors": "Nur Hani Zainal, Stephanie Noble, Joshua E. Curtiss",
   "online": "2026-12-18",
-  "ozet": "Topluluk örnekleminde istirahat frontal alfa asimetrisi ve alfa tepe frekansının 13 yıl boyunca depresif belirtileri öngörüp öngörmediğini sınayan, önceden kaydedilmiş (preregistered) bir çalışmadır; başlığa göre bu belirteçler depresif belirtileri öngörmemektedir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-19"
+  "ozet": "Amaç, dinlenim frontal alfa asimetrisinin ve alfa tepe frekansının topluluk yaşayan yetişkinlerde 13 yıl sonraki depresif belirtileri öngörüp öngörmediğini önceden kaydedilmiş bir protokolle sınamaktı. Başlangıçta EEG kaydı yapılan 319 yetişkin CES-D ile izlendi. Önceden belirlenen en küçük anlamlı etki büyüklüğüne (r = 0,10) karşı testler anlamlı değildi, bu nedenle sonuçlar “belirsiz” sınıflandırıldı. Toplulaştırılmış model, başlangıç CES-D ile 12 yıllık varyansın %18,9'unu, onsuz %0,4'ünü açıkladı; EEG mevcut şiddetin ötesinde minimal katkı sağladı. Sınırlılıklar arasında tek EEG seansı, ayrılmalar ve tanı başlangıcı ölçümünün olmaması vardı. Frontal alfa asimetrisi ve alfa tepe frekansı başlangıç belirtilerinin ötesinde 12 yıllık depresyon şiddetini bağımsız öngörmedi ve ölçeklenebilir bir risk tabakalama aracı değil.",
+  "added": "2026-12-19",
+  "pmid": "43211846"
  },
  {
   "doi": "10.1016/j.jad.2026.122897",
@@ -12130,8 +12893,9 @@
   "title": "Proteome-wide genetic analysis identifies ATF6B as a mediator of IL-6 inhibition on neuroticism",
   "authors": "Wei Zhao, Jiahao Fan, Cheng Yan",
   "online": "2026-12-18",
-  "ozet": "Proteom çapında genetik analizle IL-6 inhibisyonunun nörotisizm üzerindeki etkisinde ATF6B'nin aracı olduğunu bildiren bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-19"
+  "ozet": "Amaç, genetik olarak baskılanmış interlökin-6 (IL-6) sinyallemesinin nevrotik özellikleri etkileyip etkilemediğini ve hangi moleküler aracılar üzerinden olduğunu belirlemekti. İki örneklemli mendel randomizasyonu ve proteom çapında genetik analiz kullanıldı. IL-6 sinyal inhibisyonunun vekili olarak artmış sIL-6R düzeyleriyle yapılan analizler “suçluluk hissetme” ve “utanç verici deneyimden sonra uzun süre endişelenme” ile ilişkileri destekledi; ATF6B'nin aracılık ettiği oranlar sırasıyla %18,3 (%95 GA 2,7–33,9) ve %20,5 (%95 GA 3,2–37,8) idi ve bulgular deCODE cis-pQTL analizleriyle bağımsız desteklendi. IL-6 ile ilişkili sinyalleme, özellikle suçluluk ve utançla ilgili duygusal yanıtlarda rol oynuyor olabilir; ATF6B olası kısmi aracı.",
+  "added": "2026-12-19",
+  "pmid": "43211845"
  },
  {
   "doi": "10.1111/bdi.70241",
@@ -12212,7 +12976,7 @@
   "title": "Alzheimer's Association launches national initiative to bring advances in brain health and dementia care into everyday clinical care",
   "authors": "",
   "online": "2026-12-18",
-  "ozet": "Alzheimer's Association'ın beyin sağlığı ve demans bakımındaki gelişmeleri günlük klinik bakıma taşımayı amaçlayan ulusal bir girişimi başlattığını duyuran bir haber yazısıdır. (Ayrıntılı özet mevcut değil.)",
+  "ozet": "Alzheimer's Association'ın, klinisyenlerin ve sağlık sistemlerinin beyin sağlığı ve nitelikli demans bakımını günlük klinik uygulamaya entegre etmesine yardımcı olmak için ulusal Brain Health & Quality Care Initiative (BHQCI) girişimini başlattığını duyuran bir haber metnidir. Kan temelli tanı testleri ve hastalığı değiştiren tedaviler gibi hızlı bilimsel ilerlemeler erken saptama, tanı ve tedavi için yeni fırsatlar yaratıyor. (Ayrıntılı özet mevcut değil.)",
   "added": "2026-12-19"
  },
  {
@@ -19999,8 +20763,9 @@
   "title": "Risk and protective factors for the incidence of reported suicidal ideation and attempts in adolescents: A longitudinal study using a nondisclosure option",
   "authors": "Víctor Amorós-Reche, Mireia Orgilés, Jose P. Espada",
   "online": "2026-12-18",
-  "ozet": "Başlığa göre bu boylamsal çalışma, ergenlerde bildirilen intihar düşüncesi ve girişimlerinin görülmesine ilişkin risk ve koruyucu faktörleri, bildirmeme seçeneği kullanarak inceliyor. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-18"
+  "ozet": "Amaç, ergenlerde başlangıçtaki ve yeni gelişen intihar düşüncesi ve girişimiyle ilişkili sosyodemografik, sosyoekonomik, bağlamsal, kişilik, sosyoduygusal ve kişilerarası faktörleri, değerlendirmede açıklamama (nondisclosure) seçeneği kullanarak boylamsal olarak incelemekti. Sonuçların çoğu yalnızca belirli MNAR senaryolarında gözlendi veya sağlamdı. Aile güçlükleri ve İspanya dışında doğmuş olmak hem aktif intihar düşüncesi hem girişimin ortaya çıkışıyla; düşük dışadönüklük ve yüksek duygu düzenleme güçlüğü ise başlangıçta zaten intihar düşünce ve davranışı bulunan ergenlerle ilişkiliydi. Çalışma, intihar değerlendirmesine açıklamama seçeneği eklemenin uygulanabilir olduğunu ve bunun intihar araştırmasının etik niteliğini artırabileceğini gösteriyor.",
+  "added": "2026-12-18",
+  "pmid": "43205607"
  },
  {
   "doi": "10.1016/j.neurom.2026.12.001",
@@ -20167,8 +20932,9 @@
   "title": "Suicide among older adults in Austria",
   "authors": "Anna Schultz, Emilise Pötz, Carlos Watzka ve ark.",
   "online": "2026-12-17",
-  "ozet": "Başlığa göre bu yazı, Avusturya'daki yaşlı erişkinlerde intiharı ele alıyor. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-18"
+  "ozet": "Amaç, Avusturya'da 65 yaş üstü yaşlılarda intiharları karakterize etmek ve genç-yaşlı (65–74), orta-yaşlı (75–84) ve en yaşlı (≥85) gruplar arasındaki farkları incelemekti. Ülke çapında, geriye dönük kohort çalışmasında tüm Avusturya sakinlerine ait bireysel düzeyde bağlantılı veri analiz edildi. İntihar hızları yaşla arttı (genç-yaşlı 17,4/100.000; orta-yaşlı 23,0/100.000; en yaşlı 33,2/100.000) ve erkeklerde daha yüksekti. Asılma, ateşli silah ve atlama baskın yöntemlerdi; asılma en yaşlılarda en sıktı. İleri yaşla birlikte dulluk ve kardiyovasküler ile genitoüriner hastalıklar da daha sık görüldü. Yazarlar yaşlıların farklı yaşam evrelerine yönelik önleme stratejilerinin gerekli olduğunu vurguluyor.",
+  "added": "2026-12-18",
+  "pmid": "43206288"
  },
  {
   "doi": "10.1002/alz.72068",
@@ -28011,7 +28777,7 @@
   "authors": "Jacob J. Crouse, Fabiano A. Gomes, Katie M. Douglas ve ark.",
   "online": "2026-12-15",
   "pmid": "43190365",
-  "ozet": "Başlığa göre bu yazı, ISBD Erken ve Orta Kariyer Komitesi (EMCC) uygulama topluluğunun gelişimini ve hedeflerini tanıtan bir metindir. (Ayrıntılı özet mevcut değil.)",
+  "ozet": "Uluslararası Bipolar Bozukluklar Derneği'nin (ISBD) 2022'de resmîleştirdiği Erken ve Orta Kariyer Komitesi'ni (EMCC) tanıtan bir yazıdır. Komitenin amacı, bipolar bozuklukta araştırma ve/veya klinik uygulamada başarılı bir kariyer için gerekli beceri, deneyim ve ağların gelişimini destekleyen bir forum sağlamaktır. (Ayrıntılı özet mevcut değil.)",
   "added": "2026-12-16"
  },
  {
