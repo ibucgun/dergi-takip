@@ -1,5 +1,105 @@
 [
  {
+  "doi": "10.1111/acps.70158",
+  "journal": "acta",
+  "title": "Coupling and Decoupling of Negative and Depressive Symptoms in Psychosis",
+  "authors": "Kaitlin Shannon, Jonah Loshin, Hadar Fisher ve ark.",
+  "online": "2026-12-26",
+  "ozet": "Psikotik bozukluklarda negatif ve depresif belirtilerin birbirine nasıl bağlandığı (eşleşme/ayrışma) incelendi; amaç, önceki meta-analizdeki doğrusal olmayan ilişkiyi hasta düzeyinde doğrulamak ve düzenleyici etkenleri belirlemekti. Bir psikiyatri hastanesinde 13 çalışmadan psikotik bozukluğu olan 1021 hasta analiz edildi; negatif belirtilerin depresyon şiddeti üzerindeki doğrusal ve kuadratik etkileri, tanı, hastalık süresi ve cinsiyetle etkileşimler test edildi. Negatif belirtilerin depresyon şiddeti üzerinde kuadratik etkisi saptandı: düşük-orta düzeylerde pozitif olan ilişki zayıflayıp anlamsız hale geldi, en yüksek düzeylerde ise tersine dönme eğilimi vardı. Doğrusal ilişki şizofreni spektrumunda duygudurum bozukluklarına göre, daha az güçlü olarak da erkeklerde zayıftı; kuadratik etki üzüntü, karamsarlık ve intihar düşüncesi maddelerinde daha belirgindi, pozitif belirtilerde ise çok daha zayıftı. Yazarlar, iki belirti boyutunun büyük ölçüde özerk sistemler gibi işleyebileceğini ve bulguların salt psikometrik açıklamayla bağdaşmadığını belirtiyor.",
+  "added": "2026-12-27"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107164",
+  "journal": "nbr",
+  "title": "A state-based model of claustral coordination: Temporal dynamics, information content, and testable links to subjective episodes",
+  "authors": "Sukwoo Choi",
+  "online": "2026-12-26",
+  "ozet": "Başlığa göre, klaustrumun koordinasyon işlevini zamansal dinamikler ve bilgi içeriği açısından ele alan, öznel deneyim epizotlarıyla test edilebilir bağlantılar öneren durum temelli bir kuramsal model sunulmaktadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-27"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107170",
+  "journal": "nbr",
+  "title": "Dissociable Causal Contributions of Anterior and Posterior Medial Prefrontal Cortex to Social Behavior: A Meta-Analysis",
+  "authors": "Alexander Soutschek, Kim P. Sousa, Rebekka S. Mattes",
+  "online": "2026-12-26",
+  "ozet": "Başlığa göre, anterior ve posterior medial prefrontal korteksin sosyal davranışa nedensel katkılarının birbirinden ayrışıp ayrışmadığını inceleyen bir meta-analizdir. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-27"
+ },
+ {
+  "doi": "10.1111/bdi.70249",
+  "journal": "bd",
+  "title": "Hypomania‐Associated Overeating and Glycemic Variability in Bipolar II Disorder With Type 1 Diabetes: A Case Report",
+  "authors": "Maria Pallayova, Dagmar Breznoscakova",
+  "online": "2026-12-26",
+  "pmid": "43242412",
+  "ozet": "Tip 1 diyabeti olan bir bipolar II bozukluk hastasında hipomaniyle ilişkili aşırı yeme ve glisemik değişkenliği tanımlayan bir olgu sunumudur. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-27"
+ },
+ {
+  "doi": "10.1111/bdi.70260",
+  "journal": "bd",
+  "title": "Predicting Bipolar I Disorder With Machine Learning: Integrating Prefrontal Cortex Haemodynamic Activity, Emotion Elicited Executive Function Performance, and Trait Urgency and Impulsivity in a Neuropsychological Experimental Model",
+  "authors": "Wen Lin Teh, Minyeong Hong, Steve Yin Lam Lee ve ark.",
+  "online": "2026-12-26",
+  "ozet": "Bipolar bozukluk (BD) tanısını düşük maliyetli çok modlu makine öğrenmesi modeliyle ayırt etmek amaçlandı. BD'li bireyler ve sağlıklı kontroller (n = 74) için, pozitif duygudurum indüksiyonu içeren psikolojik deneyden elde edilen yürütücü işlev (YI) performansı, özellik dürtüselliği ve prefrontal korteks (PFK) hemodinamik sinyalleri (∆HbO2, ∆HbR) kullanılarak lojistik regresyon, DVM ve rastgele orman algoritmalarıyla modeller eğitildi. 5 kat çapraz geçerleme ile rastgele orman ∆HbO2 için %90,57, ∆HbO2+∆HbR için %91,71 doğruluk verdi; DVM ∆HbR ile en yüksek doğruluğa (%97,24) ulaştı. En belirleyici özellikler arasında pozitif aciliyet, genel dürtüsellik ve orbitofrontal, dorsolateral ve ventrolateral PFK'deki anormal hemodinamik aktivite yer aldı. Yazarlar, düşük maliyetli ve katılımcı yükü az bu yaklaşımın, daha ileri doğrulamayla, kaynakları kısıtlı ortamlarda BD tanısına katkı sağlayabileceğini belirtiyor.",
+  "added": "2026-12-27"
+ },
+ {
+  "doi": "10.1155/da/5909094",
+  "journal": "da",
+  "title": "Depression Risk Across Osteoarthritis Phenotypes and Pain Burden Profiles",
+  "authors": "Kai-bo Sun, Meng-ying Li, Yang Ding ve ark.",
+  "online": "2026-12-26",
+  "ozet": "Osteoartrit (OA) fenotipleri ve ağrı yükü profillerine göre depresyon riskinin farklı olup olmadığı araştırıldı. UK Biobank'tan OA'sı olan 101.492 katılımcı (diz, kalça, el veya poliartiküler OA) analiz edildi; başlangıç depresif belirtiler PHQ-9 ile, yeni depresyon ICD-10 kayıtlarıyla (F32/F33) tanımlandı; lojistik regresyon, Cox modelleri ve Olink alt kümesinde proteomik ile risk tahmini analizleri yapıldı. Poliartiküler OA hem başlangıç depresif belirtilerle hem de yeni depresyonla en güçlü ve tutarlı ilişkiyi gösterdi; çoklu bölge ağrısı ve yüksek belirti/yetiyitimi yükü sonraki depresyonla güçlü ilişkiliydi. Dolaşımdaki protein imzaları ağrı yükü ve depresyon arasında kısmen örtüştü; seçilmiş proteinler eklenince 5 yıllık AUC 0,628'den 0,853'e yükseldi. Yazarlar, OA'da depresyon riskinin heterojen olduğunu ve ağrı yükü ile biyolojik bilgiye dayalı sınıflamanın yüksek riskli alt grupları belirlemeye yardımcı olabileceğini belirtiyor.",
+  "added": "2026-12-27"
+ },
+ {
+  "doi": "10.1016/j.transm.2026.100343",
+  "journal": "transm",
+  "title": "Transcranial Magnetic Stimulation to Enhance Emotion Regulation in Bipolar Disorder",
+  "authors": "Kristen K. Ellard, Lauren Sidelinger, Brianna Lenza ve ark.",
+  "online": "2026-12-26",
+  "ozet": "Başlığa göre, bipolar bozuklukta duygu düzenlemeyi güçlendirmek için transkraniyal manyetik stimülasyonun (TMS) kullanımını ele alan bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-27"
+ },
+ {
+  "doi": "10.1016/j.euroneuro.2026.113907",
+  "journal": "enp",
+  "title": "Large fluid - crystallised discrepancy profiles as a pragmatic cross-sectional proxy for an atypical cognitive trajectory in bipolar disorder: a multi-cohort reproducibility and meta-analytic study from the ICONIC‐BD",
+  "authors": "TE Van Rheenen, E Ringin, C Pantelis ve ark.",
+  "online": "2026-12-26",
+  "ozet": "Başlığa göre, bipolar bozuklukta büyük akışkan–kristalize zekâ uyuşmazlığı profillerinin atipik bilişsel gidişin pragmatik bir kesitsel göstergesi olup olmadığını ICONIC-BD kohortlarında çoklu kohort tekrarlanabilirlik ve meta-analitik yaklaşımla inceleyen bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-27"
+ },
+ {
+  "doi": "10.1016/j.inpsyc.2026.100334",
+  "journal": "ipg",
+  "title": "High-definition transcranial direct current stimulation (HD-tDCS) as augmentation therapy in Late-life Depression (LLD) with suboptimal response to treatment – Double-blinded randomized sham-controlled trial",
+  "authors": "Sharon King Wai LEE, Anson Yan Sou TANG, Lap Kei CHAN ve ark.",
+  "online": "2026-12-26",
+  "ozet": "Başlığa göre, tedaviye yetersiz yanıt veren geç dönem depresyonda (LLD) yüksek çözünürlüklü transkraniyal doğru akım stimülasyonunun (HD-tDCS) ek tedavi olarak etkisini değerlendiren çift kör, sham kontrollü bir RKÇ'dir. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-27"
+ },
+ {
+  "doi": "10.1016/j.jagp.2026.12.016",
+  "journal": "ajgp",
+  "title": "Beyond the Manual: Harnessing the Therapeutic Alliance to Promote Healthy Aging",
+  "authors": "Daniel E. Jimenez",
+  "online": "2026-12-26",
+  "ozet": "Başlığa göre, tedavi kılavuzlarının ötesinde terapötik ittifakın sağlıklı yaşlanmayı desteklemede kullanılmasını tartışan bir görüş/editoryal yazıdır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-27"
+ },
+ {
+  "doi": "10.1002/gps.70278",
+  "journal": "ijgp",
+  "title": "Accuracy of Odor Identification and Global Cognition for Identifying Lack of Cognitive Decline and Dementia",
+  "authors": "Jeffrey N. Motter, Seonjoo Lee, Jonathan B. Overdevest ve ark.",
+  "online": "2026-12-26",
+  "ozet": "Koku tanıma ve global bilişin, bilişsel gerileme ve demansın olmadığını saptamadaki doğruluğu, altın standart sayılan amiloid PET ile karşılaştırıldı. Mayo Clinic Study of Aging'den demansı olmayan, ≥55 yaşlı 647 katılımcıya başlangıçta BSIT, BIMCT ve amiloid PET uygulandı; duyarlılık, özgüllük ve öngörü değerleri hesaplandı. 11,25 yıllık izlemde katılımcıların %94,7'si demansa ilerlemedi, %84,2'si bilişsel olarak gerilemedi. BSIT ve BIMCT'nin birlikte normal olması demansa dönüşmeme (%98,3) ve gerilememe (%93,1) için yüksek oranlarla ilişkiliydi; negatif öngörü değeri (0,983) amiloid PET'inkine (0,988) benzerdi. Üç ölçümün hepsi normal olanların %99,6'sı demansa ilerlemedi. Sağlam kokunun, bilişsel bozulmadan bilişsel normale dönüş olasılığıyla da ilişkili olduğu bildirildi. Yazarlar, koku ve global bilişin birlikte MCI/demans gelişmeyecek bireyleri belirlemede amiloid PET ile karşılaştırılabilir yarar sağladığını belirtiyor.",
+  "added": "2026-12-27"
+ },
+ {
   "doi": "10.1016/j.neubiorev.2026.107169",
   "journal": "nbr",
   "title": "Stressing healthspan: sex and gender differences in the interplay among brain, metabolism and behavior",
@@ -1547,8 +1647,9 @@
   "title": "Effects of transcranial magnetic stimulation on smoking behavior, cigarette craving and cognitive control in cigarette smoking: A systematic review and meta-analysis",
   "authors": "Mieke H.J. Schulte, Shira Simon, Nikkie van Sante ve ark.",
   "online": "2026-12-20",
-  "ozet": "Transkraniyal manyetik stimülasyonun (TMS) sigara kullanımı, sigara isteği (craving) ve bilişsel kontrol üzerindeki etkilerini inceleyen bir sistematik derleme ve meta-analizdir. Başlıktan anlaşıldığı kadarıyla sigara içenlerde TMS'in bu üç alandaki etkisi değerlendirilmiştir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-21"
+  "ozet": "Sigara içmede rTMS'nin sigara davranışı, sigara isteği (craving) ve bilişsel kontrol üzerindeki etkilerini değerlendiren sistematik derleme ve meta-analiz yapıldı. Herhangi bir rTMS protokolünü inceleyen 12 tek seans ve 22 çok seanslı çalışma dahil edildi; yanlılık riski Cochrane RoB 2.0 ile değerlendirildi ve yüksek frekanslı (HF) rTMS için meta-analiz yapıldı. Sonuçlar her alanda karışıktı (olumlu, belirsiz ve etkisiz); meta-analizler HF rTMS'nin sigara davranışı ve bilişsel kontrol üzerinde olumlu etkisini gösterdi. Yazarlar, belirgin değişkenlik nedeniyle akut veya müdahale etkileri konusunda kesin sonuca varılamadığını ve katılımcı ile yöntem değişkenliğinin azaltıldığı araştırmaların gerektiğini belirtiyor.",
+  "added": "2026-12-21",
+  "pmid": "43217975"
  },
  {
   "doi": "10.1016/j.neubiorev.2026.107156",
@@ -1556,8 +1657,9 @@
   "title": "The full transfer paradigm in cue-motivated behavior: A systematic meta-analysis of biological and procedural variables",
   "authors": "Felippe E. Amorim, Marina Rodríguez López, Sharon Morein-Zamir ve ark.",
   "online": "2026-12-20",
-  "ozet": "İpucuyla motive edilen davranışta 'tam transfer paradigması'nı (full transfer) ele alan, biyolojik ve prosedürel değişkenleri inceleyen sistematik bir meta-analizdir. Başlık, paradigmanın sonuçlarının bu değişkenlere göre karşılaştırıldığını göstermektedir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-21"
+  "ozet": "Kemirgen çalışmalarında tam transfer paradigmasındaki (Pavlovcu-enstrümantal transfer, PIT) etkileri ve işlemsel/biyolojik düzenleyicileri ölçmek için sistematik meta-analiz yapıldı. Rastgele etkili modeller, tüm transfer türlerinde (sonuca özgü aynı/farklı ve genel) başlangıca göre kaldıraç basmada sağlam artış gösterdi; sonuca özgü farklı ile genel PIT arasında anlamlı fark yoktu ve bazı karşılaştırmalarda yayın yanlılığı sinyali vardı. Meta-regresyon, sıçan suşu, eğitim sırası, söndürme seansı ve kaldıraç seçimi stratejisinin çalışmalar arası değişkenliği açıkladığını gösterdi. Yazarlar, PIT etkilerinin sağlam olduğunu ancak büyüklüğünün yönteme bağlı olduğunu ve bağımlılık gibi alanlarda yalnızca PIT varlığına dayalı çıkarımların yetersiz kalabileceğini belirtiyor.",
+  "added": "2026-12-21",
+  "pmid": "43217976"
  },
  {
   "doi": "10.1016/j.neubiorev.2026.107153",
@@ -1565,8 +1667,9 @@
   "title": "Does a well-regulated heart make a better parent? A systematic review of parental and dyadic heart rate variability and respiratory sinus arrhythmia in caregiving",
   "authors": "Gianluca Cruciani, Jacopo Tracchegiani, Nicola Carone",
   "online": "2026-12-20",
-  "ozet": "Bakım verme sırasında ebeveyn ve dyadik kalp hızı değişkenliği (HRV) ile solunumsal sinüs aritmisini (RSA) inceleyen sistematik bir derlemedir. Başlık, iyi düzenlenmiş otonomik işlevin ebeveynlik davranışıyla ilişkisinin sorgulandığını göstermektedir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-21"
+  "ozet": "Ebeveyn ve diyad kalp hızı değişkenliği (HRV) ve solunumsal sinüs aritmisinin ebeveynlikle ilişkisini inceleyen sistematik derleme (PRISMA 2020; arama 13 Ocak 2026'ya kadar). 64 bağımsız örneklemden (6839 ebeveyn) 90 rapor dahil edildi; etkiler birleştirilmeden anlamlı ve anlamsız ilişkiler sayıldı. Doğrudan ilişkiyi test eden 86 raporun 40'ında anlamlı ilişki vardı ve yönü bağlama göre değişti; stres, psikopatoloji veya sempatik aktivite gibi üçüncü bir değişkene bağlı koşullu ilişkiler 59 raporun 44'ünde bulundu, ancak düzenleyiciler farklıydı ve bulgular az tekrarlandı. 78 rapor solunumu hesaba katmamış, hiçbiri hareketi istatistiksel olarak düzeltmemişti. Yazarlar kanıtın ebeveynin parasempatik göstergeleri ile ebeveynlik arasındaki koşullu ilişkileri ancak geçici olarak desteklediğini ve bunların düzenleme kapasitesi belirteci olarak kanıtlanmadığını belirtiyor.",
+  "added": "2026-12-21",
+  "pmid": "43217974"
  },
  {
   "doi": "10.1016/j.jad.2026.122895",
@@ -1574,8 +1677,9 @@
   "title": "Associations of traditional bullying and cyberbullying victimization with suicidal ideation, self-harm, and suicide attempts in depressed adolescents: A gender-stratified analysis",
   "authors": "Mingru Hao, Lewei Liu, Mingjie Xuan ve ark.",
   "online": "2026-12-20",
-  "ozet": "Depresyonu olan ergenlerde geleneksel zorbalık ve siber zorbalık mağduriyetinin intihar düşüncesi, kendine zarar verme ve intihar girişimiyle ilişkisini cinsiyete göre tabakalandırılmış analizle inceleyen bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-21"
+  "ozet": "Çin'de depresif ergenlerde geleneksel zorbalık ve siber zorbalık mağduriyetinin intihar düşüncesi, kendine zarar verme ve intihar girişimiyle ilişkisi incelendi. Anhui Eyaleti'ndeki sekiz hastaneden 525 depresif ergenle kesitsel çalışma yapıldı; hiyerarşik ve lojistik regresyon kullanıldı. Ergenlerin %51,24'ü zorbalık mağduruydu (%30,10 yalnızca geleneksel, %4,19 yalnızca siber, %16,95 her ikisi). Her iki türde mağduriyet daha yüksek intihar düşüncesi (β = 0,147) ile kendine zarar verme (OR = 2,920) ve intihar girişimi (OR = 2,343) olasılığıyla ilişkiliydi. Cinsiyete göre, erkeklerde intihar girişimi (OR = 4,461), kızlarda kendine zarar verme (OR = 3,595) ile ilişki anlamlıydı; diğer ilişkiler anlamlı değildi. Yazarlar okul ve toplumda zorbalıkla mücadele müdahalelerinin gerekliliğini vurguluyor.",
+  "added": "2026-12-21",
+  "pmid": "43218022"
  },
  {
   "doi": "10.1016/j.jad.2026.122893",
@@ -1583,8 +1687,9 @@
   "title": "Dynamic fluctuations in social cognitions predict suicidal ideation",
   "authors": "Miguel Blacutt, Veronika Kobrinsky, Connor M. O'Brien ve ark.",
   "online": "2026-12-20",
-  "ozet": "Sosyal bilişlerdeki dinamik dalgalanmaların intihar düşüncesini yordayıp yordamadığını inceleyen bir çalışmadır. Başlığa göre sosyal bilişlerin zaman içindeki değişimi intihar düşüncesi ile ilişkilendirilmiştir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-21"
+  "ozet": "Sosyal bilişlerin (eleştirilmiş, reddedilmiş, beğenilmiş, dışlanmamış hissetme) anlık dinamiklerinin aktif intihar düşüncesini (SI) öngörüp öngörmediği ve dijital sosyal temasın rolü araştırıldı. Geçmiş ay tekrarlayan SI'si olan 63 katılımcı 28 gün boyunca günde altı anket doldurdu; Bayesçi çok düzeyli modeller ve konum-ölçek dinamik yapısal eşitlik modelleri kullanıldı. Değişkenliğin büyük kısmı kişi içindeydi; dijital sosyal temas eşzamanlı olarak daha fazla eleştirilmiş, beğenilmiş ve dahil edilmiş hissetmeyle ilişkiliydi ancak bilişleri ileriye dönük öngörmedi. Eleştirilmiş ve reddedilmiş hissetme sonraki ankette daha yüksek SI'yi öngördü; SI de sonraki eleştirilme ve reddedilme hissini artırdı. Bu bilişlerdeki daha yüksek kişi içi değişkenlik daha yüksek SI ile ilişkiliydi; dijital temas SI'yi öngörmedi veya ilişkileri düzenlemedi. Yazarlar olumsuz sosyal bilişleri ve değişkenliklerini umut verici yakın hedefler olarak öneriyor.",
+  "added": "2026-12-21",
+  "pmid": "43218023"
  },
  {
   "doi": "10.1016/j.jad.2026.122900",
@@ -1592,8 +1697,9 @@
   "title": "Adherence to Planetary Health Diet and the risk of depression in a large prospective Mediterranean cohort",
   "authors": "Doménica Herrera, Itziar Zazpe, Susana Santiago ve ark.",
   "online": "2026-12-20",
-  "ozet": "Gezegensel Sağlık Diyeti'ne uyumun depresyon riskiyle ilişkisini büyük bir prospektif Akdeniz kohortunda inceleyen bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-21"
+  "ozet": "Gezegen Sağlığı Diyeti'ne uyumun depresyon riskiyle ilişkisi SUN kohortunda değerlendirildi. İspanyol üniversite mezunlarından 16.231 kişide diyet, geçerli besin sıklığı anketiyle ölçüldü ve 10 yıl sonra güncellendi; uyum Eat-Lancet İndeksi ve Planetary Health Diet İndeksi ile hesaplandı, sonuç hekim tanılı depresyon (997 yeni olgu) idi ve Cox regresyonu kullanıldı. Tam düzeltilmiş modelde anlamlı ilişki yoktu (Eat-Lancet HR 0,96, %95 GA 0,81–1,13; Planetary Health Diet İndeksi HR 0,87, %95 GA 0,74–1,02; trend p = 0,095); güncellenmiş ve kümülatif ortalama modeller benzerdi. Yazarlar anlamlı ilişki bulunmadığını, operasyonel tanım konusunda uzlaşı ve ilişkinin açıklığa kavuşması için ileri araştırma gerektiğini belirtiyor.",
+  "added": "2026-12-21",
+  "pmid": "43218024"
  },
  {
   "doi": "10.1016/j.jad.2026.122909",
@@ -1601,8 +1707,9 @@
   "title": "A longitudinal study of how perinatal intrusive thoughts and negative appraisals interact to influence postpartum mental health",
   "authors": "Jodie E. Pestana, Yan Lin, Nichole Fairbrother ve ark.",
   "online": "2026-12-20",
-  "ozet": "Perinatal dönemdeki istenmeyen (intrüziv) düşünceler ile olumsuz değerlendirmelerin birbiriyle etkileşerek doğum sonrası ruh sağlığını nasıl etkilediğini inceleyen boylamsal bir çalışmadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-21"
+  "ozet": "Perinatal müdahaleci düşünceler ve olumsuz değerlendirmelerin doğum sonrası ruh sağlığını nasıl etkilediği boylamsal olarak incelendi. Doğum sonrası 1–6. ayda 439 kişi, bebeğe zarar içerikli müdahaleci düşünceler (PPII), olumsuz değerlendirmeler (PIII), anksiyete (GAD-7), depresyon (PHQ-8) ve TSSB (PCL-5) açısından başlangıçta, 1. ve 3. ayda değerlendirildi. Başlangıçta daha olumsuz değerlendirmeler, daha sık ve sıkıntı verici müdahaleci düşünceler ve doğum sonrası dönemde daha kötü ruh sağlığı sonuçlarıyla ilişkiliydi; daha sık ve sıkıntı verici düşünceler daha fazla anksiyete, depresyon ve TSSB belirtisiyle ilişkiliydi. Bu ilişkiler olumsuz değerlendirme düzeyiyle anlamlı biçimde düzenlenmedi. Yazarlar olumsuz değerlendirmelerin değiştirilebilir, transdiagnostik bir bilişsel risk faktörü olabileceğini belirtiyor.",
+  "added": "2026-12-21",
+  "pmid": "43218026"
  },
  {
   "doi": "10.1016/j.jad.2026.122898",
@@ -1610,8 +1717,9 @@
   "title": "Brief self-compassion writing reduces adolescent anxiety with gender-specific effects: A randomized controlled trial",
   "authors": "Yiwen Qiu, Junjie Peng, Qingfeng Peng ve ark.",
   "online": "2026-12-20",
-  "ozet": "Kısa öz-şefkat yazma müdahalesinin ergen anksiyetesini azaltmadaki etkisini ve cinsiyete özgü farklılıkları değerlendiren randomize kontrollü bir çalışmadır (RKÇ). (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-21"
+  "ozet": "Kısa öz-şefkat yazma müdahalesinin ergenlerde durumluk anksiyeteyi azaltıp azaltmadığı ve mekanizmaları doğal dil işleme ile araştırıldı. 10–16 yaş 722 ergen öz-şefkat yazma veya aktif kontrol yazma görevine randomize edildi (müdahaleyi tamamlayan 571: 293 öz-şefkat, 278 kontrol); cinsiyet düzenleyici olarak incelendi. Müdahale durumluk öz-şefkati artırdı ve durumluk anksiyeteyi azalttı, süreklilik anksiyetesini değiştirmedi; öz-şefkat üzerinden dolaylı etki kadınlarda anlamlı, erkeklerde anlamsızdı. Öz-şefkat grubu daha fazla duygusal sözcük kullandı; ortak insanlık yazılarında olumsuz duygusal sözcük kullanımı her iki cinsiyette öz-şefkat artışına aracılık etti. Yazarlar etkilerin müdahale sonrası anlık değerlendirmenin ötesinde sürüp sürmediğinin araştırılması gerektiğini belirtiyor.",
+  "added": "2026-12-21",
+  "pmid": "43218025"
  },
  {
   "doi": "10.1016/j.jad.2026.122899",
@@ -12696,8 +12804,9 @@
   "title": "Recent advances in imaging informed precision neuromodulation",
   "authors": "Guanfu Wu, Caio Seguin, Xianwei Che ve ark.",
   "online": "2026-12-19",
-  "ozet": "Görüntüleme bilgisine dayalı hassas (precision) nöromodülasyondaki son gelişmeleri ele alan bir derleme/görüş yazısıdır. Görüntüleme verilerinin nörostimülasyon hedeflemesini kişiselleştirmedeki rolü başlıktan anlaşılmaktadır. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-20"
+  "ozet": "Derleme: Görüntüleme temelli hassas nöromodülasyondaki son gelişmeler ele alınıyor. Tek kişilik MRI veri kalitesindeki ve hesaplamalı yöntemlerdeki ilerlemeler, beyin aktivitesi, bağlantısallık, topluluk saptama ve ağ iletişimi modellemesine dayanarak kişiye özgü stimülasyon hedeflerinin milimetre hassasiyetiyle belirlenmesini mümkün kılıyor. Yazı, bu yaklaşımları ve son klinik çalışmalardan gelen kanıtları gözden geçiriyor; veri kalitesi, tekrarlanabilirlik, maliyet-etkinlik, kanıt boşlukları ve karışık çalışma bulguları gibi kalan sorunları tartışıyor. Hangi yeniliklerin güvenilir klinik kazanım sağlayacağını süregelen araştırmaların belirleyeceği vurgulanıyor.",
+  "added": "2026-12-20",
+  "pmid": "43216733"
  },
  {
   "doi": "10.1016/j.neubiorev.2026.107154",
@@ -12705,8 +12814,9 @@
   "title": "Evidence for Persistent Neuropathological Changes after Blast Exposure: Mechanisms and Candidate Biomarkers",
   "authors": "Guo Yitong, Yan Xinyi, Jin Jie ve ark.",
   "online": "2026-12-19",
-  "ozet": "Patlama (blast) maruziyeti sonrasında kalıcı nöropatolojik değişikliklerin kanıtlarını, altta yatan mekanizmaları ve aday biyobelirteçleri ele alan bir derlemedir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-20"
+  "ozet": "Derleme: Patlama (blast) maruziyetinin geçici mi kalıcı nöropatolojiye mi yol açtığı, klinik olarak tanılı blast'a bağlı TBH ile TBH tanısı olmayan tekrarlayan düşük düzeyli blast maruziyeti ayrılarak ele alınıyor. Boylamsal TBH kohortlarında heterojen özür gidişleri, düşük düzeyli maruziyet kohortlarında ise sonuca özgü işlevsel görüntüleme veya kısa süreli sıvı belirteç değişiklikleri görülürken beyin hacmi, biliş ve bazı kan belirteçlerinde anlamlı fark bulunmadığı belirtiliyor. Deneysel modellerde blast'ın nörovasküler birimi, glia ve bağışıklık sinyallerini, sinaptik mitokondri solunumunu, beyaz cevher bütünlüğünü ve protein homeostazını bozduğu; iyileşme veya kalıcılığın modele ve maruziyet şemasına bağlı olduğu bildiriliyor. İnsan kanıtı ortak bir patojenik gidiş veya belirli bir nörodejeneratif hastalığa ilerleme göstermiyor; GFAP+UCH-L1 akut BT kararlarına yardımcı olurken nörofilaman, tau ve ileri görüntüleme blast'a özgü boylamsal doğrulama gerektiriyor.",
+  "added": "2026-12-20",
+  "pmid": "43216731"
  },
  {
   "doi": "10.1111/bdi.70234",
@@ -12750,8 +12860,9 @@
   "title": "Associations between striatal neurochemical changes and resting-state functional connectivity following transcranial temporal interference stimulation",
   "authors": "Shota Kimura, Hiroyuki Matsuta, Kana Matsumura ve ark.",
   "online": "2026-12-19",
-  "ozet": "Transkraniyal temporal girişim stimülasyonu sonrasında striatal nörokimyasal değişiklikler ile istirahat durumu fonksiyonel bağlantısallık arasındaki ilişkileri inceleyen bir araştırma makalesidir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-20"
+  "ozet": "Transkraniyal temporal girişim stimülasyonunun (tTIS) striatal nörokimyasal belirteçler ve istirahat durumu fonksiyonel bağlantısallık üzerindeki etkisi araştırıldı. 34 sağlıklı sağ elini kullanan katılımcı, sağ striatumu hedefleyen 20 Hz tTIS veya yalnızca taşıyıcı (0 Hz) kontrol grubuna randomize edildi; 30 dk stimülasyon öncesi ve sonrası 1H-MRS ve istirahat fMRI yapıldı. Striatal Glx/NAA her iki grupta da azaldı (tTIS p < 0,001; kontrol p = 0,009) ve gruplar arası fark anlamlı değildi (p = 0,138; düzeltilmiş p = 0,287); GABA+/NAA'da stimülasyona özgü değişiklik yoktu. Keşfedici analizde tTIS grubunda Glx/NAA değişimi ile sağ striatum–posterior singulat korteks bağlantısallığı değişimi ilişkiliydi (p = 0,040). Bulgular 20 Hz girişim zarfına özgü bir etkiyi kanıtlamıyor ve ileri araştırma gerektiriyor.",
+  "added": "2026-12-20",
+  "pmid": "43216653"
  },
  {
   "doi": "10.1016/j.brs.2026.103285",
@@ -12759,8 +12870,9 @@
   "title": "Biomimetic neuromodulation of scale-free neural activity causally shapes human perception",
   "authors": "Gianluca Marsicano, Giuseppe Di Dona, David Melcher ve ark.",
   "online": "2026-12-19",
-  "ozet": "Ölçekten bağımsız (scale-free) nöral aktivitenin biyomimetik nöromodülasyonunun insan algısını nedensel olarak nasıl şekillendirdiğini ele alan bir araştırma makalesidir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-20"
+  "ozet": "Ölçekten bağımsız (aperiyodik) nöral aktivitenin insan algısına nedensel katkısı araştırıldı. 28 katılımcıda, kişinin kendi istirahat EEG'sinden türetilen biyomimetik transkraniyal elektrik stimülasyon dalga biçimleri; daha düz (−%50), daha dik (+%50) veya değiştirilmemiş aperiyodik spektrumla ve sham koşuluyla randomize olarak uygulandı; katılımcılar iki flaş füzyon görevini yaptı. Dikleştirilmiş stimülasyon algısal kesinliği artırırken düzleştirilmiş stimülasyon zamansal pencereyi genişletti ve duyarlılığı azalttı; EEG aperiyodik üssü stimülasyon sonrası buna paralel değişti, osilasyon dinamikleri büyük ölçüde korundu. Başlangıçta daha dik spektrumu olanlar aperiyodik üs değişimine daha duyarlıydı. Yazarlar, ölçekten bağımsız aktivitenin görsel algının nedensel bir belirleyicisi olabileceğini ve bireyselleştirilmiş geniş bantlı nöromodülasyonun umut verici olduğunu belirtiyor.",
+  "added": "2026-12-20",
+  "pmid": "43216654"
  },
  {
   "doi": "10.1016/j.neurom.2026.11.022",
@@ -12777,8 +12889,9 @@
   "title": "Cognitive reserve across early stages of psychosis and depression: associations with cognition and functioning",
   "authors": "M Florencia Forte, Alexandra Stainton, Silvia Amoretti ve ark.",
   "online": "2026-12-19",
-  "ozet": "Psikoz ve depresyonun erken evrelerinde bilişsel rezervin bilişle ve işlevsellikle ilişkilerini inceleyen bir araştırma makalesidir. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-20"
+  "ozet": "Klinik yüksek riskli psikoz (CHR) ve yeni başlangıçlı depresyon (ROD) gibi erken evrelerde bilişsel rezervin (CR) rolü incelendi. PRONIA kohortundan 1192 katılımcı (sağlıklı kontrol, ROD, CHR, yeni başlangıçlı psikoz [ROP]) alındı; CR; kristalize sözel yetenek, eğitim yılı, okul performansı ve premorbid sosyallikten türetildi. CR gruplar arasında farklıydı (p < 0,001): en yüksek kontrollerde, ROD'da orta, CHR ve ROP'ta benzer biçimde düşüktü. Yüksek CR daha iyi bilişle ilişkiliydi (p < 0,001) ve bu ilişki gruplar arasında farklılaşmadı (p = 0,207). CR'nin 9. ay işlevselliğe bilişle aracılı dolaylı etkisi yalnızca ROP'ta anlamlıydı (sosyal 0,099; rol işlevi 0,164), ancak ROP–CHR farkı moderasyon testleriyle desteklenmedi. Yazarlar CR'nin erken psikoz ve depresyon evrelerinde de önemli olduğunu belirtiyor.",
+  "added": "2026-12-20",
+  "pmid": "43216344"
  },
  {
   "doi": "10.1016/s2215-0366(26)00309-3",
