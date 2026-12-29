@@ -1,5 +1,287 @@
 [
  {
+  "doi": "10.1016/j.brs.2026.103281",
+  "journal": "brs",
+  "title": "TMS-Evoked Corticospinal Beta Oscillations in Humans Recorded from Muscles",
+  "authors": "María Sarasquete, Alejandro Pascual-Valdunciel, Federica Ciurluini ve ark.",
+  "online": "2026-12-29",
+  "ozet": "TMS ile uyarılmış, kaslardan kaydedilen kortikospinal beta osilasyonlarını insanlarda inceleyen bir çalışma. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1192/bjp.2026.10919",
+  "journal": "bjp",
+  "title": "Predict and prevent: why dismissing suicide risk assessment tools is clinically, statistically and ethically mistaken",
+  "authors": "Seena Fazel, Merete Nordentoft",
+  "online": "2026-12-28",
+  "ozet": "Editoryal. Birleşik Krallık ve diğer yüksek gelirli ülkelerde kardiyovasküler ve kanser ölümleri evrensel ve risk tabakalı müdahalelerle belirgin azalırken intihar oranlarının son yıllarda düşmediği belirtiliyor. Yazarlar, psikiyatride klinik yargıya ek olarak yapılandırılmış, kanıta dayalı intihar riski değerlendirme araçlarının kullanılması gerektiğini savunuyor; bu araçların yardımsız değerlendirmeye göre avantajlarını vurguluyor ve kullanımlarına yönelik istatistiksel ve etik eleştirilere yanıt veriyor.",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1192/bjp.2026.10909",
+  "journal": "bjp",
+  "title": "Predicting mortality before a comorbidity trajectory is complete",
+  "authors": "Yuan Chen",
+  "online": "2026-12-28",
+  "pmid": "43244345",
+  "ozet": "Başlık, ölüm riskinin komorbidite seyri tamamlanmadan önce tahmin edilmesiyle ilgili bir yazıya işaret ediyor. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1192/bjp.2026.10913",
+  "journal": "bjp",
+  "title": "Temporal sequence of apathy and depression: longitudinal cohort study",
+  "authors": "Sijia Zhao, Nadine P. G. Paans, Didi Rhebergen ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Amaç: apatinin depresyon ve anksiyeteden ayrılıp ayrılmadığı ve bunlardan önce mi sonra mı geliştiği araştırıldı. Yöntem: NESDA ve NESDO kohortlarından, güncel/geçmiş depresif veya anksiyete bozukluğu olan 24–93 yaşında 2488 yetişkin; madde düzeyinde faktör analizi, kısmi korelasyonlar ve NESDO'da 6 yıllık çapraz gecikmeli panel modelleri kullanıldı. Bulgular: Üç apati faktörü (ilgisizlik ve atalet, bilişsel apati, davranışsal apati) depresyon ve anksiyeteden ayrıydı. Depresyon kontrol edildiğinde apati anksiyeteyle ilişkisizdi (kısmi ρ = −0,01), depresyonla ilişkisi sürdü (ρ = 0,37). Yüksek apati, sonraki dönemlerde düşük haz kapasitesini ve 2–6. yıllar arasında kötü depresif duygudurumu öngördü; tersi bulunmadı. Yüksek apatili katılımcılar daha çok çalışmadan ayrıldı. Sonuç: Apati ayrı bir klinik boyut olarak değerlendirilmelidir; bulgular gözlemsel olup nedensellik göstermez.",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1017/s0033291726106941",
+  "journal": "psymed",
+  "title": "Neighborhood social fragmentation and hippocampal volume: the moderating role of psychopathology among youth in the Philadelphia Neurodevelopmental Cohort",
+  "authors": "Benson S. Ku, Chengle Zhang, Ying Xu ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Amaç: mahalle düzeyinde sosyal parçalanmanın hipokampus hacmiyle ilişkisi ve psikopatolojinin bunu değiştirip değiştirmediği incelendi. Yöntem: Philadelphia Nörogelişimsel Kohortu'ndan adresi kodlanmış, yapısal görüntülemesi olan 1158 genç; doğrusal karma etkili modeller. Bulgular: Daha yüksek sosyal parçalanma, daha küçük sağ (β = −0,08) ve sol (β = −0,06) hipokampus hacmiyle ilişkiliydi. Eşik düzeyinde sanrılar bu ilişkiyi güçlendirdi (sağ β = −0,24; sol β = −0,23); eşik halüsinasyonlar ve majör depresif epizod düzenleyici etki göstermedi. Sonuç: Sosyal olarak ilişkili çevresel stresörler, psikoz riskiyle ilgili nörogelişimsel yollara katkıda bulunuyor olabilir.",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1017/s0033291726106345",
+  "journal": "psymed",
+  "title": "Distinguishing the language of mental and physical health: A sequential evaluation with model preregistration of automated clinical visit interviews",
+  "authors": "Oscar N.E. Kjell, Scott Feltman, H. Andrew Schwartz ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Amaç: ruhsal ve bedensel sağlığın doğal dilde nasıl farklı anlatıldığı incelendi. Yöntem: 11 Eylül ilk müdahale personeli ile yapılan otomatik, açık uçlu klinik görüşmelerde SEMP (ön kayıtlı model) tasarımı; dil tabanlı modeller geliştirme setinde (N = 1270) eğitildi, ileriye dönük bağımsız veride (N = 310) test edildi. Bulgular: Dil tabanlı değerlendirme, ruhsal ve fiziksel bileşen skorlarıyla r = 0,36 ve 0,37 korele oldu (ön kayıtlı eşikler aşıldı); klinik tanılarla uyum AUC = 0,74 (ruhsal) ve 0,65 (fiziksel) idi. Modeller, geleneksel öz-bildirimlere ek olarak ruhsal (ΔR² = 0,063) ve fiziksel (ΔR² = 0,032) sağlık maliyetlerinde anlamlı ek varyans açıkladı. Sonuç: Açık uçlu dil, derecelendirme ölçeklerinin ötesinde yorumlanabilir bilgi sağlayarak klinik değerlendirmeyi destekleyebilir.",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1017/s0033291726106825",
+  "journal": "psymed",
+  "title": "Comparative efficacy of antidepressants, noninvasive brain stimulation, and their combination for major depressive disorder in young people: A network meta-analysis of randomized controlled trials",
+  "authors": "Lifei Wang, Tianyou Fu, Zhengqing Wang ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Amaç: çocuk ve ergenlerde MDB'de antidepresanlar, invazif olmayan beyin stimülasyonu (NIBS) ve kombinasyonlarının karşılaştırmalı etkinlik ve güvenliği. Yöntem: RKÇ'lerin sistematik derlemesi ve frekansçı ağ meta-analizi; 36 rapor (n = 7783), birincil ağda 27 analiz birimi (n = 6508). Bulgular: Antidepresan kontrole göre üstündü (SMD = −0,15); NIBS + antidepresan, tek başına antidepresandan üstündü (SMD = −1,08). NIBS monoterapisi kontrolden farklı değildi; NIBS + antidepresan kontrole göre üstün bulundu (SMD = −1,23) ancak bu tahmin tamamen dolaylıydı. Sonuç: Kombine tedavi umut verici bir strateji olabilir; karşılaştırmalı etkinlik ve güvenliği netleştirmek için yeni çalışmalar gerekir.",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1017/s0033291726106886",
+  "journal": "psymed",
+  "title": "Dissociable decision processes underlying self-referential gaze perception across psychosis vulnerability",
+  "authors": "Harry Kam Hung Tsui, Olivia Calvin, Janet Hui-wen Hsiao ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Amaç: psikoz yatkınlığında öze göndermeli bakış algısının altındaki karar süreçleri incelendi. Yöntem: 40 klinik yüksek riskli (CHR), 58 psikotik deneyimli (PE) ve 58 sağlıklı kontrol; katılımcılar yüzlerin 'bana bakıyor' olup olmadığını yargıladı, seçimler ve tepki süreleri hiyerarşik sürüklenme-difüzyon modeliyle analiz edildi. Bulgular: Her iki yatkınlık grubunda da kontrollere göre daha fazla öze göndermeli bakış algısı vardı, ancak karar profilleri farklıydı: CHR'de bakış doğrudan görünümden yana kaydıkça kanıt birikimi modülasyonu azalmıştı; PE'de doğrudan bakışta kanıt birikimi hızlıydı, kendine yönelik başlangıç yanlılığı güçlü, bakış kaçıkken karar eşiği düşüktü. Sonuç: Benzer davranışsal fenotipler psikoz sürekliliğinde farklı örtük süreçleri gizleyebilir.",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1017/s0033291726106989",
+  "journal": "psymed",
+  "title": "Clozapine-associated obsessive-compulsive symptoms and disorders: A 2-year mirror-image study using electronic health records",
+  "authors": "Cecilia Casetta, Laura Mangiaterra, Stefano Bonora ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Amaç: klozapinle ilişkili obsesif-kompulsif belirti (OKB-belirti) ve OKB sıklığı, mevcut kesitsel/olgu verilerinin sınırlılıkları nedeniyle yeniden değerlendirildi. Yöntem: South London and Maudsley NHS verileriyle, şizofrenide klozapin başlanmadan önceki ve sonraki 2 yılı karşılaştıran doğal gözlemsel ayna-görüntü çalışması (365 hasta; McNemar testi). Bulgular: OKS öncesi 34 (%9,3), sonrası 33 (%9,0); OKB öncesi 4 (%1,1), sonrası 5 (%1,4); anlamlı değişim yoktu (p = 0,65; p = 0,32). İki hastada de novo OKS görüldü; önceden OKS/OKB olanlarda 8 olguda (%19,5) kötüleşme, 3'ünde iyileşme belgelendi. Sonuç: Klozapin anlamlı bir OKB/OKS artışıyla ilişkili bulunmadı; önceki ilişkilendirmeler yayın ve doğrulama yanlılıklarını yansıtıyor olabilir.",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1017/s003329172610693x",
+  "journal": "psymed",
+  "title": "Matching individuals to digital single-session interventions for depression: a machine-learning analysis of treatment-effect heterogeneity",
+  "authors": "Zishan Jiwani, Christian A. Webb, Qiang Xie ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Amaç: depresyonda dijital tek seanslık müdahalelerin (SSI) bireye eşleştirilmesinin yararı araştırıldı. Yöntem: depresif belirtili 7505 ABD'li yetişkini 12 SSI veya dikkat kontrolüne randomize eden kitle kaynaklı megaçalışmanın heterojenlik analizi; genelleştirilmiş rastgele ormanlarla bireysel koşullu ortalama tedavi etkileri ve gizli profil analizi. Bulgular: Herhangi bir SSI küçük ortalama yarar sağladı (0,33 PHQ-9 puanı, d = 0,07); hiçbir SSI diğerlerinden anlamlı üstün değildi. Dört küme saptandı; 1. ve 3. kümede belirli SSI'lar yaklaşık 1,1 PHQ-9 puanı (d = 0,24) yarar sağladı. Heterojenliğe göre atama 0,92 puan (d = 0,20) yarar sağladı; rastgele atamanın yaklaşık üç katı. Sonuç: Eşleştirme beklenen yararı artırabilir; ileriye dönük doğrulama gerekir.",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1017/s0033291726106990",
+  "journal": "psymed",
+  "title": "Total and cause-specific mortality and disability in patients with substance-induced psychosis: a cohort study in three national registries",
+  "authors": "Eline Borger Rognli, Carsten Hjorthøj, Heidi Taipale ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Amaç: madde kaynaklı psikozun (SIP) uzun dönem olumsuz sonuçları incelendi. Yöntem: Danimarka, Norveç ve İsveç ulusal kayıtları (1998–2021); SIP'li olgular yaş-cinsiyet eşleştirilmiş beş kontrolle karşılaştırıldı, ülke analizleri rastgele etkili meta-analizle birleştirildi. Bulgular: 39.888 SIP'li bireyde tüm nedenlere bağlı mortalite belirgin yüksekti (HR 9,82); doğal (HR 6,80) ve doğal olmayan (HR 20,51) ölümler artmıştı. En sık ölüm nedenleri diğer doğal nedenler (%19,5) ve intihar (%18,4) idi; zehirlenmeler en güçlü ilişkiyi gösterdi (HR 37,59). Malûliyet aylığı riski HR 13,15 idi. Sonuç: SIP'li bireylerde mortalite yaklaşık 10 kat, malûliyet 13 kat yüksektir; koruyucu çabalar gereklidir.",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1016/j.biopsych.2026.11.017",
+  "journal": "bp",
+  "title": "Neurobiology of Human Pavlovian-to-Instrumental Transfer: A Systematic Review",
+  "authors": "Ke Chen, Samanda Krasniqi, Florian Schlagenhauf ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Pavlovcu-enstrümantal aktarımın (PIT) insandaki nörobiyolojisine dair sistematik derleme. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1016/j.biopsych.2026.12.014",
+  "journal": "bp",
+  "title": "Tissue-resolved genetic mapping reveals a peripheral architecture distinguishing Alzheimer’s disease from canonical brain disorders",
+  "authors": "Qingyi Cao, Kunkai Su, Wenji Yuan ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Doku çözünürlüklü genetik haritalamayla Alzheimer hastalığını klasik beyin hastalıklarından ayıran periferik bir mimariyi bildiren bir çalışma. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1016/j.biopsych.2026.12.013",
+  "journal": "bp",
+  "title": "The Intergenerational Exposome: From 'Ghosts in The Nursery' to Biological Mechanisms Across Development",
+  "authors": "Ran Barzilay, Lani Tran, Varun Warrier",
+  "online": "2026-12-28",
+  "ozet": "Nesiller arası ekspozomu 'çocuk odasındaki hayaletler' kavramından gelişim boyunca biyolojik mekanizmalara uzanan biçimde ele alan bir yazı. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1016/j.biopsych.2026.12.015",
+  "journal": "bp",
+  "title": "Individual-Level Associations of Cognition and Personality-Related Traits With Adolescent Mental Health Vary Across Brain and Environmental Profiles",
+  "authors": "Jiadong Yan, Bin Wan, Paule Joanne Toussaint ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Bilişsel ve kişilikle ilişkili özelliklerin ergen ruh sağlığıyla bireysel düzeydeki ilişkilerinin beyin ve çevre profillerine göre değiştiğini ele alan bir çalışma. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1016/j.bpsc.2026.12.009",
+  "journal": "cnni",
+  "title": "Temporally constrained brain network dynamics in repetitive negative thinking across multiple domains of psychopathology: Evidence from co-activation pattern analysis",
+  "authors": "Martino Schettino, Leonardo Spitoni, Chiara Parrillo ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Çoklu psikopatoloji alanlarında tekrarlayan olumsuz düşüncede zamansal olarak kısıtlı beyin ağı dinamiklerini birlikte aktivasyon örüntüsü analiziyle inceleyen bir çalışma. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107166",
+  "journal": "nbr",
+  "title": "Cognitive and motor reserve as dimensions of clinical resilience in neurodegenerative disorders: A scoping review",
+  "authors": "Prisca De Roni, Daria Ardelean, Luisa Cacciante ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Nörodejeneratif hastalıklarda klinik dirençlilik boyutları olarak bilişsel ve motor rezervi ele alan bir kapsam derlemesi. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107171",
+  "journal": "nbr",
+  "title": "Early-Life Methamphetamine Exposure and the Adolescent Brain: Environmental Modulation of Neurobehavioral Development",
+  "authors": "Romana Šlamberová",
+  "online": "2026-12-28",
+  "ozet": "Erken yaşam metamfetamin maruziyeti ve ergen beyni üzerine, nörodavranışsal gelişimin çevresel modülasyonunu ele alan bir yazı. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107172",
+  "journal": "nbr",
+  "title": "Understanding actions across species: Integrating human and animal neuroscience through ideomotor theory",
+  "authors": "Warsha Barde, Shervin Safavi, Christian Frings ve ark.",
+  "online": "2026-12-28",
+  "ozet": "İnsan ve hayvan nörobilimini ideomotor kuram üzerinden birleştirerek türler arası eylem anlamayı ele alan bir yazı. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122918",
+  "journal": "jad",
+  "title": "Indirect associations of insomnia and sleep problems with depression through anxiety and rumination/repetitive negative thinking: A systematic review and meta-analytic structural equation modeling study",
+  "authors": "Yuting Wang, Tong Liu, Na Ni ve ark.",
+  "online": "2026-12-28",
+  "ozet": "İnsomnia ve uyku sorunlarının depresyonla ilişkisinde anksiyete ve ruminasyon/tekrarlayan olumsuz düşüncenin dolaylı rolünü inceleyen sistematik derleme ve meta-analitik yapısal eşitlik modelleme çalışması. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122890",
+  "journal": "jad",
+  "title": "Clinical markers associated with illness stages in bipolar disorder: Cross-sectional findings from the multicenter integrated BOARDING-PASS study",
+  "authors": "Nicolaja Girone, Laura Cremaschi, Monica Macellaro ve ark.",
+  "online": "2026-12-28",
+  "pmid": "43243840",
+  "ozet": "Amaç: bipolar bozuklukta (BB) klinik evreleme ile klinik tablo, hastalık yükü, işlevsellik ve tedavi özellikleri arasındaki ilişkiler. Yöntem: İtalyan çok merkezli BOARDING-PASS çalışmasının kesitsel analizi; üç psikiyatri kliniğinden 127 katılımcı Kupka ve Hillegers evreleme modeline göre sınıflandırıldı. Bulgular: Evre 3 en sık kategoriydi (%47,2). İleri evreler daha yüksek kümülatif hastalık yüküyle (psikotik belirtiler, mikst epizodlar, psikiyatrik yatışlar), daha fazla rezidüel duygudurum belirtisiyle ve daha kötü psikososyal işlevsellikle ilişkiliydi; sonuçlar yerleşik BB'ye sınırlandığında da sürdü. Tedavi uyumu ve farmakolojik tedavi örüntüleri de evrelere göre farklıydı. Sonuç: Evreler arasında epizod tekrarının ötesinde klinik karmaşıklık farkları var; boylamsal izlem prognostik değeri ve biyobelirteçlerle bütünleşmeyi belirleyebilir.",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122920",
+  "journal": "jad",
+  "title": "Vagus nerve stimulation for treatment-resistant depression: Durability of clinical benefit",
+  "authors": "Biljana Đapić Ivančić, Anđela Jukić, Ivan Perić ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Tedaviye dirençli depresyonda vagus siniri stimülasyonunun klinik yararının kalıcılığını ele alan bir çalışma. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122923",
+  "journal": "jad",
+  "title": "Beyond negative valence: Parsing anxiety- and depression-related content in computational self-evaluation",
+  "authors": "Michael J. Crowley, Peter J. Castagna, Stefon van Noordt ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Hesaplamalı öz-değerlendirmede olumsuz valansın ötesinde anksiyete ve depresyonla ilişkili içeriği ayrıştıran bir çalışma. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122892",
+  "journal": "jad",
+  "title": "Reduced fractional anisotropy of the corpus callosum body in psychotic major depression: Association with recent suicidal ideation",
+  "authors": "Andan Qian, Xueqian Xu, Manxue Hu ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Psikotik majör depresyonda korpus kallozum gövdesinde azalmış fraksiyonel anizotropiyi ve bunun yakın zamanlı intihar düşüncesiyle ilişkisini inceleyen bir çalışma. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122916",
+  "journal": "jad",
+  "title": "Enhancing antidepressant efficacy: A systematic review and meta-analysis of probiotics as adjunctive therapy for depressive symptoms",
+  "authors": "Yada Siripaopradit, Jaedsiree Thanakitcharu, Esther En Xin Tang ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Depresif belirtilerde yardımcı tedavi olarak probiyotiklerin etkisini inceleyen, antidepresan etkinliğinin artırılmasına yönelik sistematik derleme ve meta-analiz. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1016/j.jad.2026.122926",
+  "journal": "jad",
+  "title": "Testing the prospective validity of psychological suicide theories for suicide attempts using questionnaire and ecological momentary assessment data",
+  "authors": "Lena Spangenberg, Thomas Forkmann, Amelie Pettrich ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Psikolojik intihar kuramlarının, anket ve ekolojik anlık değerlendirme verileriyle intihar girişimlerini ileriye dönük öngörme geçerliğini test eden bir çalışma. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1155/da/2305107",
+  "journal": "da",
+  "title": "Burden of Depression and Predictors Among Prison Inmates in Ethiopia: A Systematic Review and Meta‐Analysis",
+  "authors": "Hailemariam Gezie, Dagnew Tigabu, Endalk Birrie Wondifraw ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Amaç: Etiyopya'daki mahkûmlarda depresyonun havuzlanmış yaygınlığı ve yordayıcıları. Yöntem: PubMed, African Journals Online, Hinari vb. kaynaklarda sistematik derleme ve meta-analiz; STATA 17'de rastgele etkili model, heterojenlik ve yayın yanlılığı değerlendirmeleri. Bulgular: 28 çalışma, 11.939 mahkûm; havuzlanmış depresyon yaygınlığı %54 (GA 48–60). Cezaevinde gelir getirici işe katılmama (POR = 3,29), kronik tıbbi hastalık (POR = 3,09), zayıf sosyal destek (POR = 3,08) ve intihar düşüncesi (POR = 5,57) depresyonla anlamlı ilişkiliydi. Sonuç: Etiyopyalı mahkûmların yarıdan fazlası depresyondadır; sağlık otoriteleri ve cezaevi yönetimi mahkûm ruh sağlığına dikkat etmelidir.",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1155/da/3647472",
+  "journal": "da",
+  "title": "Effects of Transcranial Direct Current Stimulation on Anxiety Symptoms and Neurophysiological Markers: A Randomized Controlled Trial",
+  "authors": "Flávia de Moraes, Victor Hugo Vieira Benvindo, Roberto Nonohay ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Amaç: anksiyete belirtilerinde evde uygulanan tDCS'nin etkinliği ve fizyolojik/nörofizyolojik göstergeler üzerindeki etkisi. Yöntem: GAD-7 ≥ 10 olan 60 yetişkinle randomize, çift kör, plasebo kontrollü RKÇ; aktif (n = 30) veya sham (n = 30) tDCS, F3 anot/F4 katot, 2 mA, 20 dk, 4 haftada 20 seans (18'i evde). Birincil sonuç GAD-7 değişimiydi. Bulgular: Her iki grupta GAD-7 anlamlı azaldı, zaman-grup etkileşimi yoktu; aktif tDCS sham'e üstün değildi, ikincil psikolojik sonuçlar da benzerdi. Fizyolojik ölçümlerde zaman-grup etkileşimi vardı (SDNN aktif grupta azaldı; RMSSD yalnızca aktif grupta azaldı) ve EEG spektral gücü aktif grupta tüm bantlarda daha yüksekti. Sonuç: Evde tDCS uygulanabilirdi, ancak anksiyeteyi azaltmada sham'den üstün değildi; biyobelirteç bulguları yeterli güçte çalışmalarda doğrulanmalıdır.",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1016/j.euroneuro.2026.113930",
+  "journal": "enp",
+  "title": "Mitochondria in anxiety: mechanisms and therapeutic opportunities",
+  "authors": "Carmen Sandi",
+  "online": "2026-12-28",
+  "ozet": "Anksiyetede mitokondrinin rolünü, mekanizmaları ve tedavi fırsatlarını ele alan bir yazı. (Ayrıntılı özet mevcut değil.)",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1002/gps.70274",
+  "journal": "ijgp",
+  "title": "Independent and Joint Effects of Sleep Disturbance and Physical Inactivity on Depressive Symptoms in Older Adults With Hypertension: A Cross‐Sectional Study",
+  "authors": "Ni Wang, Liang Shang, Jianjiao Yu ve ark.",
+  "online": "2026-12-28",
+  "ozet": "Amaç: hipertansif yaşlılarda uyku bozukluğu ve fiziksel inaktivitenin depresif belirtilerle bağımsız ve eklemeli etkileşimli ilişkisi. Yöntem: Shaanxi'de 60 yaş üstü 1599 hipertansif hastada kesitsel çalışma; çok değişkenli lojistik regresyon, çarpımsal ve eklemeli (RERI, AP, S) etkileşim analizleri. Bulgular: Uyku bozukluğu (OR 3,521) ve fiziksel inaktivite (OR 2,287) bağımsız olarak depresif belirtilerle ilişkiliydi; ikisi birlikteyken OR 9,602 idi. Eklemeli etkileşim pozitifti (RERI 3,382; AP 0,352; S 1,648). İkisinin birlikteliği tüm alt gruplarda en güçlü ilişkiyi gösterdi. Sonuç: Uyku ve fiziksel aktiviteyi birlikte hedefleyen müdahale bu popülasyonda yararlı olabilir; kesitsel tasarım nedensellik göstermez.",
+  "added": "2026-12-29"
+ },
+ {
+  "doi": "10.1016/j.neubiorev.2026.107167",
+  "journal": "nbr",
+  "title": "The lumbar spinal cord in numbers: Clues for spinal coding of somatosensory information",
+  "authors": "J.A. Lopez-Garcia, I. Rivera-Arconada",
+  "online": "2026-12-25",
+  "pmid": "43241816",
+  "ozet": "Derleme. Lomber omurilikteki birincil afferent tiplerini ve sayılarını, ayrıca omurilikten farklı yollarla beyin bölgelerine projekte olan nöron tiplerini ve sayılarını inceliyor. Giriş ve çıkış hatları arasında büyük niceliksel ve niteliksel uyumsuzluklar olduğu, bunun omuriliğin duyusal bilgiyi dönüştürme biçimine ipucu verebileceği belirtiliyor. Yazarlar, başlıca çıkan yolların farklı oranlarda polimodal aksonlu kodlama sistemleri kullanabileceği sonucuna varıyor.",
+  "added": "2026-12-29"
+ },
+ {
   "doi": "10.1111/acps.70162",
   "journal": "acta",
   "title": "Efficacy and Safety of Intranasal Oxytocin Across Psychiatric, Neurodevelopmental, and Neurocognitive Disorders: A Systematic Review and Meta‐Analysis",
@@ -1318,8 +1600,9 @@
   "title": "Computational Linguistic Alignment in Psychosis from Semi-Structured Clinical Interviews",
   "authors": "Emmanuel Olarewaju, Alban Voppel, Fiona Meister ve ark.",
   "online": "2026-12-23",
-  "ozet": "Başlığa göre psikozlu bireylerle yapılan yarı yapılandırılmış klinik görüşmelerde hesaplamalı dilbilimsel uyumu (linguistic alignment) inceleyen bir çalışma. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-23"
+  "ozet": "Amaç: psikozlu bir kişiyle görüşmede 'tuhaf' hissi uyandıran diyalojik uyumsuzluğun nicelleştirilmesi. Yöntem: 109 psikotik bozukluklu hasta ve 60 sağlıklı kontrolde, başlangıçta ve 12. ayda yarı yapılandırılmış görüşme transkriptlerinde üç düzeyli konuşma uyumu ayrıştırması (kayıt farklılaşması, gömme tabanlı eş zamanlılık, konuşmacı içi tutarlılık); doğrusal karma modeller. Bulgular: Hastalar görüşmeciden daha fazla sözcüksel-anlamsal ayrışma (d = 0,48) ve daha düşük eş zamanlılık (d = −0,59) gösterdi; bu, her iki zamanda da vardı. Görüşmecinin kendi tutarlılığı da hastalarla görüşmede azalmıştı (d = −0,33). Kayıt farklılaşması fakir düşünceyle, eş zamanlılık dezorganize düşünceyle ilişkiliydi. Sonuç: Psikozda diyalojik anlamsal koordinasyon yeniden yapılanıyor; bu metrikler rutin görüşmelerde iletişimsel işlevi ölçmek için ölçeklenebilir bir yaklaşım sunar.",
+  "added": "2026-12-23",
+  "pmid": "43228104"
  },
  {
   "doi": "10.1192/bjp.2026.10911",
@@ -1400,8 +1683,9 @@
   "title": "Changes in brain white matter hyperintensities and depressive symptoms. A systematic review of longitudinal evidence",
   "authors": "Eline Baad-Hansen, Naiara Demnitz, Kim Boesen ve ark.",
   "online": "2026-12-22",
-  "ozet": "Başlığa göre beyin beyaz cevher hiperintensitelerindeki değişimler ile depresif belirtiler arasındaki ilişkiyi boylamsal kanıtlar üzerinden inceleyen bir sistematik derleme. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-23"
+  "ozet": "Sistematik derleme. Beyaz cevher hiperintensiteleri (WMH) ile depresif belirtiler arasındaki boylamsal ilişki incelendi; PubMed, Embase, Scopus ve PsycINFO'da ≥ 2 zaman noktalı prospektif kohort ve RKÇ'ler alındı, yanlılık riski ROBINS-E ile değerlendirildi. Toplam 17.693 katılımcılı 22 çalışma (21 gözlemsel kohort, 1 RKÇ) dahil edildi; çoğu WMH düzeyinin depresif belirti değişimiyle ilişkisini inceliyordu. Bulgular karışık ve çok heterojendi, net bir sonuç çıkarılamadı. Yazarlar iki yönün de test edilmesini ve zamansal sıranın belirlenmesi için ek ölçüm zamanlarını öneriyor.",
+  "added": "2026-12-23",
+  "pmid": "43228123"
  },
  {
   "doi": "10.1016/j.jad.2026.122911",
@@ -1409,8 +1693,9 @@
   "title": "Treatment complexity and healthcare utilisation in bipolar disorder with comorbid borderline personality disorder: A PADRIS-PRESTO population-based registry study",
   "authors": "Simone Pardossi, Vincenzo Oliva, Gerard Anmella ve ark.",
   "online": "2026-12-22",
-  "ozet": "Başlığa göre komorbid borderline kişilik bozukluğu olan bipolar bozuklukta tedavi karmaşıklığı ve sağlık hizmeti kullanımını PADRIS-PRESTO nüfus temelli kayıt verileriyle inceleyen bir çalışma. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-23"
+  "ozet": "Amaç: BB'de eşlik eden sınır kişilik bozukluğunun (SKB) psikotrop maruziyeti, tedavi karmaşıklığı ve ruh sağlığı hizmeti kullanımıyla ilişkisi. Yöntem: Katalan PADRIS-PRESTO kaydı (2010–2019), retrospektif popülasyon temelli çalışma; 24.253 BB'li birey, %6,69'unda SKB. Bulgular: BB-SKB'de psikotrop maruziyeti daha yüksekti (β = 438,45 DDD/yıl); ≥ 3 ilaçlı rejimler daha sıktı (%28,2 vs %16,4); psikiyatrik yatış, ayaktan görüşme ve acil servis başvuru oranları 1,31–1,97 kat yüksekti. İlişki BB alt tiplerinde ve duyarlılık analizlerinde sürdü. Sınırlılıklar: retrospektif tasarım, ICD-10 kodlaması, dispensasyon verisi. Sonuç: SKB eşlik eden BB, yapılandırılmış psikoterapiler ve ilaç gözden geçirmesi gerektirebilecek klinik olarak karmaşık bir alt gruptur.",
+  "added": "2026-12-23",
+  "pmid": "43228208"
  },
  {
   "doi": "10.1016/j.jad.2026.122913",
@@ -1418,8 +1703,9 @@
   "title": "Mitigating depression vulnerability: long-term prevention by sleep interventions?",
   "authors": "Joyce E. Reesen, Jeanne Leerssen, Oti Lakbila-Kamal ve ark.",
   "online": "2026-12-22",
-  "ozet": "Başlığa göre uyku müdahalelerinin depresyona kırılganlığı azaltmada uzun vadeli önleyici rolünü sorgulayan bir yazı. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-23"
+  "ozet": "Amaç: uyku müdahalelerinin uzun dönemde depresyon insidansını azaltıp azaltmadığı. Yöntem: İki RKÇ'nin katılımcıları 4 yıllık izleme çağrıldı; başlangıçta ruhsal bozukluğu olmayan 237 insomnialı yetişkin; BDT-İ, sirkadiyen ritim desteği (CRS), kombinasyon veya müdahalesizlik; insidans depresyon CIDI-SF ile değerlendirildi. Bulgular: Ortalama izlem 3,9 yıl, 71 katılımcıda (%30) depresyon gelişti. BDT-İ + CRS kombinasyonu riski azalttı (OR 0,28), tek başına etkileri yoktu. Etki, uyku ilacı kullanmayan belirtilmemiş insomnialılarda (OR 0,13) görüldü, ruhsal bozukluk için yüksek riskli ve ilaç kullanabilen grupta görülmedi (OR 0,50; p = 0,32). Sonuç: Altgruba dayalı tedavi tabakalaması önemlidir; yüksek riskli gruplar için alternatif stratejiler gerekir (izlem analizi post hoc).",
+  "added": "2026-12-23",
+  "pmid": "43228207"
  },
  {
   "doi": "10.1186/s40345-026-00462-6",
@@ -1427,7 +1713,7 @@
   "title": "Asymmetric temporal coupling of depressive and hypo/manic symptoms in bipolar disorder",
   "authors": "Norm O’Rourke, Andrew Sixsmith, Yonathan Osovizky ve ark.",
   "online": "2026-12-22",
-  "ozet": "Başlığa göre bipolar bozuklukta depresif ve hipo/manik belirtiler arasındaki asimetrik zamansal bağlantıyı inceleyen bir çalışma. (Ayrıntılı özet mevcut değil.)",
+  "ozet": "Amaç: BB'de depresif ve hipo/manik belirti boyutları arasındaki kısa zaman ölçekli ilişkiler. Yöntem: BADAS çalışmasından 50 BB'li yetişkin; 3–14 ay boyunca günde iki kez akıllı telefonla EKA (BDSx); çok düzeyli vektör otoregresyon. Bulgular: Dört boyutun tümü otoregresif süreklilik gösterdi (varyansın %55,9–70,6'sı bireyiçi). Depresyonun bilişsel belirtileri sonraki somatik belirtileri (β = 0,119) ve hipo/maninin 'affrontive' belirtilerini (β = 0,095) öngördü; somatik belirtiler de sonraki affrontive belirtileri öngördü (β = 0,054). Depresif boyutlar sonraki coşku/içgörü kaybını öngörmedi; ters yönde coşku/içgörü kaybı somatik depresif (β = 0,057) ve affrontive belirtileri (β = 0,044) öngördü. Sonuç: İlişkiler boyuta özgü ve asimetriktir; mütevazı olup tekrarlanmalıdır, bireysel düzeyde öngörü geçerliği göstermez.",
   "added": "2026-12-23"
  },
  {
