@@ -1,5 +1,75 @@
 [
  {
+  "doi": "10.1176/appi.ajp.20260936",
+  "journal": "ajp",
+  "title": "Are We Getting Closer to Identifying the Critical Period When Cognitive Functioning Worsens With the Onset of Prodromal Psychosis?",
+  "authors": "Philip D. Harvey",
+  "online": "2027-01-01",
+  "pmid": "43263785",
+  "ozet": "Psikoz prodromunda bilişsel işlevlerin hangi dönemde kötüleştiğini ele alan bir yazıdır; başlığa göre bilişsel gerilemenin kritik döneminin belirlenmesine yaklaşılıp yaklaşılmadığı tartışılmaktadır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2027-01-02"
+ },
+ {
+  "doi": "10.1176/appi.ajp.20260988",
+  "journal": "ajp",
+  "title": "A Prefrontal Cortical Network Enriched in Synaptic Genes: The Search for Molecular Vulnerabilities in Schizophrenia",
+  "authors": "Amy F.T. Arnsten, Christopher Cardenas, Fenna Krienen ve ark.",
+  "online": "2027-01-01",
+  "pmid": "43263789",
+  "ozet": "Şizofrenide sinaptik genlerce zengin bir prefrontal kortikal ağı ve olası moleküler kırılganlıkları araştıran bir çalışma/yazıdır. (Ayrıntılı özet mevcut değil.)",
+  "added": "2027-01-02"
+ },
+ {
+  "doi": "10.1176/appi.ajp.20261065",
+  "journal": "ajp",
+  "title": "Catatonia",
+  "authors": "Joshua R. Smith, Jo Ellen Wilson, Stephan Heckers",
+  "online": "2027-01-01",
+  "pmid": "43263788",
+  "ozet": "Katatoni üzerine bir derlemedir. Şizofreni alt tiplerinin DSM-5 ve ICD-11'den kaldırılmasıyla katatoniye ilgi şizofreni spektrumunun ötesinde yeniden artmış; katatoni artık psikiyatrik ve tıbbi tanılara belirteç olarak eklenebilmekte ya da ayrı tanı olarak konabilmektedir. Yazarlar psikotik bozukluklar, nörogelişimsel bozukluklar ve tıbbi durumlardaki katatoni fenotipini gözden geçirir. Şizofreni tanı ölçütlerinde katatoninin yeri, aşırı örgütsüz davranış ve avolisyonla ilişkisi açısından netleştirilmelidir. Otizm spektrumu gibi nörogelişimsel bozukluklarda katatoninin tanınması tedavi sonuçlarını iyileştirir; deliryum ve otoantikor ensefaliti gibi tıbbi durumlar da katatoni özellikleriyle seyredebilir ve uygun tedavi gerektirir.",
+  "added": "2027-01-02"
+ },
+ {
+  "doi": "10.1176/appi.ajp.20261076",
+  "journal": "ajp",
+  "title": "A Place for Iron in the Pathophysiology of Psychotic Illness, Forged and Tempered",
+  "authors": "Clifford M. Cassidy, Yicun Wang",
+  "online": "2027-01-01",
+  "pmid": "43263791",
+  "ozet": "Psikotik hastalıkların patofizyolojisinde demirin rolünü ele alan bir yazıdır (başlığa göre). (Ayrıntılı özet mevcut değil.)",
+  "added": "2027-01-02"
+ },
+ {
+  "doi": "10.1176/appi.ajp.20261079",
+  "journal": "ajp",
+  "title": "Catatonia—Motor Versus Psychomotor: Lessons From an Enigma",
+  "authors": "Georg Northoff",
+  "online": "2027-01-01",
+  "pmid": "43263790",
+  "ozet": "Katatoninin motor ve psikomotor boyutlarını karşılaştıran, bu \"muammalı\" tablodan çıkarılacak dersleri tartışan bir yazıdır (başlığa göre). (Ayrıntılı özet mevcut değil.)",
+  "added": "2027-01-02"
+ },
+ {
+  "doi": "10.1176/appi.ajp.20261101",
+  "journal": "ajp",
+  "title": "Integrated Treatment for Co-Occurring Substance Use and Psychiatric Disorders: An Urgent Need",
+  "authors": "Kathleen T. Brady",
+  "online": "2027-01-01",
+  "pmid": "43263786",
+  "ozet": "Madde kullanım bozukluğu ile psikiyatrik bozuklukların birlikte görüldüğü durumlarda bütünleşik tedaviye acil ihtiyaç olduğunu savunan bir görüş/editoryal yazıdır (başlığa göre). (Ayrıntılı özet mevcut değil.)",
+  "added": "2027-01-02"
+ },
+ {
+  "doi": "10.1176/appi.ajp.20261123",
+  "journal": "ajp",
+  "title": "Schizophrenia, Catatonia, and Other Psychotic Disorders",
+  "authors": "Ned H. Kalin",
+  "online": "2027-01-01",
+  "pmid": "43263787",
+  "ozet": "Şizofreni, katatoni ve diğer psikotik bozuklukları ele alan bir yazıdır (başlığa göre). (Ayrıntılı özet mevcut değil.)",
+  "added": "2027-01-02"
+ },
+ {
   "doi": "10.1016/j.neubiorev.2026.107184",
   "journal": "nbr",
   "title": "Neurodevelopment before neurodegeneration: neuroimaging, cognitive, and behavioural evidence in young Huntington’s disease, autosomal dominant Alzheimer’s disease, and familial frontotemporal dementia carriers",
@@ -367,8 +437,9 @@
   "title": "TMS-Evoked Corticospinal Beta Oscillations in Humans Recorded from Muscles",
   "authors": "María Sarasquete, Alejandro Pascual-Valdunciel, Federica Ciurluini ve ark.",
   "online": "2026-12-29",
-  "ozet": "TMS ile uyarılmış, kaslardan kaydedilen kortikospinal beta osilasyonlarını insanlarda inceleyen bir çalışma. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-29"
+  "ozet": "Transkraniyal manyetik stimülasyonun (TMS) kaslardan kaydedilen kortikospinal beta salınımlarını uyarıp uyarmadığı ve bunların endojen beta ritimleriyle aynı nöral kaynakları paylaşıp paylaşmadığı araştırıldı. Sağlıklı katılımcılarda motor kortekse eşik altı tek atımlı TMS uygulanırken tonik aktif kaslardan EMG kaydedildi; uyarım şiddeti, bobin yönü ve bölgesi değiştirildi, eşzamanlı EEG ve motor ünite düzeyinde ileri EMG teknikleri kullanıldı. TMS, EMG'de sağlam ve kısa latanslı beta bandı artışı oluşturdu; yanıtlar hedeflenen primer motor kortekste inhibitör internöronların aktivasyonundan kaynaklanıyordu ve kortiko-musküler koherans özellikleri bu yanıtların endojen beta aktivitesiyle aynı kortikal kaynaklara sahip olduğunu gösterdi. Yazarlar kas kayıtlarının TMS kaynaklı kortikospinal beta salınımları için duyarlı ve fizyolojik olarak anlamlı bir okuma sağlayabileceğini belirtir.",
+  "added": "2026-12-29",
+  "pmid": "43250991"
  },
  {
   "doi": "10.1192/bjp.2026.10919",
@@ -487,8 +558,9 @@
   "title": "The Intergenerational Exposome: From 'Ghosts in The Nursery' to Biological Mechanisms Across Development",
   "authors": "Ran Barzilay, Lani Tran, Varun Warrier",
   "online": "2026-12-28",
-  "ozet": "Nesiller arası ekspozomu 'çocuk odasındaki hayaletler' kavramından gelişim boyunca biyolojik mekanizmalara uzanan biçimde ele alan bir yazı. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-29"
+  "ozet": "Derleme. Ekspozom çerçevesinin kuşaklar arası boyutunun çocuk ve ergen ruh sağlığı araştırmalarına yeterince entegre edilmediği belirtilerek, ebeveyn ve atalardan gelen maruziyetlerin sosyal, biyolojik ve genetik yollarla çocuk ruh sağlığını nasıl şekillendirdiği incelenir. Gebelik öncesi, gebelik ve bebeklik-ergenlik dönemi maruziyetlerinin hem kırılganlık hem dayanıklılığın aktarımına katkısı, ebeveyn genotipinin gen-çevre korelasyonu ve genetik besleme (genetic nurture) yoluyla etkisi ve kuşaklar arası çevresel etkilerin biyolojik olarak nasıl yerleştiği tartışılır. Yazarlar, risk aktarım mekanizmalarını belirlemek ve dayanıklılığı artıran müdahaleler geliştirmek için kuşaklar arası ekspozom bakış açısını önerir.",
+  "added": "2026-12-29",
+  "pmid": "43251040"
  },
  {
   "doi": "10.1016/j.biopsych.2026.12.015",
@@ -496,8 +568,9 @@
   "title": "Individual-Level Associations of Cognition and Personality-Related Traits With Adolescent Mental Health Vary Across Brain and Environmental Profiles",
   "authors": "Jiadong Yan, Bin Wan, Paule Joanne Toussaint ve ark.",
   "online": "2026-12-28",
-  "ozet": "Bilişsel ve kişilikle ilişkili özelliklerin ergen ruh sağlığıyla bireysel düzeydeki ilişkilerinin beyin ve çevre profillerine göre değiştiğini ele alan bir çalışma. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-29"
+  "ozet": "Bilişsel yetiler ve kişilikle ilişkili özelliklerin ergen ruh sağlığı ile ilişkisinin beyin, çevre ve puberte profillerine göre nasıl değiştiği araştırıldı. ABCD çalışması verileriyle (N=4501) 16610 beyin yapısı, çevre ve puberte ölçümü taranarak 6 bilişsel yeti ve 9 kişilik özelliğinin 11 ruh sağlığı belirtisiyle oluşturduğu 165 çift, çok faktörlü mediasyon ve boylamsal etkileşim modelleriyle incelendi; bağımsız bir kohort (N=280) keşfedici olarak kullanıldı. Anlamlı mediasyon gösteren çiftlerin çoğunda boylamsal ilişki de anlamlıydı; bunlar bilişsel kontrol ve duygu düzenlemeyle ilgili frontal-temporal kortikal bölgeler, aile çatışması ve hafta sonu ekran kullanımı gibi bağlamlarla ilişkiliydi. Bireysel heterojenlik hesaba katıldığında dürtüsellik ve inhibisyon/aktivasyon özellikleri bilişsel yetilerden daha belirgindi; bağımsız kohortta eşlenebilen 7 çiftin tümü yön olarak tutarlıydı. Yazarlar bulguların psikopatoloji önleme araştırmaları için aday özellik belirlemeye çerçeve sunduğunu belirtir.",
+  "added": "2026-12-29",
+  "pmid": "43251043"
  },
  {
   "doi": "10.1016/j.bpsc.2026.12.009",
@@ -505,8 +578,9 @@
   "title": "Temporally constrained brain network dynamics in repetitive negative thinking across multiple domains of psychopathology: Evidence from co-activation pattern analysis",
   "authors": "Martino Schettino, Leonardo Spitoni, Chiara Parrillo ve ark.",
   "online": "2026-12-28",
-  "ozet": "Çoklu psikopatoloji alanlarında tekrarlayan olumsuz düşüncede zamansal olarak kısıtlı beyin ağı dinamiklerini birlikte aktivasyon örüntüsü analiziyle inceleyen bir çalışma. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-29"
+  "ozet": "Transdiagnostik tekrarlayıcı olumsuz düşünmenin (RNT) beyin ağ dinamikleriyle ilişkisi araştırıldı. İlaç kullanmayan 57 katılımcı (patolojik olmayandan patolojik RNT düzeyine), dinlenim durumu fMRG'sinde ve deneysel RNT indüksiyonu sonrası ikinci dinlenim taramasında incelendi; çoklu öz-bildirim ölçümlerinden transdiagnostik RNT skoru türetildi ve eş-aktivasyon örüntüsü analiziyle 5 tekrarlayan beyin durumu saptandı. İlk taramada varsayılan mod ağının ve salience ağının baskın olduğu iki durumun daha uzun kalıcılığı ve limbik ko-aktivasyon/DMN deaktivasyonlu durumda daha uzun kalış süresi yüksek RNT'yi öngördü; indüksiyon sonrası dinamikler özellik RNT'sini öngörmedi, ancak bu taramada içe dönük ve salience durumları arasındaki geçiş esnekliği özellikle patolojik RNT'li katılımcılarda düşüktü. Yazarlar RNT'nin zamansal olarak kısıtlı, kalıcılığı artmış ve esnekliği azalmış büyük ölçekli ağ durumlarıyla karakterize olduğunu belirtir.",
+  "added": "2026-12-29",
+  "pmid": "43251050"
  },
  {
   "doi": "10.1016/j.neubiorev.2026.107166",
@@ -514,8 +588,9 @@
   "title": "Cognitive and motor reserve as dimensions of clinical resilience in neurodegenerative disorders: A scoping review",
   "authors": "Prisca De Roni, Daria Ardelean, Luisa Cacciante ve ark.",
   "online": "2026-12-28",
-  "ozet": "Nörodejeneratif hastalıklarda klinik dirençlilik boyutları olarak bilişsel ve motor rezervi ele alan bir kapsam derlemesi. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-29"
+  "ozet": "Nörodejeneratif hastalıklarda bilişsel rezerv (CR) ve motor rezervin (MR) nasıl kavramsallaştırıldığı, ölçüldüğü ve prognoz, rehabilitasyon yanıtı ve nöral mekanizmalara uygulandığı haritalandı (kapsam derlemesi; JBI ve PRISMA-ScR). PubMed, Embase, Cochrane CENTRAL ve Web of Science'ta arama yapıldı, 79 makale dahil edildi: 70'i CR, 7'si MR, 2'si her ikisini inceliyordu. CR çoğunlukla vekil göstergelerle, MR ise daha çok rezidüel yöntemlerle değerlendirilmişti. Yüksek CR; gecikmiş semptom başlangıcı, yavaş ilerleme, demansa dönüşüm riskinde azalma ve benzer nörodejenerasyona rağmen daha iyi bilişle ilişkiliydi; MR için benzer koruyucu ilişkiler vardı ancak kanıt sınırlıydı. Rehabilitasyon yanıtına dair kanıt azdı. Yazarlar CR ve MR'nin kısmen ayrı ama etkileşen klinik dayanıklılık boyutları olduğunu, standart çok boyutlu ölçümlere ve boylamsal girişim çalışmalarına ihtiyaç bulunduğunu belirtir.",
+  "added": "2026-12-29",
+  "pmid": "43250585"
  },
  {
   "doi": "10.1016/j.neubiorev.2026.107171",
@@ -523,8 +598,9 @@
   "title": "Early-Life Methamphetamine Exposure and the Adolescent Brain: Environmental Modulation of Neurobehavioral Development",
   "authors": "Romana Šlamberová",
   "online": "2026-12-28",
-  "ozet": "Erken yaşam metamfetamin maruziyeti ve ergen beyni üzerine, nörodavranışsal gelişimin çevresel modülasyonunu ele alan bir yazı. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-29"
+  "ozet": "Anlatı derlemesi. Erken dönem metamfetamin (MA) maruziyetinin ergen beyni ve nörodavranışsal gelişim üzerindeki etkileri, çevresel modülasyon açısından ele alınır. Bağımsız neonatal MA çalışmaları ile yazarların sıçan modeli (doğum sonrası 1-12. günlerde doğrudan/dolaylı MA) birleştirilir. Kalıcı mekânsal öğrenme-bellek bozuklukları maruziyet zamanlaması ve doza göre değişir; faktöriyel çalışmalarda MA, çevresel zenginleştirme ve sütten kesme sonrası barınma arasında davranış, monoaminerjik-glutamaterjik düzeyler ve nörotrofik faktörler için etkileşimler saptanmış, ancak zenginleştirme MA ile ilişkili değişiklikleri her zaman azaltmamıştır. Erken ergenlikte dopamin farkının görülmemesi işlevsel iyileşmeden çok biyokimyasal normalleşmeyi düşündürür. IDEAL çalışması gibi klinik bulgular doğum sonrası deneyimin önemini vurgular, ancak insan prenatal maruziyeti ile neonatal kemirgen modeli doğrudan eşdeğer değildir. Kalıcı disfonksiyon, normalleşme, iyileşme ve telafiyi ayıran bütünleştirici bir çerçeve önerilir.",
+  "added": "2026-12-29",
+  "pmid": "43250748"
  },
  {
   "doi": "10.1016/j.neubiorev.2026.107172",
@@ -532,8 +608,9 @@
   "title": "Understanding actions across species: Integrating human and animal neuroscience through ideomotor theory",
   "authors": "Warsha Barde, Shervin Safavi, Christian Frings ve ark.",
   "online": "2026-12-28",
-  "ozet": "İnsan ve hayvan nörobilimini ideomotor kuram üzerinden birleştirerek türler arası eylem anlamayı ele alan bir yazı. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-29"
+  "ozet": "Derleme/kuramsal makale. Ideomotor kuram, öğrenilmiş bir etki temsilinin etkinleşmesinin ilişkili eylemi geri çağırabileceğini öne sürer; yazarlar Olay Kodlama Kuramı ile Eylem Kontrolünde Bağlama ve Geri Çağırma çerçevelerini, insan ideomotor öğrenmesi ile hayvan araçsal kontrolünü birleştiren önceki yaklaşımlar üzerine kurarak nöral mekanizmalarla ilişkilendirir. Duyusal etki kimliği ile güncel sonuç değeri, eylem geri çağırma ile seçim ve motor yürütme ayrılır; koşullanma, pekiştirmeli öğrenme, uzamsal gezinme, duyusal öngörü ve sosyal davranışta etkiye özgü yeniden etkinleşme ve yeniden haritalamayı sınayacak testler önerilir. Kortiko-striatal ve hipokampal-entorinal devreler, salınımsal koordinasyon ve hücresel plastisite aday mekanizmalar olarak sunulur. Yazarlar insan deneyleri ile hayvan araştırmalarının karşılıklı çevirisine dayanan sınanabilir bir araştırma programı ortaya koyar.",
+  "added": "2026-12-29",
+  "pmid": "43250747"
  },
  {
   "doi": "10.1016/j.jad.2026.122918",
@@ -541,8 +618,9 @@
   "title": "Indirect associations of insomnia and sleep problems with depression through anxiety and rumination/repetitive negative thinking: A systematic review and meta-analytic structural equation modeling study",
   "authors": "Yuting Wang, Tong Liu, Na Ni ve ark.",
   "online": "2026-12-28",
-  "ozet": "İnsomnia ve uyku sorunlarının depresyonla ilişkisinde anksiyete ve ruminasyon/tekrarlayan olumsuz düşüncenin dolaylı rolünü inceleyen sistematik derleme ve meta-analitik yapısal eşitlik modelleme çalışması. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-29"
+  "ozet": "Uykusuzluk ve uyku sorunlarının depresyonla ilişkisinde anksiyete ve ruminasyon/tekrarlayıcı olumsuz düşüncenin (RNT) dolaylı ilişkileri, sistematik derleme ve meta-analitik yapısal eşitlik modellemesiyle incelendi. PubMed, Web of Science, Embase ve PsycINFO'da arama yapıldı; 43 çalışmadan 44 bağımsız matris (N=36.911) rastgele etkili iki aşamalı SEM ile analiz edildi. Tüm havuzlanmış korelasyonlar pozitifti, heterojenite yüksekti (I²=%88,5-96,5). Anksiyete üzerinden dolaylı ilişki 0,297 (%95 GA 0,256-0,342), ruminasyon/RNT üzerinden 0,033 (%95 GA 0,002-0,062) idi; fark 0,264'tü, ancak paylaşılan varyansın atanma biçimine göre 0,093-0,302 arasında değişti. Matrislerin 37'si kesitseldi, yalnızca 8'i klinik/özel popülasyondan geliyordu. Yazarlar anksiyete yoluyla dolaylı ilişkinin ruminasyon/RNT'ninkinden büyük olduğunu, ancak bunun ayrı psikolojik yolları, nedensel sıralamayı veya tedavi önceliğini kanıtlamadığını belirtir.",
+  "added": "2026-12-29",
+  "pmid": "43250910"
  },
  {
   "doi": "10.1016/j.jad.2026.122890",
@@ -560,8 +638,9 @@
   "title": "Vagus nerve stimulation for treatment-resistant depression: Durability of clinical benefit",
   "authors": "Biljana Đapić Ivančić, Anđela Jukić, Ivan Perić ve ark.",
   "online": "2026-12-28",
-  "ozet": "Tedaviye dirençli depresyonda vagus siniri stimülasyonunun klinik yararının kalıcılığını ele alan bir çalışma. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-29"
+  "ozet": "Tedaviye dirençli depresyonda (TRD) implante vagus sinir stimülasyonunun (VNS) etkisinin kalıcılığını değerlendiren anlatı derlemesidir (literatür güncellemesi 15 Ekim 2026'ya kadar). RECOVER çalışmasında unipolar etkinlik analizine giren 493 katılımcıda, 3-12. aylarda MADRS yanıtında geçen zaman yüzdesi olan birincil sonuç aktif ve sham VNS arasında ayırt edici değildi (%18,9'a karşı %16,3; p=0,137; OR 1,17, %95 GA 0,82-1,65); bazı ikincil semptom, işlev ve yaşam kalitesi sonuçları aktif stimülasyon lehineydi. İki yıllık aktif kol uzantısında 12. ay yararlanıcılarının ortanca %81,3'ü 24. ayda en az anlamlı yararı korudu; üç yıllık preprint ve beş yıllık kayıt analizleri yanıtlılarda kalıcılığı destekler. Seçilim, kayıp ve 12. aydan sonra inaktif karşılaştırıcı bulunmaması sınırlılıktır. Yazarlar VNS'nin seçilmiş belirgin TRD hastalarında gecikmeli ve sürdürülen fayda sağlayabileceğini, kararlarda doğrulanmamış birincil etkinlik hipotezi, implantasyon riskleri ve tolerabilitenin birlikte düşünülmesi gerektiğini belirtir.",
+  "added": "2026-12-29",
+  "pmid": "43250915"
  },
  {
   "doi": "10.1016/j.jad.2026.122923",
@@ -569,8 +648,9 @@
   "title": "Beyond negative valence: Parsing anxiety- and depression-related content in computational self-evaluation",
   "authors": "Michael J. Crowley, Peter J. Castagna, Stefon van Noordt ve ark.",
   "online": "2026-12-28",
-  "ozet": "Hesaplamalı öz-değerlendirmede olumsuz valansın ötesinde anksiyete ve depresyonla ilişkili içeriği ayrıştıran bir çalışma. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-29"
+  "ozet": "Anksiyete ve depresyona özgü içeriğin hesaplamalı öz-değerlendirmede ayrıştırılıp ayrıştırılamayacağı, ilgili ergen belirtileriyle ilişkisi açısından test edildi. Kesitsel çalışmada 12-17 yaş 109 toplum ergeni Öz-Referans Kodlama Görevi'ni (SRET) tamamladı; olumlu, anksiyete ilişkili olumsuz, depresyon ilişkili olumsuz ve diğer olumsuz sıfatlar için hiyerarşik sürüklenme-difüzyon modeliyle sürüklenme hızları kestirildi (birincil regresyonlar N=106). Anksiyete ilişkili sürüklenme her iki sosyal anksiyete ölçümüyle, depresyon ilişkili sürüklenme depresif belirtiler ve olumsuz duygudurumla ilişkiliydi; dört koşullu ilişki Holm düzeltmesinden sonra da anlamlıydı (düzeltilmiş p=0,003-0,009) ve eşleşen sürüklenme R²'yi 0,043-0,073 artırdı. İki sürüklenme tahmini birbiriyle ilişkiliydi (r=0,717); doğrudan katsayı karşılaştırmaları alan-tercihli ilişkiyi göstermedi. Madde setlerinin küçük ve eşit olmaması sınırlılıktı. Yazarlar olumsuz öz-tanımlamaların klinik bilgisinin kullanılan içeriğe kısmen bağlı olduğunu belirtir.",
+  "added": "2026-12-29",
+  "pmid": "43250911"
  },
  {
   "doi": "10.1016/j.jad.2026.122892",
@@ -578,8 +658,9 @@
   "title": "Reduced fractional anisotropy of the corpus callosum body in psychotic major depression: Association with recent suicidal ideation",
   "authors": "Andan Qian, Xueqian Xu, Manxue Hu ve ark.",
   "online": "2026-12-28",
-  "ozet": "Psikotik majör depresyonda korpus kallozum gövdesinde azalmış fraksiyonel anizotropiyi ve bunun yakın zamanlı intihar düşüncesiyle ilişkisini inceleyen bir çalışma. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-29"
+  "ozet": "Psikotik majör depresyonda (PMD) beyaz cevher anormallikleri ve yakın dönem intihar düşüncesi ile ilişkisi araştırıldı. 39 sağlıklı kontrol, 40 psikotik olmayan MDB (NPMD) ve 39 PMD hastasına difüzyon tensör görüntüleme yapıldı; TBSS ile FA karşılaştırıldı, intihar düşüncesi BSI-CV ile, plazma GFAP ve NfL ELISA ile ölçüldü. Korpus kallozum gövdesi FA'sı (BCC-FA) PMD'de hem kontrollerden (düzeltilmiş p=0,0002) hem NPMD'den (p<0,0001) düşüktü; kontrol-NPMD farkı yoktu. Son haftaya ait intihar düşüncesinde BCC-FA×tanı etkileşimi anlamlıydı (p=0,027); PMD'de düşük BCC-FA daha yüksek düşünceyle ilişkiliydi (p=0,047), toplam skorda değildi. Her iki hasta grubunda GFAP ve NfL kontrollerden yüksekti, PMD-NPMD farkı yoktu; GFAP ile BCC-FA ilişkisi NPMD'de vardı (p=0,007), PMD'de yoktu (etkileşim p=0,054). Yazarlar azalmış BCC-FA'nın PMD'yi karakterize edip yakın dönem intihar düşüncesiyle ilişkili olabileceğini, GFAP farklılıklarının daha büyük boylamsal örneklemlerde doğrulanması gerektiğini belirtir.",
+  "added": "2026-12-29",
+  "pmid": "43250912"
  },
  {
   "doi": "10.1016/j.jad.2026.122916",
@@ -587,8 +668,9 @@
   "title": "Enhancing antidepressant efficacy: A systematic review and meta-analysis of probiotics as adjunctive therapy for depressive symptoms",
   "authors": "Yada Siripaopradit, Jaedsiree Thanakitcharu, Esther En Xin Tang ve ark.",
   "online": "2026-12-28",
-  "ozet": "Depresif belirtilerde yardımcı tedavi olarak probiyotiklerin etkisini inceleyen, antidepresan etkinliğinin artırılmasına yönelik sistematik derleme ve meta-analiz. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-29"
+  "ozet": "Antidepresan tedavisine ek probiyotiklerin depresif belirtilere etkisi sistematik derleme ve meta-analizle (PRISMA; CRD420251007279) değerlendirildi. PubMed, Scopus, Web of Science ve Cochrane'de antidepresan kullanan depresif yetişkinlerde ek probiyotik verilen RKÇ'ler arandı; birincil sonuç depresyon ölçeği skorlarındaki değişimdi. Toplam 621 katılımcılı 10 RKÇ dahil edildi; Bifidobacteriaceae ve Lactobacillaceae gibi probiyotikler tek başına antidepresana göre depresif belirtileri anlamlı azalttı (SMD=0,53; %95 GA 0,26-0,79; p<0,0001; I²=%62,6). Kısa zincirli yağ asidi üreten taksonlarda çeşitlilik/bolluk artışı ve serum kinürenin/triptofan oranında düşüş bildirildi. Heterojenite belirgindi ve tahmin aralığı etkisizlik çizgisini aşıyordu (PI -0,27-1,32). Yazarlar ek probiyotiklerin terapötik potansiyeline işaret ettiğini, suş ve popülasyona özgü çalışmaların gerektiğini belirtir.",
+  "added": "2026-12-29",
+  "pmid": "43250914"
  },
  {
   "doi": "10.1016/j.jad.2026.122926",
@@ -596,8 +678,9 @@
   "title": "Testing the prospective validity of psychological suicide theories for suicide attempts using questionnaire and ecological momentary assessment data",
   "authors": "Lena Spangenberg, Thomas Forkmann, Amelie Pettrich ve ark.",
   "online": "2026-12-28",
-  "ozet": "Psikolojik intihar kuramlarının, anket ve ekolojik anlık değerlendirme verileriyle intihar girişimlerini ileriye dönük öngörme geçerliğini test eden bir çalışma. (Ayrıntılı özet mevcut değil.)",
-  "added": "2026-12-29"
+  "ozet": "İntihar girişimlerini öngörmede psikolojik intihar kuramlarının prospektif geçerliği, anket ve ekolojik anlık değerlendirme (EMA) verileriyle test edildi. Önceden kaydedilmiş boylamsal çalışmada intihar girişimi/krizi nedeniyle yatırılan 333 hastada Kişilerarası İntihar Kuramı, Bütünleşik Motivasyonel-İradi Model ve İntihar Krizi Sendromu'na dayalı göstergeler değerlendirildi; taburculuk sonrası veri sağlayan 246 hastada taburculukta anketler ve ilk üç hafta EMA (günde dört bildirim, ortalama uyum %49,1) kullanıldı, 6 aylık izlemde 28 girişim Cox modelleriyle incelendi. Anlamlı öngörücüler için HR 1,81 (%95 GA 1,24-2,64) ile 2,76 (1,69-4,51) arasındaydı; erken taburculuk EMA göstergeleri anketlerden daha tutarlı ilişkiler gösterdi ve model performansını boş modellere göre küçük-orta düzeyde iyileştirdi. Yazarlar kuram kaynaklı yapıların yüksek riskli örneklemde sınırlı ama saptanabilir prospektif ilişkiler gösterdiğini, dinamik değerlendirmenin önemini, ancak küçük etki büyüklüklerinin bireysel öngörüde sınırlı yarar sağladığını belirtir.",
+  "added": "2026-12-29",
+  "pmid": "43250913"
  },
  {
   "doi": "10.1155/da/2305107",
@@ -62892,35 +62975,5 @@
   "ozet": "Yaşlı istismarı riskini taramak için kısa ve kanıta dayalı bir araç (SOAR çerçevesi) geliştirilmiş; dünyada her altı yaşlıdan biri istismara uğruyor ancak çoğu fark edilmiyor. Yeni Zelanda'da evde bakım değerlendirme (interRAI-HC) verilerinde temel bileşenler analizi yapılmış, ardından çok disiplinli uzmanlarla Delphi uzlaşısı sağlanmış. Analizde korku, ihmal, aileyle çatışma ve kötü hijyen en güçlü göstergeler olarak çıkmış. Delphi paneli bunlara bakım veren stresi, maddi istismar ve karar verme bağımsızlığının olmamasını ekleyerek yedi değişkeni onaylamış. Yazarlar aracın doğrulanıp rutin toplum sağlığı hizmetlerine entegre edilmesini öneriyor.",
   "added": "2026-10-04",
   "pmid": "42829298"
- },
- {
-  "doi": "10.1016/j.jad.2026.122573",
-  "journal": "jad",
-  "title": "Proteins from platelet-enriched preparations as candidate biomarkers for major depressive disorder: An exploratory proteomic study",
-  "authors": "Lu Sun, ZiMeng Yang, HaoBo Leng ve ark.",
-  "online": "2026-10-02",
-  "pmid": "42826767",
-  "ozet": "Majör depresif bozukluk (MDB) için nesnel tanı belirteçlerinin eksikliğinden yola çıkılarak, trombositten zenginleştirilmiş fraksiyondaki proteinlerin aday biyobelirteç olarak taranması amaçlanmış. Keşfedici çalışmaya 20 MDB hastası ile yaş ve cinsiyet açısından eşleştirilmiş 20 sağlıklı kontrol alınmış; DIA tabanlı proteomik analiz, GO/KEGG zenginleştirme ve PLS-DA, LASSO, SVM-RFE gibi makine öğrenmesi yöntemleri kullanılmış. İki grup arasında 299 farklı eksprese protein saptanmış; C1QBP, DDX60, WDR81 ve VPS37A'dan oluşan dörtlü panel MDB'yi ayırt etmede umut verici bulunmuş ve eğilimler doğrulama kohortunda tutarlı izlenmiş. Panel düzeyleri havuzlanmış örneklemde HAMD ile ilişkili olsa da bu büyük ölçüde olgu-kontrol farkını yansıtmış; MDB grubu içinde yalnızca C1QBP HAMD ile anlamlı korelasyon göstermiş. Cinsiyete göre tabakalı analiz olası cinsiyet temelli heterojeniteye işaret etmiş. Yazarlar bu proteinleri MDB ayrımı için aday biyobelirteçler olarak öneriyor.",
-  "added": "2026-10-03"
- },
- {
-  "doi": "10.1016/j.jad.2026.122580",
-  "journal": "jad",
-  "title": "Depressive symptom profiles and risk of cardiometabolic disease incidence",
-  "authors": "J.C. Zwiep, Y. Milaneschi, C.H. Vinkers ve ark.",
-  "online": "2026-10-02",
-  "pmid": "42826766",
-  "ozet": "Depresyonla ilişkili enflamasyonla bağlantılı semptom profillerinin (atipik enerji ilişkili semptomlar [AES], anhedoni) kardiyometabolik hastalık (KMH) insidansı açısından özgül risk taşıyıp taşımadığı araştırılmış. Hollanda Depresyon ve Anksiyete Çalışması'ndan (NESDA) başlangıçta KMH'si olmayan, yaşam boyu MDB'si olan kişiler ve depresyonu olmayan kontroller (N=1858) 15 yıl izlenmiş; semptom profilleri IDS-SR ile belirlenmiş ve Cox modelleri sosyodemografik ve yaşam tarzı faktörleri için düzeltilmiş. KMH insidansı 21,3/1000 kişi-yıl bulunmuş; MDB kontrollere göre artmış KMH insidansıyla ilişkili olmuş (HR=1,65; %95 GA: 1,30–2,11). Sürekli analizlerde yalnızca AES ve depresyon şiddeti KMH ile anlamlı ilişkili olsa da etki büyüklükleri profiller arasında benzer bulunmuş, belirgin doz-yanıt örüntüsü saptanmamış; tüm profiller kardiyovasküler hastalıkla, yalnızca AES ise diyabetle ilişkili çıkmış. Yazarlar, kardiyometabolik riske depresyon yükünün genel olarak katkıda bulunduğunu, semptoma özgü bir etki olmadığını belirtiyor ve depresyon öyküsü olanlarda kardiyometabolik risk faktörlerinin izlenmesini öneriyor.",
-  "added": "2026-10-03"
- },
- {
-  "doi": "10.1016/j.inpsyc.2026.100286",
-  "journal": "ipg",
-  "title": "Caring for individuals with dementia: New insights associated with specific dementia types",
-  "authors": "Susan W. Lehmann",
-  "online": "2026-10-02",
-  "pmid": "42827058",
-  "ozet": "Editoryal. Demans türlerine özgü bakım ihtiyaçlarına dair yeni bulguları içeren özel bölümü tanıtıyor. Dünyada yaklaşık 57 milyon olan demanslı kişi sayısının 2050'de 152 milyona çıkmasının beklendiğini ve aile bakım verenleri ile toplum üzerindeki yükün büyüklüğünü vurguluyor; 65 yaş altı başlangıçlı demansa da dikkat çekiyor. (Yalnızca giriş bölümüne erişilebildi.)",
-  "added": "2026-10-03"
  }
 ]
